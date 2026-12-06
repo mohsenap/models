@@ -1,0 +1,16 @@
+{
+  "purpose": "Authoring reference for recipe and art work. Runtime inventory placement is maintained in PrepareKitchen.gd, KitchenInventory.gd and CabinetStock.json.",
+  "fixtures": [
+    {"key":"produce","asset":"DisplayStorage.glb","node":"Three tier produce basket","placements":{"bottom":"Potato meshes","middle":"golden Onion meshes with matching Onion necks","top":"red Onion meshes with matching Onion necks"},"pickup":"Use the produce already displayed in the wire basket."},
+    {"key":"fridge","asset":"LargeFridge.glb","door":"FridgeDoorLeft","placements":{"FridgeShelf_1_L":["GroundBeef"],"DoorBin_-1_1":["EggCarton","Egg"]}},
+    {"key":"oils","asset":"Cabinet.glb","placements":{"BasecabinetShelfSocket1":["Spaghetti","TomatoPaste"],"BasecabinetShelfSocket2":["Oil"]}},
+    {"key":"spices","asset":"Cabinet.glb","placements":{"BasecabinetShelfSocket2":["Salt","Turmeric","Paprika","Cumin","BlackPepper","Sumac"]}},
+    {"key":"pans","asset":"Cabinet.glb","placements":{"BasecabinetShelfSocket1":["SautePan","StockPot"],"BasecabinetShelfSocket2":["FryingPan","PotLid"]}},
+    {"key":"dishes","asset":"Cabinet.glb","placements":{"BasecabinetShelfSocket1":["ServingTray stack"],"BasecabinetShelfSocket2":["CuttingBoard on left","Plate stack in center","Colander on right"]}},
+    {"key":"cutlery","asset":"DrawerCabinet.glb","placements":{"Drawer 3":["Teaspoon","Fork","TableKnife"]}},
+    {"key":"utensils","asset":"DrawerCabinet.glb","placements":{"Drawer 3":["Spatula"]}},
+    {"key":"spare","asset":"DrawerCabinet.glb","placements":{}},
+    {"key":"bread_box","asset":"BreadBox.glb","placements":{"inside":["Bread"]}}
+  ],
+  "pickup_rule": "One trip per physical cabinet, drawer or open holder. Only collect required items. Deliver each reserved unit to its own worktable position."
+}
