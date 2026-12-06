@@ -368,7 +368,9 @@ def sink():
 
 def table():
     legs(1.62,.66,.87)
-    box("Prep surface",(0,0,.88),(1.80,.80,.045),steel,.012)
+    with bpy.data.libraries.load(str(folder / "Restaurant.blend")) as (_, assets):
+        assets.materials = ["Quartzite cabinet finish"]
+    box("Prep surface",(0,0,.88),(1.80,.80,.045),assets.materials[0],.012)
     # A rear stretcher leaves knee clearance for the chair.
     rod("Rear stretcher",(-.81,.33,.27),(.81,.33,.27),.018)
     for x in (-.81,.81):
