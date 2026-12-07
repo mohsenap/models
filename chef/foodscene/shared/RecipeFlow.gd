@@ -221,7 +221,7 @@ func _process(delta: float) -> void:
 		edge_arrow.show()
 	action.disabled = distance > REACH
 	action.visible = on_screen and not action.disabled
-	hint.visible = not action.visible
+	hint.visible = not hint.text.is_empty() and not action.visible
 	if action.visible:
 		action.reset_size()
 		var anchor := camera.unproject_position(point + Vector3.UP*.57*marker_scale)
@@ -323,16 +323,18 @@ func refresh() -> void:
 	gather_button.disabled = current.is_empty()
 	gather_button.visible = step < steps.size() and steps[step].Action == "collect" and not gather_button.disabled
 	gather_button.text = caption
-	hint.visible = not gather_button.visible
+	hint.hide()
 	action.disabled = false
 	status.text = dish_name + "  •  " + (str(steps[step].Title) if step < steps.size() else "سرو شد") + "  ⌄"
 	if carrying: status.text = dish_name + "  •  " + item_names(steps[step].Items) + " در دست شماست  ⌄"
 	if step < steps.size():
 		var gathering: bool = steps[step].Action == "collect"
 		status.text = "%s   •   %d / %d   ⌄" % ["گردآوری مواد و وسایل" if gathering else "پخت و سرو " + dish_name,step+1,steps.size()]
-		hint.text = caption if gathering else "از نزدیک انجام بده  •  " + caption
+		hint.text = caption if gathering and current.is_empty() else ""
+		hint.visible = not hint.text.is_empty()
 	else:
 		hint.text = "نوش جان!"
+		hint.show()
 	for child in flow.get_children():
 		flow.remove_child(child)
 		child.queue_free()
