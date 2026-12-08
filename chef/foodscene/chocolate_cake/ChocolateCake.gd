@@ -8,8 +8,6 @@ const COLORS := {"CakeFlour":Color("#eee1c8"),"CasterSugar":Color("#faf7eb"),"Na
 var layers: Array[MeshInstance3D] = []
 var bottles: Array[Node3D] = []
 var caption := Label.new()
-var prompts := {}
-var ingredient_nodes: Array[Dictionary] = []
 var mixture: MeshInstance3D
 var sponge: Node3D
 var door := Node3D.new()
@@ -24,11 +22,6 @@ func start(food: Dictionary, chef: Camera3D, stockroom: Inventory) -> void:
 			panel.reparent(door)
 	super.start(food,chef,stockroom)
 	build_tools()
-	for entry: Dictionary in food.Flow:
-		prompts[entry.get("Item",entry.Action)] = entry.Prompt
-	for unit: Dictionary in stockroom.items.values():
-		if materials.has(unit.kind):
-			ingredient_nodes.append(unit)
 	status.get_parent().get_parent().add_child(caption)
 	caption.set_anchors_and_offsets_preset(Control.PRESET_BOTTOM_WIDE)
 	caption.anchor_left = .15
@@ -43,25 +36,6 @@ func start(food: Dictionary, chef: Camera3D, stockroom: Inventory) -> void:
 	caption.add_theme_font_size_override("font_size",32)
 	caption.add_theme_stylebox_override("normal",surface(Color("#183a3b")))
 	caption.hide()
-
-func _process(delta: float) -> void:
-	super._process(delta)
-	if busy or not camera:
-		return
-	caption.hide()
-	if details.visible or step >= steps.size():
-		return
-	var frame := camera.get_viewport().get_visible_rect().size
-	var closest := frame.x*.105
-	for unit in ingredient_nodes:
-		var point: Vector3 = unit.node.global_position + Vector3.UP*.08
-		if camera.global_position.distance_to(point) > 2.1 or not camera.is_position_in_frustum(point):
-			continue
-		var offset := camera.unproject_position(point).distance_to(frame*.5)
-		if offset < closest:
-			closest = offset
-			caption.text = prompts[unit.kind]
-			caption.show()
 
 func voice_for(cue: String) -> AudioStream:
 	var path := VOICES + cue + ".wav"
@@ -81,8 +55,6 @@ func finish_cue() -> void:
 		await narrator.finished
 
 func present_pickup(unit: Dictionary) -> void:
-	caption.text = prompts[unit.kind]
-	caption.show()
 	play_cue(unit.kind)
 	await finish_cue()
 	caption.hide()
@@ -115,8 +87,11 @@ func interaction_point() -> Vector3:
 	return picked.MixBowl.node.global_position
 
 func portion(kind: String, bowl: Node3D) -> void:
-	caption.text = prompts[kind] + "، " + str(materials[kind].Amount).split(" و ")[0] if bowl == picked.MixBowl.node else prompts[kind]
-	caption.show()
+	if bowl == picked.MixBowl.node:
+		caption.text = str(materials[kind].Amount).split(" و ")[0]
+		caption.show()
+	else:
+		caption.hide()
 	var jar: Node3D = picked[kind].node
 	var origin := jar.global_position
 	var lid := jar.get_node("Lid") as Node3D

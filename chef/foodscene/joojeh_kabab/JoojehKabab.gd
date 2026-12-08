@@ -13,7 +13,6 @@ var cover: MeshInstance3D
 var marinade: MeshInstance3D
 var grill_flames := Node3D.new()
 var platters: Array[Dictionary] = []
-var subtitle := Label.new()
 
 func start(food: Dictionary, chef: Camera3D, stockroom: Inventory) -> void:
 	for unit: Dictionary in stockroom.items.values():
@@ -22,37 +21,16 @@ func start(food: Dictionary, chef: Camera3D, stockroom: Inventory) -> void:
 			fridge_door = unit.opener
 	grill_socket = get_parent().get_node("PrepareKitchen").find_child("GrillSurfaceSocket",true,false)
 	super.start(food,chef,stockroom)
-	status.get_parent().get_parent().add_child(subtitle)
-	subtitle.set_anchors_and_offsets_preset(Control.PRESET_BOTTOM_WIDE)
-	subtitle.anchor_left = .09
-	subtitle.anchor_right = .91
-	subtitle.offset_top = -126
-	subtitle.offset_bottom = -18
-	subtitle.mouse_filter = Control.MOUSE_FILTER_IGNORE
-	subtitle.text_direction = Control.TEXT_DIRECTION_RTL
-	subtitle.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
-	subtitle.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
-	subtitle.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
-	subtitle.add_theme_font_size_override("font_size",24)
-	subtitle.add_theme_stylebox_override("normal",surface(Color(Color("#183b40"),.7)))
-	subtitle.hide()
 
 func speak_step() -> void:
 	if step == steps.size():
-		subtitle.text = "غذای چهار نفر آماده است. نوش جان!"
-		subtitle.show()
+		hint.text = "غذای چهار نفر آماده است. نوش جان!"
+		hint.show()
 		narrate(voice_for("finished"))
-	elif steps[step].Action == "collect":
-		subtitle.text = "مواد و وسایل را روی میز کار بگذار." if carrying else steps[step].Title
-		subtitle.show()
-		if carrying: narrate(voice_for("deliver"))
-	else:
-		subtitle.text = steps[step].Prompt
-		subtitle.show()
+	elif steps[step].Action == "collect" and carrying:
+		narrate(voice_for("deliver"))
 
 func present_pickup(unit: Dictionary) -> void:
-	subtitle.text = Inventory.NAMES[unit.kind]+" را بردار."
-	subtitle.show()
 	narrate(voice_for(unit.kind))
 	await narrator.finished
 
@@ -183,8 +161,6 @@ func rice(parent: Node3D) -> Node3D:
 	return pile
 
 func cook(action_id: String) -> void:
-	subtitle.text = steps[step].Prompt
-	subtitle.show()
 	narrate(voice_for(action_id))
 	match action_id:
 		"cut":

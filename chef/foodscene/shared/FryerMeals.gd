@@ -11,7 +11,6 @@ var toppings: Node3D
 var potato_units: Array[Node3D] = []
 var baskets: Array[Node3D] = []
 var chicken_order := false
-var note := Label.new()
 
 func start(food: Dictionary, chef: Camera3D, stockroom: Inventory) -> void:
 	var room := get_parent().get_node("PrepareKitchen")
@@ -28,27 +27,6 @@ func start(food: Dictionary, chef: Camera3D, stockroom: Inventory) -> void:
 					part.reparent(basket)
 		baskets.append(basket)
 	super.start(food,chef,stockroom)
-	status.get_parent().get_parent().add_child(note)
-	note.set_anchors_and_offsets_preset(Control.PRESET_BOTTOM_WIDE)
-	note.offset_top = -104
-	note.offset_left = 48
-	note.offset_right = -48
-	note.offset_bottom = -14
-	note.text_direction = Control.TEXT_DIRECTION_RTL
-	note.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
-	note.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
-	note.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
-	note.mouse_filter = Control.MOUSE_FILTER_IGNORE
-	note.add_theme_font_size_override("font_size",24)
-	note.add_theme_stylebox_override("normal",surface(Color(.08,.20,.21,.7)))
-	speak_step()
-
-func speak_step() -> void:
-	if step < steps.size():
-		note.text = steps[step].Prompt
-	else:
-		note.text = "نوش جان!"
-
 func voice_for(_cue: String) -> AudioStream:
 	return null
 
@@ -60,16 +38,7 @@ func present_pickup(unit: Dictionary) -> void:
 	if unit.kind == "Baguette":
 		await visit(item.global_position+Vector3(.06,.45,-.27),item.global_position,52.)
 	elif unit.kind == "DillPickle":
-		var jar: Node3D = unit.holder
-		var lid := jar.get_node("Lid") as Node3D
-		var mouth := jar.to_global(Vector3.UP*.15)
-		await visit(mouth+Vector3(.03,.13,.43),mouth,48.)
-		await slide(lid,"position:y",.195,.14)
-		await slide(lid,"position:x",-.10,.18)
-		await slide(item,"position:y",.24,.32)
-		await slide(item,"position:x",.11,.22)
-		await slide(lid,"position:x",0.,.20)
-		await slide(lid,"position:y",.155,.14)
+		await visit(item.global_position+Vector3(.03,.24,.43),item.global_position,48.)
 	elif unit.kind == "BeefFrank":
 		await visit(item.global_position+Vector3(.04,.19,.40),item.global_position,48.)
 		await slide(item,"position:y",item.position.y+.07,.22)
@@ -92,7 +61,6 @@ func frame(point: Vector3) -> void:
 	await visit(point+Vector3(-.38,.42,.28),point,52.)
 
 func cook(id: String) -> void:
-	note.text = steps[step].Prompt
 	match id:
 		"cut_fries": await cut_fries()
 		"blanch","crisp": await fry_batch(fries,0,id == "crisp")
@@ -323,7 +291,17 @@ func garnish() -> void:
 	bread = picked.Baguette.node
 	await move_food(bread,board,Vector3(0,.023,-.067),Vector3.ZERO,false)
 	var knife: Node3D = picked.TableKnife.node
-	var pickle: Node3D = picked.DillPickle.node
+	var jar: Node3D = picked.DillPickle.node
+	var pickle := jar.get_node("Pickle0") as Node3D
+	var lid := jar.get_node("Lid") as Node3D
+	await frame(jar.global_position)
+	await slide(lid,"position:y",.195,.14)
+	await slide(lid,"position:x",-.10,.18)
+	await slide(pickle,"position:y",.24,.32)
+	pickle.reparent(self)
+	await slide(pickle,"global_position",pickle.global_position+Vector3.RIGHT*.11,.22)
+	await slide(lid,"position:x",0.,.20)
+	await slide(lid,"position:y",.155,.14)
 	var tomato: Node3D = picked.Tomatoes.node.get_child(0)
 	await move_food(pickle,board,Vector3(0,.028,.052),Vector3.ZERO,false)
 	await move_food(tomato,board,Vector3(.08,.047,.045),Vector3.ZERO,false)
