@@ -22,6 +22,8 @@ func start(food: Dictionary, chef: Camera3D, stockroom: Inventory) -> void:
 		column += 1
 		Props.vessel(bowl,[Vector2(.001,.002),Vector2(.047,.002),Vector2(.062,.04),Vector2(.057,.04),Vector2(.043,.008),Vector2(.001,.008)],Props.finish(Color("#76b8b2")))
 		var contents := ModelLibrary.instantiate_model("Persian/"+str(INGREDIENTS[kind]))
+		if contents == null:
+			return
 		bowl.add_child(contents)
 		contents.name = "Contents"
 		contents.position.y = .024

@@ -12,6 +12,7 @@ var narrator: AudioStreamPlayer
 
 const Inventory = preload("res://Scripts/KitchenInventory.gd")
 const BURNER := Vector3(22.98,.938,.71)
+const PERSIAN_DIGITS := "۰۱۲۳۴۵۶۷۸۹"
 # Eye offsets from the item's visual center, in storage-holder coordinates.
 const PICKUP_EYE := {
 	"Egg": Vector3(.02,.16,-.11), "Oil": Vector3(.025,.035,.44),
@@ -38,9 +39,14 @@ var step := 0
 var carrying := false
 var busy := false
 var status := Button.new()
+var status_marquee_clip := Control.new()
+var status_marquee_label := Label.new()
+var status_marquee_copy := Label.new()
+var status_marquee_tween: Tween
 var options_button: Control
 var action := Button.new()
 var details := PanelContainer.new()
+var details_backdrop := ColorRect.new()
 var flow := VBoxContainer.new()
 var gather_button := Button.new()
 var hint := Label.new()
@@ -89,36 +95,82 @@ func start(food: Dictionary, chef: Camera3D, stockroom: Inventory) -> void:
 	completed.fill(false)
 	var hud := CanvasLayer.new()
 	add_child(hud)
+	var modal_layer := CanvasLayer.new()
+	modal_layer.layer = 4
+	add_child(modal_layer)
 	description = food.Description
 	var column := VBoxContainer.new()
+	var action_row := HBoxContainer.new()
 	options_button = get_parent().options_button
 	column.layout_direction = Control.LAYOUT_DIRECTION_LTR
 	hud.add_child(column)
-	column.set_anchors_and_offsets_preset(Control.PRESET_TOP_LEFT)
-	column.offset_top = 14
+	column.set_anchors_and_offsets_preset(Control.PRESET_TOP_RIGHT)
+	column.grow_horizontal = Control.GROW_DIRECTION_BEGIN
+	action_row.anchor_left = 0
+	action_row.anchor_right = 1
+	action_row.anchor_top = 0
+	action_row.anchor_bottom = 0
 	var fit := func():
-		column.offset_left = 14
-		column.offset_right = options_button.get_global_rect().position.x - 16
+		column.offset_left = options_button.offset_left
+		column.offset_right = options_button.offset_right
+		column.offset_top = options_button.offset_bottom + 14
+		column.offset_bottom = get_viewport().get_visible_rect().size.y - 14
+		status.custom_minimum_size = Vector2(
+			options_button.offset_right-options_button.offset_left,
+			options_button.offset_bottom-options_button.offset_top
+		)
+		action_row.offset_left = 14
+		action_row.offset_right = options_button.offset_left - 14
+		action_row.offset_top = options_button.offset_top
+		action_row.offset_bottom = options_button.offset_bottom
 	fit.call()
 	options_button.item_rect_changed.connect(fit)
-	column.add_theme_constant_override("separation",20)
-	column.add_child(status)
+	get_viewport().size_changed.connect(fit)
+	column.add_theme_constant_override("separation",12)
 	status.text_direction = Control.TEXT_DIRECTION_RTL
-	status.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
-	status.add_theme_font_size_override("font_size",32)
-	status.add_theme_constant_override("outline_size",2)
-	status.add_theme_color_override("font_outline_color",Color("#192b2d"))
-	var badge := surface(Color(.055,.15,.15,.6))
-	badge.set_corner_radius_all(32)
+	status.text = ""
+	status.clip_contents = true
+	status.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	status.alignment = HORIZONTAL_ALIGNMENT_CENTER
+	var badge := StyleBoxFlat.new()
+	badge.bg_color = Color(.04,.12,.14,.65)
+	badge.set_corner_radius_all(14)
+	badge.content_margin_left = 12
+	badge.content_margin_right = 12
+	badge.set_border_width_all(1)
+	badge.border_color = Color(1,1,1,.3)
 	for state in ["normal","hover","pressed","hover_pressed"]:
 		status.add_theme_stylebox_override(state,badge)
-	status.pressed.connect(func(): details.visible = not details.visible)
-	column.add_child(gather_button)
+	status_marquee_clip.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+	status_marquee_clip.offset_left = 12
+	status_marquee_clip.offset_right = -12
+	status_marquee_clip.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	status_marquee_clip.clip_contents = true
+	status.add_child(status_marquee_clip)
+	status_marquee_label.autowrap_mode = TextServer.AUTOWRAP_OFF
+	status_marquee_label.text_direction = Control.TEXT_DIRECTION_RTL
+	status_marquee_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_LEFT
+	status_marquee_label.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
+	status_marquee_label.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	status_marquee_label.add_theme_font_size_override("font_size",20)
+	status_marquee_label.add_theme_color_override("font_color",Color("#fff1d8"))
+	status_marquee_label.add_theme_constant_override("outline_size",1)
+	status_marquee_label.add_theme_color_override("font_outline_color",Color("#192b2d"))
+	var bold_font := FontVariation.new()
+	bold_font.base_font = load("res://Assets/Fonts/Vazirmatn/Vazirmatn.ttf") as Font
+	bold_font.variation_embolden = .8
+	status_marquee_label.add_theme_font_override("font",bold_font)
+	status_marquee_clip.add_child(status_marquee_label)
+	status_marquee_copy = status_marquee_label.duplicate() as Label
+	status_marquee_clip.add_child(status_marquee_copy)
+	status_marquee_copy.hide()
+	status_marquee_clip.resized.connect(func(): call_deferred("layout_status_marquee"))
 	decorate(gather_button)
 	gather_button.text_direction = Control.TEXT_DIRECTION_RTL
 	gather_button.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+	gather_button.custom_minimum_size = Vector2(0,76)
+	gather_button.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	gather_button.pressed.connect(advance)
-	column.add_child(hint)
 	hint.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	hint.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	hint.text_direction = Control.TEXT_DIRECTION_RTL
@@ -131,21 +183,48 @@ func start(food: Dictionary, chef: Camera3D, stockroom: Inventory) -> void:
 	notice.content_margin_right = 18
 	hint.add_theme_stylebox_override("normal",notice)
 	build_target_arrow(hud)
-	hud.add_child(action)
-	action.custom_minimum_size = Vector2(210,80)
+	action.custom_minimum_size = Vector2(0,76)
+	action.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	action.mouse_default_cursor_shape = Control.CURSOR_POINTING_HAND
 	action.hide()
 	decorate(action)
 	action.pressed.connect(interact)
-	column.add_child(details)
+	action_row.add_child(action)
+	action_row.add_child(gather_button)
+	action_row.add_theme_constant_override("separation",0)
+	hud.add_child(action_row)
+	column.add_child(status)
+	column.add_child(hint)
+	details_backdrop.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+	details_backdrop.color = Color(0,0,0,.52)
+	details_backdrop.mouse_filter = Control.MOUSE_FILTER_STOP
+	details_backdrop.hide()
+	modal_layer.add_child(details_backdrop)
+	modal_layer.add_child(details)
+	details.set_anchors_and_offsets_preset(Control.PRESET_CENTER)
 	details.layout_direction = Control.LAYOUT_DIRECTION_RTL
 	details.add_theme_stylebox_override("panel",surface(Color(.06,.12,.13,.94)))
 	var scroll := ScrollContainer.new()
 	details.add_child(scroll)
-	scroll.custom_minimum_size.y = minf(460,get_viewport().get_visible_rect().size.y*.50)
 	scroll.horizontal_scroll_mode = ScrollContainer.SCROLL_MODE_DISABLED
 	scroll.add_child(flow)
 	flow.size_flags_horizontal = Control.SIZE_EXPAND_FILL
+	var layout_details := func():
+		var bounds := get_viewport().get_visible_rect().size
+		var width := minf(680,bounds.x-28)
+		var height := minf(620,bounds.y-28)
+		details.custom_minimum_size = Vector2(width,height)
+		details.offset_left = -width*.5
+		details.offset_right = width*.5
+		details.offset_top = -height*.5
+		details.offset_bottom = height*.5
+		scroll.custom_minimum_size.y = height-36
+	layout_details.call()
+	get_viewport().size_changed.connect(layout_details)
+	status.pressed.connect(func():
+		details.visible = not details.visible
+		details_backdrop.visible = details.visible
+	)
 	details.hide()
 	refresh()
 
@@ -222,14 +301,6 @@ func _process(delta: float) -> void:
 	action.disabled = distance > REACH
 	action.visible = on_screen and not action.disabled
 	hint.visible = not hint.text.is_empty() and not action.visible
-	if action.visible:
-		action.reset_size()
-		var anchor := camera.unproject_position(point + Vector3.UP*.57*marker_scale)
-		var limit := get_viewport().get_visible_rect().size - action.size
-		action.position = (anchor - Vector2(action.size.x*.5,action.size.y)).clamp(Vector2.ZERO,limit.max(Vector2.ZERO))
-		var reserved := options_button.get_global_rect().grow(12)
-		if action.get_global_rect().intersects(reserved):
-			action.position.y = minf(reserved.end.y, maxf(0,limit.y))
 
 func interact() -> void:
 	if can_interact():
@@ -295,6 +366,46 @@ func item_names(kinds: Array) -> String:
 		names.append(Inventory.NAMES.get(kind,kind))
 	return "، ".join(names)
 
+func persian_number(value: int) -> String:
+	var result := ""
+	for digit in str(value):
+		result += PERSIAN_DIGITS.substr(int(digit),1)
+	return result
+
+func update_status_marquee(text: String) -> void:
+	status_marquee_label.text = text
+	status_marquee_copy.text = text
+	status_marquee_label.reset_size()
+	status_marquee_copy.reset_size()
+	call_deferred("layout_status_marquee")
+
+func layout_status_marquee() -> void:
+	if not is_instance_valid(status_marquee_clip):
+		return
+	var available_width := status_marquee_clip.size.x
+	var text_width := status_marquee_label.get_minimum_size().x
+	if available_width <= 0 or text_width <= 0:
+		return
+	if status_marquee_tween and status_marquee_tween.is_running():
+		status_marquee_tween.kill()
+	status_marquee_label.size = Vector2(text_width,status_marquee_clip.size.y)
+	status_marquee_copy.size = status_marquee_label.size
+	if text_width <= available_width:
+		status_marquee_label.position = Vector2((available_width-text_width)*.5,0)
+		status_marquee_copy.hide()
+		return
+	status_marquee_copy.show()
+	var spacing := text_width + 24.0
+	status_marquee_tween = create_tween().set_loops()
+	status_marquee_tween.tween_method(
+		Callable(self,"set_status_marquee_offset").bind(spacing),
+		0.0,spacing,spacing/45.0
+	).set_trans(Tween.TRANS_LINEAR)
+
+func set_status_marquee_offset(offset: float, spacing: float) -> void:
+	status_marquee_label.position = Vector2(offset,0)
+	status_marquee_copy.position = Vector2(offset-spacing,0)
+
 func reserve_stop(kinds: Array) -> void:
 	batch.clear()
 	for kind in kinds:
@@ -325,11 +436,17 @@ func refresh() -> void:
 	gather_button.text = caption
 	hint.hide()
 	action.disabled = false
-	status.text = dish_name + "  •  " + (str(steps[step].Title) if step < steps.size() else "سرو شد") + "  ⌄"
-	if carrying: status.text = dish_name + "  •  " + item_names(steps[step].Items) + " در دست شماست  ⌄"
+	var status_title := "سرو شد"
+	var progress_step := steps.size()
+	var gathering := false
 	if step < steps.size():
-		var gathering: bool = steps[step].Action == "collect"
-		status.text = "%s   •   %d / %d   ⌄" % ["گردآوری مواد و وسایل" if gathering else "پخت و سرو " + dish_name,step+1,steps.size()]
+		gathering = steps[step].Action == "collect"
+		status_title = str(steps[step].Title)
+		progress_step = step+1
+	update_status_marquee("%s  •  %s  •  %s از %s" % [
+		dish_name,status_title,persian_number(progress_step),persian_number(steps.size())
+	])
+	if step < steps.size():
 		hint.text = caption if gathering and current.is_empty() else ""
 		hint.visible = not hint.text.is_empty()
 	else:
@@ -385,6 +502,7 @@ func _input(event: InputEvent) -> void:
 	if details.visible and (event is InputEventMouseButton or event is InputEventScreenTouch):
 		if event.pressed and not details.get_global_rect().has_point(event.position) and not status.get_global_rect().has_point(event.position):
 			details.hide()
+			details_backdrop.hide()
 			get_viewport().set_input_as_handled()
 
 func pour_ingredient(kind: String, mouth: Vector3, landing: Vector3, seconds: float, ingredient_color := Color.TRANSPARENT) -> void:
