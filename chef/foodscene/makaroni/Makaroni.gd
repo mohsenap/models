@@ -1,5 +1,6 @@
 extends "user://foodscene/shared/RecipeFlow.gd"
 
+const Props := preload("user://foodscene/joojeh_kabab/KababProps.gd")
 const SINK := Vector3(22.98,.93,4.43)
 const SHARED_LINES := {
 	"FryingPan":"fryingpan", "Salt":"salt", "deliver":"deliver",
@@ -150,7 +151,8 @@ func cook(action_id: String) -> void:
 				await slide(knife,"global_rotation",Vector3.ZERO,.25)
 				picked[kind].node.hide()
 				if kind == "Onion":
-					onion = inventory.model("Prepared/DicedOnion",board,Vector3(-.055,.019,0))
+					onion = Props.onion_crescents(board)
+					onion.position.x = -.055
 				else:
 					for i in 5:
 						slices.append(surface_disc(board,Vector3(.045,.018+i*.009,0),.038,.008,Color("#efce82")))

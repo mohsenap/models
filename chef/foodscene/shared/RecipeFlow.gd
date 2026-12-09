@@ -506,7 +506,7 @@ func _input(event: InputEvent) -> void:
 			get_viewport().set_input_as_handled()
 
 func pour_ingredient(kind: String, mouth: Vector3, landing: Vector3, seconds: float, ingredient_color := Color.TRANSPARENT) -> void:
-	var paste := kind in ["TomatoPaste","PizzaSauce"]
+	var paste := kind in ["TomatoPaste","KetchupBottle"]
 	var grain := SphereMesh.new()
 	grain.radius = .008 if paste else .0021
 	grain.height = grain.radius * (3.4 if paste else 1.65)

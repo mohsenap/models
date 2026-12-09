@@ -18,7 +18,7 @@ static func build(node: Node3D, kind: String, title: String) -> void:
 		"Scale":
 			block(node,Vector3(.17,.023,.20),Vector3.UP*.012,enamel)
 			ring(node,.076,.076,.030,.014,steel).position.z = -.016
-			print_label(node,"0 g",Vector3(0,.025,.077),.00036)
+			print_label(node,"0 g",Vector3(0,.025,.077),.00024)
 			node.get_child(-1).rotation.x = -PI/2
 		"PastryBrush":
 			var wood := finish(Color("#b18051"))

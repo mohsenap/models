@@ -45,6 +45,7 @@ func staging_approach() -> Vector3:
 func voice_for(cue: String) -> AudioStream:
 	if cue == "load_sauces": return null
 	if cue == "PizzaRocker": cue = "TableKnife"
+	if cue == "KetchupBottle": cue = "PizzaSauce"
 	var folder := "VegetablePizza" if cue == "serve" and not meat_kind.is_empty() else voice_folder
 	var path := ModelLibrary.voice_path(folder,cue)
 	if FileAccess.file_exists(path): return ModelLibrary.voice(path)
@@ -113,10 +114,9 @@ func cook(action_id: String) -> void:
 			await slide(bench.pin,"position",Station.PIN_REST,.35)
 		"sauce":
 			await frame_work(spot)
-			var sauce_bowl: Dictionary = picked.PizzaSauce
-			await transfer(sauce_bowl,spot+Vector3(.09,.115,0),"میز پیتزا",bench)
-			await slide(sauce_bowl.node,"rotation:z",.85,.3)
-			sauce_bowl.node.find_child("SaucePortion",true,false).hide()
+			var sauce_bottle: Dictionary = picked.KetchupBottle
+			await transfer(sauce_bottle,spot+Vector3(.09,.30,0),"میز پیتزا",bench)
+			await slide(sauce_bottle.node,"rotation:z",PI,.3)
 			var sauce := pizza.find_child("Sauce",true,false) as Node3D
 			var full := sauce.scale
 			sauce.scale *= Vector3(.05,1,.05)
@@ -124,9 +124,9 @@ func cook(action_id: String) -> void:
 			var spread := create_tween()
 			spread.tween_interval(.3)
 			spread.tween_property(sauce,"scale",full,.78)
-			await pour_ingredient("PizzaSauce",sauce_bowl.node.to_global(Vector3(-.06,.035,0)),spot+Vector3.UP*.014,1.1)
-			await slide(sauce_bowl.node,"rotation:z",0.,.25)
-			await transfer(sauce_bowl,sauce_bowl.desk,"میز پیتزا",bench)
+			await pour_ingredient("KetchupBottle",sauce_bottle.node.to_global(Vector3.UP*.212),spot+Vector3.UP*.014,1.1)
+			await slide(sauce_bottle.node,"rotation:z",0.,.25)
+			await transfer(sauce_bottle,sauce_bottle.desk,"میز پیتزا",bench)
 		"cheese":
 			await frame_work(spot)
 			if picked.has("Mozzarella"):

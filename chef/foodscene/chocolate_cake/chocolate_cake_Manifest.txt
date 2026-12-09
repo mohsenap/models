@@ -115,10 +115,10 @@
     {
       "Step": 15,
       "Action": "collect",
-      "Item": "CakePlate",
-      "Title": "برداشت بشقاب سرو کیک",
-      "Prompt": "بشقاب سرو کیک",
-      "Review": "اقلام این برداشت (CakePlate) را از جای خود بردار، به محل آماده‌سازی ببر و قرار گرفتن هر قلم روی سطح کار را بررسی کن."
+      "Item": "CakeTray",
+      "Title": "برداشت سینی کیک",
+      "Prompt": "سینی مخصوص کیک",
+      "Review": "اقلام این برداشت (CakeTray) را از کابینت قنادی بردار، به محل آماده‌سازی ببر و قرار گرفتن آن روی سطح کار را بررسی کن."
     },
     {
       "Step": 16,
@@ -178,9 +178,37 @@
     },
     {
       "Step": 25,
-      "Action": "serve",
+      "Action": "refrigerate",
+      "Title": "قرار دادن کیک در یخچال ویترینی",
+      "Prompt": "کیک تزیین‌شده را روی سینی مخصوص بگذار. درِ ویترین یخچالی شیرینی‌پزی را باز کن، سینی را داخل آن قرار بده و در را ببند."
+    },
+    {
+      "Step": 26,
+      "Action": "bring_cart",
+      "Title": "آوردن چرخ سرو",
+      "Prompt": "چرخ سرو را جلوی ویترین یخچالی شیرینی‌پزی بیاور.",
+      "TableSeats": 2
+    },
+    {
+      "Step": 27,
+      "Action": "load_cart",
+      "Title": "گذاشتن سینی کیک روی چرخ",
+      "Prompt": "درِ ویترین یخچالی شیرینی‌پزی را باز کن، سینی کیک را بردار و روی طبقهٔ بالایی چرخ سرو بگذار؛ سپس در را ببند.",
+      "TableSeats": 2
+    },
+    {
+      "Step": 28,
+      "Action": "push_cart",
+      "Title": "بردن چرخ به سالن",
+      "Prompt": "چرخ سرو را از آشپزخانه به سالن و کنار میز دونفره ببر.",
+      "TableSeats": 2
+    },
+    {
+      "Step": 29,
+      "Action": "deliver_table",
       "Title": "سرو کیک شکلاتی",
-      "Prompt": "کیک خنک را روی بشقاب سرو بگذار. درِ یخچال ویترینی کافی‌شاپ را باز کن، بشقاب را در یخچال بگذار و در را ببند."
+      "Prompt": "سینی کیک را از روی چرخ بردار و در مرکز میز مهمان قرار بده.",
+      "TableSeats": 2
     }
   ],
   "Materials": {
@@ -226,7 +254,7 @@
     }
   },
   "Voices": {
-    "Policy": "Play the matching WAV when present.",
+    "Policy": "Play the matching WAV or MP3 when present.",
     "Folder": "res://Audio/ChocolateCake/",
     "Recordings": {
       "res://Audio/ChocolateCake/BakingSoda.wav": {
@@ -248,6 +276,11 @@
         "Text": "[playful] بشقاب سرو کیک رو بردار و بیار روی میز کار. 🙂",
         "Notes": "راوی؛ نام وسیله یا ماده را برجسته کن تا بازیکن فرصت پیدا کردنش را داشته باشد.",
         "Source": "New remake script"
+      },
+      "res://Audio/ChocolateCake/CakeTray.wav": {
+        "Text": "[playful] سینی مخصوص کیک رو بردار و بیار روی میز کار. 🙂",
+        "Notes": "همان راوی سایر صداهای کیک؛ نام سینی را برجسته کن تا بازیکن فرصت پیدا کردنش را داشته باشد.",
+        "Source": "Recording required"
       },
       "res://Audio/ChocolateCake/CakeTin.wav": {
         "Text": "[playful] قالب گرد ۲۰ سانتی‌متری رو بردار و بیار روی میز کار. 🙂",
@@ -369,6 +402,26 @@
         "Notes": "راوی؛ فعل دستور را روشن بگو و بین دو حرکت مکث کن.",
         "Source": "New remake script"
       },
+      "res://Audio/ChocolateCake/deliver_table.wav": {
+        "Text": "[guiding] کیک آماده‌ست! سینی رو از روی چرخ سرو بردار و آروم روی میز مهمون بذار. 👩‍🍳",
+        "Notes": "راوی؛ با لحن گرم راهنمایی کن و روی میز مهمان تأکید کن.",
+        "Source": "Recording required"
+      },
+      "res://Audio/ChocolateCake/bring_cart.wav": {
+        "Text": "[guiding] چرخ سرو رو جلوی ویترین یخچالی شیرینی‌پزی بیار. 👩‍🍳",
+        "Notes": "راوی؛ واضح و کوتاه راهنمایی کن تا چرخ برای بارگیری آماده شود.",
+        "Source": "Recording required"
+      },
+      "res://Audio/ChocolateCake/load_cart.wav": {
+        "Text": "[guiding] سینی کیک رو از یخچال بردار و روی چرخ سرو بذار. 👩‍🍳",
+        "Notes": "راوی؛ حرکت سینی از یخچال به چرخ را روشن بگو.",
+        "Source": "Recording required"
+      },
+      "res://Audio/ChocolateCake/push_cart.wav": {
+        "Text": "[guiding] چرخ سرو رو تا کنار میز دونفره ببر. 👩‍🍳",
+        "Notes": "راوی؛ مسیر چرخ تا میز مهمان را کوتاه و روشن راهنمایی کن.",
+        "Source": "Recording required"
+      },
       "res://Audio/ChocolateCake/dry.wav": {
         "Text": "[focused] کاسه را روی ترازو بگذار و پیش از افزودن هر ماده ترازو را صفر کن. ۱۹۰ گرم آرد، ۱۹۰ گرم شکر، ۳۰ گرم کاکائوی طبیعی، ۴ گرم جوش شیرین و ۲ گرم نمک بریز. با همزن دستی گلوله‌های کاکائو را باز کن. 👀",
         "Notes": "راوی؛ آهسته‌تر بگو و روی مقدار یا نشانهٔ پایان مرحله تأکید کن.",
@@ -442,7 +495,7 @@
       "PastryBrush",
       "CakeTin",
       "CoolingRack",
-      "CakePlate",
+      "CakeTray",
       "OvenMitts",
       "PastryDeckOven"
     ],

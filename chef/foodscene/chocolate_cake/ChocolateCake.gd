@@ -11,6 +11,7 @@ var caption := Label.new()
 var mixture: MeshInstance3D
 var sponge: Node3D
 var door := Node3D.new()
+var display_hinge: Node3D
 
 func start(food: Dictionary, chef: Camera3D, stockroom: Inventory) -> void:
 	var oven := get_parent().get_node("PrepareKitchen/PastryDeckOven") as Node3D
@@ -38,8 +39,11 @@ func start(food: Dictionary, chef: Camera3D, stockroom: Inventory) -> void:
 	caption.hide()
 
 func voice_for(cue: String) -> AudioStream:
-	var path := VOICES + cue + ".wav"
-	return ModelLibrary.voice(path) if FileAccess.file_exists(path) else null
+	for extension: String in [".wav",".mp3"]:
+		var path := VOICES + cue + extension
+		if FileAccess.file_exists(path):
+			return ModelLibrary.voice(path)
+	return null
 
 func speak_step() -> void:
 	if step >= steps.size():
@@ -48,7 +52,9 @@ func speak_step() -> void:
 		play_cue("deliver" if carrying else str(current.kind))
 
 func play_cue(key: String) -> void:
-	narrate(ModelLibrary.voice(VOICES+key+".wav"))
+	var clip := voice_for(key)
+	if clip:
+		narrate(clip)
 
 func finish_cue() -> void:
 	if narrator.playing:
@@ -82,13 +88,23 @@ func staging_approach() -> Vector3:
 func interaction_point() -> Vector3:
 	match steps[step].Action:
 		"preheat","bake","cool": return OVEN + Vector3.LEFT*.46
+		"dry": return picked.Scale.node.global_position
+		"mix": return picked.MixBowl.node.global_position
 		"grease","fill": return picked.CakeTin.node.global_position
-		"decorate","serve": return picked.CoolingRack.node.global_position
-	return picked.MixBowl.node.global_position
+		"decorate": return picked.CoolingRack.node.global_position
+		"refrigerate","load_cart": return picked.CakeTray.node.global_position
+		_: return super.interaction_point()
+
+func serving_vessel() -> Dictionary:
+	return picked.get("CakeTray",{})
+
+func weight_label(kind: String) -> String:
+	var amount := str(materials[kind].Amount).split(" و ")[0]
+	return "%s %s" % [Inventory.NAMES.get(kind,kind),amount]
 
 func portion(kind: String, bowl: Node3D) -> void:
 	if bowl == picked.MixBowl.node:
-		caption.text = str(materials[kind].Amount).split(" و ")[0]
+		caption.text = weight_label(kind)
 		caption.show()
 	else:
 		caption.hide()
@@ -120,7 +136,7 @@ func cook(operation: String) -> void:
 	var rack: Node3D = picked.CoolingRack.node
 	caption.hide()
 	if operation not in ["dry","mix"]:
-		play_cue(operation)
+		play_cue("serve" if operation == "refrigerate" else operation)
 	match operation:
 		"preheat":
 			Props.print_label(self,"۱۷۵ °C",OVEN+Vector3(-.54,.34,0),.00065)
@@ -152,10 +168,10 @@ func cook(operation: String) -> void:
 			await finish_cue()
 			for kind in ["CakeFlour","CasterSugar","NaturalCocoa","BakingSoda","FineSalt"]:
 				var readout := picked.Scale.node.get_child(-1) as Label3D
-				readout.text = "۰ گرم"
+				readout.text = "%s ۰ گرم" % Inventory.NAMES.get(kind,kind)
 				play_cue("add_"+kind)
 				await portion(kind,bowl)
-				readout.text = materials[kind].Amount
+				readout.text = weight_label(kind)
 				await finish_cue()
 			clear_layers()
 			mixture = Props.ring(bowl,.081,.090,.061,.012,Props.finish(Color("#977967"),0,Vector2(7,7)))
@@ -225,11 +241,22 @@ func cook(operation: String) -> void:
 			await slide(sponge,"global_position",rack.global_position+Vector3.UP*.02,.45)
 		"decorate":
 			await decorate_cake()
-		"serve":
-			var plate: Node3D = picked.CakePlate.node
-			await slide(sponge,"global_position",plate.global_position+Vector3.UP*.022,.5)
-			sponge.reparent(plate)
+		"refrigerate":
+			var tray: Node3D = picked.CakeTray.node
+			await slide(sponge,"global_position",tray.global_position+Vector3.UP*.022,.5)
+			sponge.reparent(tray)
 			await refrigerate()
+		"load_cart":
+			await slide(display_hinge,"rotation:y",-1.56,.45)
+			await super.cook("load_cart")
+			await slide(display_hinge,"rotation:y",0.,.45)
+		"bring_cart":
+			var tray: Node3D = picked.CakeTray.node
+			var stop := tray.global_position + Vector3.BACK*1.4
+			stop.y = service.cart.global_position.y
+			await service.drive(stop,camera)
+		"push_cart","deliver_table":
+			await super.cook(operation)
 	await finish_cue()
 	caption.hide()
 
@@ -239,19 +266,19 @@ func refrigerate() -> void:
 	for shelf: Node3D in display.find_children("Chilled shelf*","MeshInstance3D",true,false):
 		if not top or shelf.global_position.y > top.global_position.y:
 			top = shelf
-	var hinge := Node3D.new()
-	display.add_child(hinge)
-	hinge.position = Vector3(-.89,0,.37)
+	display_hinge = Node3D.new()
+	display.add_child(display_hinge)
+	display_hinge.position = Vector3(-.89,0,.37)
 	for panel: MeshInstance3D in display.find_children("*","MeshInstance3D",true,false):
 		if panel.position.x < 0 and (str(panel.name).begins_with("Glass display door") or str(panel.name).begins_with("Door pull") or str(panel.name).begins_with("Door meeting stile")):
-			panel.reparent(hinge)
+			panel.reparent(display_hinge)
 	var landing := top.global_position + Vector3(-.43,.011,0)
-	await transfer(picked.CakePlate,landing+Vector3.BACK*.74,"جلوی یخچال ویترینی")
+	await transfer(picked.CakeTray,landing+Vector3.BACK*.74,"جلوی یخچال ویترینی")
 	await visit(landing+Vector3(.24,.24,1.25),landing,52.)
-	await slide(hinge,"rotation:y",-1.56,.45)
-	await slide(picked.CakePlate.node,"global_position",landing,.65)
-	inventory.move(picked.CakePlate,top,"یخچال ویترینی")
-	await slide(hinge,"rotation:y",0.,.45)
+	await slide(display_hinge,"rotation:y",-1.56,.45)
+	await slide(picked.CakeTray.node,"global_position",landing,.65)
+	inventory.move(picked.CakeTray,top,"یخچال ویترینی")
+	await slide(display_hinge,"rotation:y",0.,.45)
 
 func stir(bowl: Node3D) -> void:
 	caption.text = "با همزن دستی گلوله‌های کاکائو را باز کن." if steps[step].Action == "dry" else "فقط تا ناپدید شدن رگه‌های آرد هم بزن."

@@ -99,8 +99,8 @@
       ],
       "foodscene/chocolate_cake/PastryProps.gd": [
         3135,
-        "c82d74cab995633f67eb99e44b1cfd9b0b6d815f8b21247af536c22928aa6211",
-        "a9e4b6f2ca7140cb5347d45fe6dbd0c28e49b38742c01c5e62c9b890a437f000"
+        "870262d84f2ff8be0e0f3e2df940cec22907256f8fa03a2a983c1b1c430de7ef",
+        "fb953781b9bdab8f44b5041a8ac376028a76dd2c92e17add05304faa58927b6e"
       ],
       "foodscene/joojeh_kabab/KababProps.gd": [
         6272,
@@ -113,9 +113,9 @@
         "aaac5352020d39a274f847f70e7e63b2da486406cab646df533657128f28000c"
       ],
       "foodscene/shared/RecipeFlow.gd": [
-        30092,
-        "5183701017932e917e662f18a941707118232b827aa7cc9061bfca45269cf0e4",
-        "ab5a7f38a096e348449a1c27106153c191b7f2d25164ec46967b737ba07f26f1"
+        30095,
+        "05187e8c1c04430a9fdf0d260bf13f53ca8fac7779fa86da378dbdb362725548",
+        "a5be99a80cb7847df1b2afd11ac6c2d747f4d3bf9638b8382f7d08c7ccd28460"
       ],
       "foodscene/shared/sound/BlackPepper_Cumin_Paprika_Salt_Turmeric.mp3": [
         32688,
@@ -166,7 +166,7 @@
         "5408322acd5760a5e7093dd74f3822fe5b8b98eb28c4e6cbb733831ed6885d6a"
       ]
     },
-    "modelArchiveSha256": "7bc2913dd131636cb2f030917626254a834650a26eda0913196a2725c8430a87",
+    "modelArchiveSha256": "4b163a8c718983b627046d65f408fbb95900250eb3385c0c4aeb5a6b495ec8d4",
     "RequiredPay": "free"
   },
   {
@@ -239,8 +239,8 @@
     "checksums": {
       "foodscene/chocolate_cake/PastryProps.gd": [
         3135,
-        "c82d74cab995633f67eb99e44b1cfd9b0b6d815f8b21247af536c22928aa6211",
-        "a9e4b6f2ca7140cb5347d45fe6dbd0c28e49b38742c01c5e62c9b890a437f000"
+        "870262d84f2ff8be0e0f3e2df940cec22907256f8fa03a2a983c1b1c430de7ef",
+        "fb953781b9bdab8f44b5041a8ac376028a76dd2c92e17add05304faa58927b6e"
       ],
       "foodscene/joojeh_kabab/KababProps.gd": [
         6272,
@@ -363,9 +363,9 @@
         "aaac5352020d39a274f847f70e7e63b2da486406cab646df533657128f28000c"
       ],
       "foodscene/shared/RecipeFlow.gd": [
-        30092,
-        "5183701017932e917e662f18a941707118232b827aa7cc9061bfca45269cf0e4",
-        "ab5a7f38a096e348449a1c27106153c191b7f2d25164ec46967b737ba07f26f1"
+        30095,
+        "05187e8c1c04430a9fdf0d260bf13f53ca8fac7779fa86da378dbdb362725548",
+        "a5be99a80cb7847df1b2afd11ac6c2d747f4d3bf9638b8382f7d08c7ccd28460"
       ],
       "foodscene/shared/sound/BlackPepper_Cumin_Paprika_Salt_Turmeric.mp3": [
         32688,
@@ -416,7 +416,7 @@
         "5408322acd5760a5e7093dd74f3822fe5b8b98eb28c4e6cbb733831ed6885d6a"
       ]
     },
-    "modelArchiveSha256": "7bc2913dd131636cb2f030917626254a834650a26eda0913196a2725c8430a87",
+    "modelArchiveSha256": "4b163a8c718983b627046d65f408fbb95900250eb3385c0c4aeb5a6b495ec8d4",
     "RequiredPay": "free"
   },
   {
@@ -424,7 +424,7 @@
     "category": "صبحانه",
     "version": 1,
     "needToUpdate": false,
-    "modelArchiveSha256": "7bc2913dd131636cb2f030917626254a834650a26eda0913196a2725c8430a87",
+    "modelArchiveSha256": "4b163a8c718983b627046d65f408fbb95900250eb3385c0c4aeb5a6b495ec8d4",
     "RequiredPay": "free"
   },
   {
@@ -530,8 +530,8 @@
     "checksums": {
       "foodscene/chocolate_cake/PastryProps.gd": [
         3135,
-        "c82d74cab995633f67eb99e44b1cfd9b0b6d815f8b21247af536c22928aa6211",
-        "a9e4b6f2ca7140cb5347d45fe6dbd0c28e49b38742c01c5e62c9b890a437f000"
+        "870262d84f2ff8be0e0f3e2df940cec22907256f8fa03a2a983c1b1c430de7ef",
+        "fb953781b9bdab8f44b5041a8ac376028a76dd2c92e17add05304faa58927b6e"
       ],
       "foodscene/joojeh_kabab/JoojehKabab.gd": [
         20095,
@@ -721,9 +721,9 @@
         "4b127331e608f089331035dd89bc8f9c436973d6a299f663d07102d4163509f7"
       ],
       "foodscene/makaroni/Makaroni.gd": [
-        12272,
-        "235cdaf9421087f739bfce01026e3413a11446f1ba121c2fdbb337fdda21a7f2",
-        "39ab81d6ad3208481937a057b21537e5637d10365f2e34bbee9c4dcf26d40b6a"
+        12334,
+        "598b84e3ff97fd801f202bb551c3782c56974b9672a937d6cc4f90cec05e4583",
+        "139db58cfb93229bba464f8d9e1a1520139e7eeb231e264c07b62b1141be5281"
       ],
       "foodscene/shared/CounterFoodProps.gd": [
         6201,
@@ -731,9 +731,9 @@
         "aaac5352020d39a274f847f70e7e63b2da486406cab646df533657128f28000c"
       ],
       "foodscene/shared/RecipeFlow.gd": [
-        30092,
-        "5183701017932e917e662f18a941707118232b827aa7cc9061bfca45269cf0e4",
-        "ab5a7f38a096e348449a1c27106153c191b7f2d25164ec46967b737ba07f26f1"
+        30095,
+        "05187e8c1c04430a9fdf0d260bf13f53ca8fac7779fa86da378dbdb362725548",
+        "a5be99a80cb7847df1b2afd11ac6c2d747f4d3bf9638b8382f7d08c7ccd28460"
       ],
       "foodscene/shared/sound/BlackPepper_Cumin_Paprika_Salt_Turmeric.mp3": [
         32688,
@@ -784,7 +784,7 @@
         "5408322acd5760a5e7093dd74f3822fe5b8b98eb28c4e6cbb733831ed6885d6a"
       ]
     },
-    "modelArchiveSha256": "7bc2913dd131636cb2f030917626254a834650a26eda0913196a2725c8430a87",
+    "modelArchiveSha256": "4b163a8c718983b627046d65f408fbb95900250eb3385c0c4aeb5a6b495ec8d4",
     "RequiredPay": "free"
   },
   {
@@ -900,8 +900,8 @@
     "checksums": {
       "foodscene/chocolate_cake/PastryProps.gd": [
         3135,
-        "c82d74cab995633f67eb99e44b1cfd9b0b6d815f8b21247af536c22928aa6211",
-        "a9e4b6f2ca7140cb5347d45fe6dbd0c28e49b38742c01c5e62c9b890a437f000"
+        "870262d84f2ff8be0e0f3e2df940cec22907256f8fa03a2a983c1b1c430de7ef",
+        "fb953781b9bdab8f44b5041a8ac376028a76dd2c92e17add05304faa58927b6e"
       ],
       "foodscene/joojeh_kabab/KababProps.gd": [
         6272,
@@ -909,9 +909,9 @@
         "2361055c9b3ab140540a846d275018c66a5ac95f7c8763fe85dfc1b4e124b3de"
       ],
       "foodscene/makaroni/Makaroni.gd": [
-        12272,
-        "235cdaf9421087f739bfce01026e3413a11446f1ba121c2fdbb337fdda21a7f2",
-        "39ab81d6ad3208481937a057b21537e5637d10365f2e34bbee9c4dcf26d40b6a"
+        12334,
+        "598b84e3ff97fd801f202bb551c3782c56974b9672a937d6cc4f90cec05e4583",
+        "139db58cfb93229bba464f8d9e1a1520139e7eeb231e264c07b62b1141be5281"
       ],
       "foodscene/makaroni/makaroni_Manifest.txt": [
         27994,
@@ -1156,9 +1156,9 @@
         "aaac5352020d39a274f847f70e7e63b2da486406cab646df533657128f28000c"
       ],
       "foodscene/shared/RecipeFlow.gd": [
-        30092,
-        "5183701017932e917e662f18a941707118232b827aa7cc9061bfca45269cf0e4",
-        "ab5a7f38a096e348449a1c27106153c191b7f2d25164ec46967b737ba07f26f1"
+        30095,
+        "05187e8c1c04430a9fdf0d260bf13f53ca8fac7779fa86da378dbdb362725548",
+        "a5be99a80cb7847df1b2afd11ac6c2d747f4d3bf9638b8382f7d08c7ccd28460"
       ],
       "foodscene/shared/sound/BlackPepper_Cumin_Paprika_Salt_Turmeric.mp3": [
         32688,
@@ -1209,7 +1209,7 @@
         "5408322acd5760a5e7093dd74f3822fe5b8b98eb28c4e6cbb733831ed6885d6a"
       ]
     },
-    "modelArchiveSha256": "7bc2913dd131636cb2f030917626254a834650a26eda0913196a2725c8430a87",
+    "modelArchiveSha256": "4b163a8c718983b627046d65f408fbb95900250eb3385c0c4aeb5a6b495ec8d4",
     "RequiredPay": "free"
   },
   {
@@ -1217,7 +1217,7 @@
     "category": "غذای اصلی",
     "version": 2,
     "needToUpdate": false,
-    "modelArchiveSha256": "7bc2913dd131636cb2f030917626254a834650a26eda0913196a2725c8430a87",
+    "modelArchiveSha256": "4b163a8c718983b627046d65f408fbb95900250eb3385c0c4aeb5a6b495ec8d4",
     "RequiredPay": "free",
     "Id": "zereshk_polo",
     "ScriptPath": "foodscene/zereshk_polo/ZereshkPolo.gd",
@@ -1274,8 +1274,8 @@
     "checksums": {
       "foodscene/chocolate_cake/PastryProps.gd": [
         3135,
-        "c82d74cab995633f67eb99e44b1cfd9b0b6d815f8b21247af536c22928aa6211",
-        "a9e4b6f2ca7140cb5347d45fe6dbd0c28e49b38742c01c5e62c9b890a437f000"
+        "870262d84f2ff8be0e0f3e2df940cec22907256f8fa03a2a983c1b1c430de7ef",
+        "fb953781b9bdab8f44b5041a8ac376028a76dd2c92e17add05304faa58927b6e"
       ],
       "foodscene/joojeh_kabab/JoojehKabab.gd": [
         20095,
@@ -1288,9 +1288,9 @@
         "2361055c9b3ab140540a846d275018c66a5ac95f7c8763fe85dfc1b4e124b3de"
       ],
       "foodscene/makaroni/Makaroni.gd": [
-        12272,
-        "235cdaf9421087f739bfce01026e3413a11446f1ba121c2fdbb337fdda21a7f2",
-        "39ab81d6ad3208481937a057b21537e5637d10365f2e34bbee9c4dcf26d40b6a"
+        12334,
+        "598b84e3ff97fd801f202bb551c3782c56974b9672a937d6cc4f90cec05e4583",
+        "139db58cfb93229bba464f8d9e1a1520139e7eeb231e264c07b62b1141be5281"
       ],
       "foodscene/shared/CounterFoodProps.gd": [
         6201,
@@ -1303,9 +1303,9 @@
         "ace2d287bc35e6ee0f35a7ab9e6df967cbd81380b89441c63971420c1d921545"
       ],
       "foodscene/shared/RecipeFlow.gd": [
-        30092,
-        "5183701017932e917e662f18a941707118232b827aa7cc9061bfca45269cf0e4",
-        "ab5a7f38a096e348449a1c27106153c191b7f2d25164ec46967b737ba07f26f1"
+        30095,
+        "05187e8c1c04430a9fdf0d260bf13f53ca8fac7779fa86da378dbdb362725548",
+        "a5be99a80cb7847df1b2afd11ac6c2d747f4d3bf9638b8382f7d08c7ccd28460"
       ],
       "foodscene/shared/sound/BlackPepper_Cumin_Paprika_Salt_Turmeric.mp3": [
         32688,
@@ -1372,7 +1372,7 @@
     "category": "غذای اصلی",
     "version": 2,
     "needToUpdate": false,
-    "modelArchiveSha256": "7bc2913dd131636cb2f030917626254a834650a26eda0913196a2725c8430a87",
+    "modelArchiveSha256": "4b163a8c718983b627046d65f408fbb95900250eb3385c0c4aeb5a6b495ec8d4",
     "RequiredPay": "free",
     "Id": "ghormeh_sabzi",
     "ScriptPath": "foodscene/ghormeh_sabzi/GhormehSabzi.gd",
@@ -1429,8 +1429,8 @@
     "checksums": {
       "foodscene/chocolate_cake/PastryProps.gd": [
         3135,
-        "c82d74cab995633f67eb99e44b1cfd9b0b6d815f8b21247af536c22928aa6211",
-        "a9e4b6f2ca7140cb5347d45fe6dbd0c28e49b38742c01c5e62c9b890a437f000"
+        "870262d84f2ff8be0e0f3e2df940cec22907256f8fa03a2a983c1b1c430de7ef",
+        "fb953781b9bdab8f44b5041a8ac376028a76dd2c92e17add05304faa58927b6e"
       ],
       "foodscene/ghormeh_sabzi/GhormehSabzi.gd": [
         54,
@@ -1453,9 +1453,9 @@
         "2361055c9b3ab140540a846d275018c66a5ac95f7c8763fe85dfc1b4e124b3de"
       ],
       "foodscene/makaroni/Makaroni.gd": [
-        12272,
-        "235cdaf9421087f739bfce01026e3413a11446f1ba121c2fdbb337fdda21a7f2",
-        "39ab81d6ad3208481937a057b21537e5637d10365f2e34bbee9c4dcf26d40b6a"
+        12334,
+        "598b84e3ff97fd801f202bb551c3782c56974b9672a937d6cc4f90cec05e4583",
+        "139db58cfb93229bba464f8d9e1a1520139e7eeb231e264c07b62b1141be5281"
       ],
       "foodscene/shared/CounterFoodProps.gd": [
         6201,
@@ -1468,9 +1468,9 @@
         "ace2d287bc35e6ee0f35a7ab9e6df967cbd81380b89441c63971420c1d921545"
       ],
       "foodscene/shared/RecipeFlow.gd": [
-        30092,
-        "5183701017932e917e662f18a941707118232b827aa7cc9061bfca45269cf0e4",
-        "ab5a7f38a096e348449a1c27106153c191b7f2d25164ec46967b737ba07f26f1"
+        30095,
+        "05187e8c1c04430a9fdf0d260bf13f53ca8fac7779fa86da378dbdb362725548",
+        "a5be99a80cb7847df1b2afd11ac6c2d747f4d3bf9638b8382f7d08c7ccd28460"
       ],
       "foodscene/shared/sound/BlackPepper_Cumin_Paprika_Salt_Turmeric.mp3": [
         32688,
@@ -1579,8 +1579,8 @@
     "checksums": {
       "foodscene/chocolate_cake/PastryProps.gd": [
         3135,
-        "c82d74cab995633f67eb99e44b1cfd9b0b6d815f8b21247af536c22928aa6211",
-        "a9e4b6f2ca7140cb5347d45fe6dbd0c28e49b38742c01c5e62c9b890a437f000"
+        "870262d84f2ff8be0e0f3e2df940cec22907256f8fa03a2a983c1b1c430de7ef",
+        "fb953781b9bdab8f44b5041a8ac376028a76dd2c92e17add05304faa58927b6e"
       ],
       "foodscene/fried_chicken/FriedChicken.gd": [
         48,
@@ -1602,9 +1602,9 @@
         "2361055c9b3ab140540a846d275018c66a5ac95f7c8763fe85dfc1b4e124b3de"
       ],
       "foodscene/makaroni/Makaroni.gd": [
-        12272,
-        "235cdaf9421087f739bfce01026e3413a11446f1ba121c2fdbb337fdda21a7f2",
-        "39ab81d6ad3208481937a057b21537e5637d10365f2e34bbee9c4dcf26d40b6a"
+        12334,
+        "598b84e3ff97fd801f202bb551c3782c56974b9672a937d6cc4f90cec05e4583",
+        "139db58cfb93229bba464f8d9e1a1520139e7eeb231e264c07b62b1141be5281"
       ],
       "foodscene/shared/CounterFoodProps.gd": [
         6201,
@@ -1617,9 +1617,9 @@
         "1f9c9e877bb374c0d7fc215f46002beec1ff8435792686448b8db00b6fec5b37"
       ],
       "foodscene/shared/RecipeFlow.gd": [
-        30092,
-        "5183701017932e917e662f18a941707118232b827aa7cc9061bfca45269cf0e4",
-        "ab5a7f38a096e348449a1c27106153c191b7f2d25164ec46967b737ba07f26f1"
+        30095,
+        "05187e8c1c04430a9fdf0d260bf13f53ca8fac7779fa86da378dbdb362725548",
+        "a5be99a80cb7847df1b2afd11ac6c2d747f4d3bf9638b8382f7d08c7ccd28460"
       ],
       "foodscene/shared/sound/BlackPepper_Cumin_Paprika_Salt_Turmeric.mp3": [
         32688,
@@ -1670,7 +1670,7 @@
         "5408322acd5760a5e7093dd74f3822fe5b8b98eb28c4e6cbb733831ed6885d6a"
       ]
     },
-    "modelArchiveSha256": "7bc2913dd131636cb2f030917626254a834650a26eda0913196a2725c8430a87",
+    "modelArchiveSha256": "4b163a8c718983b627046d65f408fbb95900250eb3385c0c4aeb5a6b495ec8d4",
     "RequiredPay": "free"
   },
   {
@@ -1724,8 +1724,8 @@
     "checksums": {
       "foodscene/chocolate_cake/PastryProps.gd": [
         3135,
-        "c82d74cab995633f67eb99e44b1cfd9b0b6d815f8b21247af536c22928aa6211",
-        "a9e4b6f2ca7140cb5347d45fe6dbd0c28e49b38742c01c5e62c9b890a437f000"
+        "870262d84f2ff8be0e0f3e2df940cec22907256f8fa03a2a983c1b1c430de7ef",
+        "fb953781b9bdab8f44b5041a8ac376028a76dd2c92e17add05304faa58927b6e"
       ],
       "foodscene/hot_dog/HotDog.gd": [
         48,
@@ -1747,9 +1747,9 @@
         "2361055c9b3ab140540a846d275018c66a5ac95f7c8763fe85dfc1b4e124b3de"
       ],
       "foodscene/makaroni/Makaroni.gd": [
-        12272,
-        "235cdaf9421087f739bfce01026e3413a11446f1ba121c2fdbb337fdda21a7f2",
-        "39ab81d6ad3208481937a057b21537e5637d10365f2e34bbee9c4dcf26d40b6a"
+        12334,
+        "598b84e3ff97fd801f202bb551c3782c56974b9672a937d6cc4f90cec05e4583",
+        "139db58cfb93229bba464f8d9e1a1520139e7eeb231e264c07b62b1141be5281"
       ],
       "foodscene/shared/CounterFoodProps.gd": [
         6201,
@@ -1762,9 +1762,9 @@
         "1f9c9e877bb374c0d7fc215f46002beec1ff8435792686448b8db00b6fec5b37"
       ],
       "foodscene/shared/RecipeFlow.gd": [
-        30092,
-        "5183701017932e917e662f18a941707118232b827aa7cc9061bfca45269cf0e4",
-        "ab5a7f38a096e348449a1c27106153c191b7f2d25164ec46967b737ba07f26f1"
+        30095,
+        "05187e8c1c04430a9fdf0d260bf13f53ca8fac7779fa86da378dbdb362725548",
+        "a5be99a80cb7847df1b2afd11ac6c2d747f4d3bf9638b8382f7d08c7ccd28460"
       ],
       "foodscene/shared/sound/BlackPepper_Cumin_Paprika_Salt_Turmeric.mp3": [
         32688,
@@ -1815,7 +1815,7 @@
         "5408322acd5760a5e7093dd74f3822fe5b8b98eb28c4e6cbb733831ed6885d6a"
       ]
     },
-    "modelArchiveSha256": "7bc2913dd131636cb2f030917626254a834650a26eda0913196a2725c8430a87",
+    "modelArchiveSha256": "4b163a8c718983b627046d65f408fbb95900250eb3385c0c4aeb5a6b495ec8d4",
     "RequiredPay": "free"
   },
   {
@@ -1823,7 +1823,7 @@
     "Name": "مارگاریتا",
     "ScriptPath": "foodscene/margherita/Margherita.gd",
     "category": "پیتزا",
-    "version": 2,
+    "version": 3,
     "needToUpdate": false,
     "assets": {
       "files": [
@@ -1881,7 +1881,6 @@
         "PizzaBox",
         "PizzaPeel",
         "PizzaRocker",
-        "PizzaSauce",
         "RollingPin",
         "ServingBoard"
       ],
@@ -1902,8 +1901,8 @@
       ],
       "foodscene/chocolate_cake/PastryProps.gd": [
         3135,
-        "c82d74cab995633f67eb99e44b1cfd9b0b6d815f8b21247af536c22928aa6211",
-        "a9e4b6f2ca7140cb5347d45fe6dbd0c28e49b38742c01c5e62c9b890a437f000"
+        "870262d84f2ff8be0e0f3e2df940cec22907256f8fa03a2a983c1b1c430de7ef",
+        "fb953781b9bdab8f44b5041a8ac376028a76dd2c92e17add05304faa58927b6e"
       ],
       "foodscene/joojeh_kabab/KababProps.gd": [
         6272,
@@ -1911,14 +1910,14 @@
         "2361055c9b3ab140540a846d275018c66a5ac95f7c8763fe85dfc1b4e124b3de"
       ],
       "foodscene/margherita/Margherita.gd": [
-        18575,
-        "3d72a572e2e63b9aaaeb835bb0b883aa04c0ee599fcb8f171ae05f0b7c0eaf27",
-        "dee0e9ab29be08803889108fb8c46e8ae07ad79da3d734bea3cc0c4a7b561246"
+        18571,
+        "becedfe128ed8e7ab8ee585c2aac0f1ecd330ea913736d9ee767a11fa5ebee24",
+        "9e25366f75d045262a3c69bea15d92d1d2c62f5ee820f764c9404276b156954c"
       ],
       "foodscene/margherita/margherita_Manifest.txt": [
-        13310,
-        "9c7a89b19a13698aa2c004841c0228fea8424d168032e7bbe54859628567fed7",
-        "d6894e93e2b6d0781a14a285362cdf39481745943dda5cbda6e7abf7af693d2b"
+        13300,
+        "bfa03e0cb489918faf7be238577f6a3c9834d6b531a1d31c38e3362646550440",
+        "08fe9c37202de7554cb9db39c7f5542c8fefee4c7bd643bd82b8964bcf911702"
       ],
       "foodscene/margherita/sound/Mozzarella.wav": [
         182094,
@@ -2002,9 +2001,9 @@
         "aaac5352020d39a274f847f70e7e63b2da486406cab646df533657128f28000c"
       ],
       "foodscene/shared/RecipeFlow.gd": [
-        30092,
-        "5183701017932e917e662f18a941707118232b827aa7cc9061bfca45269cf0e4",
-        "ab5a7f38a096e348449a1c27106153c191b7f2d25164ec46967b737ba07f26f1"
+        30095,
+        "05187e8c1c04430a9fdf0d260bf13f53ca8fac7779fa86da378dbdb362725548",
+        "a5be99a80cb7847df1b2afd11ac6c2d747f4d3bf9638b8382f7d08c7ccd28460"
       ],
       "foodscene/shared/sound/BlackPepper_Cumin_Paprika_Salt_Turmeric.mp3": [
         32688,
@@ -2055,7 +2054,7 @@
         "5408322acd5760a5e7093dd74f3822fe5b8b98eb28c4e6cbb733831ed6885d6a"
       ]
     },
-    "modelArchiveSha256": "7bc2913dd131636cb2f030917626254a834650a26eda0913196a2725c8430a87",
+    "modelArchiveSha256": "4b163a8c718983b627046d65f408fbb95900250eb3385c0c4aeb5a6b495ec8d4",
     "RequiredPay": "free"
   },
   {
@@ -2063,7 +2062,7 @@
     "Name": "پیتزای سبزیجات",
     "ScriptPath": "foodscene/vegetable_pizza/VegetablePizza.gd",
     "category": "پیتزا",
-    "version": 2,
+    "version": 3,
     "needToUpdate": false,
     "assets": {
       "files": [
@@ -2125,14 +2124,12 @@
         "KetchupBottle",
         "KetchupPacket",
         "MayoPacket",
-        "Mozzarella",
         "Mushrooms",
         "MustardBottle",
         "Olives",
         "PizzaBox",
         "PizzaPeel",
         "PizzaRocker",
-        "PizzaSauce",
         "RollingPin",
         "ServingBoard",
         "ShreddedMozzarella"
@@ -2154,8 +2151,8 @@
       ],
       "foodscene/chocolate_cake/PastryProps.gd": [
         3135,
-        "c82d74cab995633f67eb99e44b1cfd9b0b6d815f8b21247af536c22928aa6211",
-        "a9e4b6f2ca7140cb5347d45fe6dbd0c28e49b38742c01c5e62c9b890a437f000"
+        "870262d84f2ff8be0e0f3e2df940cec22907256f8fa03a2a983c1b1c430de7ef",
+        "fb953781b9bdab8f44b5041a8ac376028a76dd2c92e17add05304faa58927b6e"
       ],
       "foodscene/joojeh_kabab/KababProps.gd": [
         6272,
@@ -2163,9 +2160,9 @@
         "2361055c9b3ab140540a846d275018c66a5ac95f7c8763fe85dfc1b4e124b3de"
       ],
       "foodscene/margherita/Margherita.gd": [
-        18575,
-        "3d72a572e2e63b9aaaeb835bb0b883aa04c0ee599fcb8f171ae05f0b7c0eaf27",
-        "dee0e9ab29be08803889108fb8c46e8ae07ad79da3d734bea3cc0c4a7b561246"
+        18571,
+        "becedfe128ed8e7ab8ee585c2aac0f1ecd330ea913736d9ee767a11fa5ebee24",
+        "9e25366f75d045262a3c69bea15d92d1d2c62f5ee820f764c9404276b156954c"
       ],
       "foodscene/margherita/sound/Mozzarella.wav": [
         182094,
@@ -2245,9 +2242,9 @@
         "aaac5352020d39a274f847f70e7e63b2da486406cab646df533657128f28000c"
       ],
       "foodscene/shared/RecipeFlow.gd": [
-        30092,
-        "5183701017932e917e662f18a941707118232b827aa7cc9061bfca45269cf0e4",
-        "ab5a7f38a096e348449a1c27106153c191b7f2d25164ec46967b737ba07f26f1"
+        30095,
+        "05187e8c1c04430a9fdf0d260bf13f53ca8fac7779fa86da378dbdb362725548",
+        "a5be99a80cb7847df1b2afd11ac6c2d747f4d3bf9638b8382f7d08c7ccd28460"
       ],
       "foodscene/shared/sound/BlackPepper_Cumin_Paprika_Salt_Turmeric.mp3": [
         32688,
@@ -2335,12 +2332,12 @@
         "9af414c040d4bb8b6d34a18dfd4288c53a4506b583a06ba472246d4ed9c2ab59"
       ],
       "foodscene/vegetable_pizza/vegetable_pizza_Manifest.txt": [
-        11529,
-        "7b426f707fbfab3fa7f5a906c812bbc25f0730cd6e5dea316b1bac1da263d590",
-        "b407a61fb3392ac2b243f12387d8f18375f13ad1cfb378a272562e9fbdd0735d"
+        11542,
+        "b902861acaac340af577e51b35f8e33bb77d83027e4011664f5a7d1e4d594027",
+        "1122400a272eabe28f6df8e3fb018cbc596dc4e20b80ac8874d16eabd26a133c"
       ]
     },
-    "modelArchiveSha256": "7bc2913dd131636cb2f030917626254a834650a26eda0913196a2725c8430a87",
+    "modelArchiveSha256": "4b163a8c718983b627046d65f408fbb95900250eb3385c0c4aeb5a6b495ec8d4",
     "RequiredPay": "free"
   },
   {
@@ -2348,7 +2345,7 @@
     "Name": "پیتزای کالباس",
     "ScriptPath": "foodscene/mortadella_pizza/MortadellaPizza.gd",
     "category": "پیتزا",
-    "version": 2,
+    "version": 3,
     "needToUpdate": false,
     "assets": {
       "files": [
@@ -2412,7 +2409,6 @@
         "PizzaBox",
         "PizzaPeel",
         "PizzaRocker",
-        "PizzaSauce",
         "RollingPin",
         "ServingBoard",
         "TableKnife"
@@ -2434,8 +2430,8 @@
       ],
       "foodscene/chocolate_cake/PastryProps.gd": [
         3135,
-        "c82d74cab995633f67eb99e44b1cfd9b0b6d815f8b21247af536c22928aa6211",
-        "a9e4b6f2ca7140cb5347d45fe6dbd0c28e49b38742c01c5e62c9b890a437f000"
+        "870262d84f2ff8be0e0f3e2df940cec22907256f8fa03a2a983c1b1c430de7ef",
+        "fb953781b9bdab8f44b5041a8ac376028a76dd2c92e17add05304faa58927b6e"
       ],
       "foodscene/joojeh_kabab/KababProps.gd": [
         6272,
@@ -2443,9 +2439,9 @@
         "2361055c9b3ab140540a846d275018c66a5ac95f7c8763fe85dfc1b4e124b3de"
       ],
       "foodscene/margherita/Margherita.gd": [
-        18575,
-        "3d72a572e2e63b9aaaeb835bb0b883aa04c0ee599fcb8f171ae05f0b7c0eaf27",
-        "dee0e9ab29be08803889108fb8c46e8ae07ad79da3d734bea3cc0c4a7b561246"
+        18571,
+        "becedfe128ed8e7ab8ee585c2aac0f1ecd330ea913736d9ee767a11fa5ebee24",
+        "9e25366f75d045262a3c69bea15d92d1d2c62f5ee820f764c9404276b156954c"
       ],
       "foodscene/margherita/sound/Mozzarella.wav": [
         182094,
@@ -2525,9 +2521,9 @@
         "d51de9d90adfc65ed779482553d89a6f1d6b7e224646eacf4bc9d231182ccfa1"
       ],
       "foodscene/mortadella_pizza/mortadella_pizza_Manifest.txt": [
-        9433,
-        "5aec27587eb8018118811eb6f54b801079725b3199da3480fe156d5ac4de168f",
-        "4b81a767edaa50ec44d9d0e68c84a1e1c5f0eff2bd8b69f35d16615f49663b1e"
+        9462,
+        "9cdcaa7d80afcbb2ba9b1541bd0f5834ff77f09a9f1fc6c87090e5853f7d1b6b",
+        "bde6e9fa39e432c20523fd26c85985ad79901efb4558baa2aab8d34d7885ef03"
       ],
       "foodscene/mortadella_pizza/sound/Mortadella.wav": [
         271950,
@@ -2555,9 +2551,9 @@
         "aaac5352020d39a274f847f70e7e63b2da486406cab646df533657128f28000c"
       ],
       "foodscene/shared/RecipeFlow.gd": [
-        30092,
-        "5183701017932e917e662f18a941707118232b827aa7cc9061bfca45269cf0e4",
-        "ab5a7f38a096e348449a1c27106153c191b7f2d25164ec46967b737ba07f26f1"
+        30095,
+        "05187e8c1c04430a9fdf0d260bf13f53ca8fac7779fa86da378dbdb362725548",
+        "a5be99a80cb7847df1b2afd11ac6c2d747f4d3bf9638b8382f7d08c7ccd28460"
       ],
       "foodscene/shared/sound/BlackPepper_Cumin_Paprika_Salt_Turmeric.mp3": [
         32688,
@@ -2612,7 +2608,7 @@
         "270d15442d4eaf81f7de69568f8f30c60e50386f296d8f6db313c084c8d3567c"
       ]
     },
-    "modelArchiveSha256": "7bc2913dd131636cb2f030917626254a834650a26eda0913196a2725c8430a87",
+    "modelArchiveSha256": "4b163a8c718983b627046d65f408fbb95900250eb3385c0c4aeb5a6b495ec8d4",
     "RequiredPay": "free"
   },
   {
@@ -2620,7 +2616,7 @@
     "Name": "پیتزای سوسیس",
     "ScriptPath": "foodscene/sausage_pizza/SausagePizza.gd",
     "category": "پیتزا",
-    "version": 2,
+    "version": 3,
     "needToUpdate": false,
     "assets": {
       "files": [
@@ -2683,7 +2679,6 @@
         "PizzaBox",
         "PizzaPeel",
         "PizzaRocker",
-        "PizzaSauce",
         "RollingPin",
         "Sausage",
         "ServingBoard",
@@ -2706,8 +2701,8 @@
       ],
       "foodscene/chocolate_cake/PastryProps.gd": [
         3135,
-        "c82d74cab995633f67eb99e44b1cfd9b0b6d815f8b21247af536c22928aa6211",
-        "a9e4b6f2ca7140cb5347d45fe6dbd0c28e49b38742c01c5e62c9b890a437f000"
+        "870262d84f2ff8be0e0f3e2df940cec22907256f8fa03a2a983c1b1c430de7ef",
+        "fb953781b9bdab8f44b5041a8ac376028a76dd2c92e17add05304faa58927b6e"
       ],
       "foodscene/joojeh_kabab/KababProps.gd": [
         6272,
@@ -2715,9 +2710,9 @@
         "2361055c9b3ab140540a846d275018c66a5ac95f7c8763fe85dfc1b4e124b3de"
       ],
       "foodscene/margherita/Margherita.gd": [
-        18575,
-        "3d72a572e2e63b9aaaeb835bb0b883aa04c0ee599fcb8f171ae05f0b7c0eaf27",
-        "dee0e9ab29be08803889108fb8c46e8ae07ad79da3d734bea3cc0c4a7b561246"
+        18571,
+        "becedfe128ed8e7ab8ee585c2aac0f1ecd330ea913736d9ee767a11fa5ebee24",
+        "9e25366f75d045262a3c69bea15d92d1d2c62f5ee820f764c9404276b156954c"
       ],
       "foodscene/margherita/sound/Mozzarella.wav": [
         182094,
@@ -2797,9 +2792,9 @@
         "d51de9d90adfc65ed779482553d89a6f1d6b7e224646eacf4bc9d231182ccfa1"
       ],
       "foodscene/sausage_pizza/sausage_pizza_Manifest.txt": [
-        9369,
-        "6dad4ea887b8c94ce8eb55344498857981cc9bb4dce307191ec90c558cd6f1fe",
-        "08dc0904f59bef67c9cc3197f8b893ff8a10287097f50a831b46395087f2be1f"
+        9398,
+        "5d9ecf82aaf04ea2e4d3158e5b5a24bc4499ca935f3aaa554d8c2f3f758ed549",
+        "7927c79ebe3c2504b20f38251c11d9ebfc833c8139dc011df5733c60a8f1bac1"
       ],
       "foodscene/sausage_pizza/sound/Sausage.wav": [
         268494,
@@ -2827,9 +2822,9 @@
         "aaac5352020d39a274f847f70e7e63b2da486406cab646df533657128f28000c"
       ],
       "foodscene/shared/RecipeFlow.gd": [
-        30092,
-        "5183701017932e917e662f18a941707118232b827aa7cc9061bfca45269cf0e4",
-        "ab5a7f38a096e348449a1c27106153c191b7f2d25164ec46967b737ba07f26f1"
+        30095,
+        "05187e8c1c04430a9fdf0d260bf13f53ca8fac7779fa86da378dbdb362725548",
+        "a5be99a80cb7847df1b2afd11ac6c2d747f4d3bf9638b8382f7d08c7ccd28460"
       ],
       "foodscene/shared/sound/BlackPepper_Cumin_Paprika_Salt_Turmeric.mp3": [
         32688,
@@ -2884,7 +2879,7 @@
         "270d15442d4eaf81f7de69568f8f30c60e50386f296d8f6db313c084c8d3567c"
       ]
     },
-    "modelArchiveSha256": "7bc2913dd131636cb2f030917626254a834650a26eda0913196a2725c8430a87",
+    "modelArchiveSha256": "4b163a8c718983b627046d65f408fbb95900250eb3385c0c4aeb5a6b495ec8d4",
     "RequiredPay": "free"
   },
   {
@@ -2892,7 +2887,7 @@
     "Name": "پیتزای رست‌بیف",
     "ScriptPath": "foodscene/roastbeef_pizza/RoastbeefPizza.gd",
     "category": "پیتزا",
-    "version": 2,
+    "version": 3,
     "needToUpdate": false,
     "assets": {
       "files": [
@@ -2954,7 +2949,6 @@
         "PizzaBox",
         "PizzaPeel",
         "PizzaRocker",
-        "PizzaSauce",
         "RoastBeef",
         "RollingPin",
         "ServingBoard"
@@ -2976,8 +2970,8 @@
       ],
       "foodscene/chocolate_cake/PastryProps.gd": [
         3135,
-        "c82d74cab995633f67eb99e44b1cfd9b0b6d815f8b21247af536c22928aa6211",
-        "a9e4b6f2ca7140cb5347d45fe6dbd0c28e49b38742c01c5e62c9b890a437f000"
+        "870262d84f2ff8be0e0f3e2df940cec22907256f8fa03a2a983c1b1c430de7ef",
+        "fb953781b9bdab8f44b5041a8ac376028a76dd2c92e17add05304faa58927b6e"
       ],
       "foodscene/joojeh_kabab/KababProps.gd": [
         6272,
@@ -2985,9 +2979,9 @@
         "2361055c9b3ab140540a846d275018c66a5ac95f7c8763fe85dfc1b4e124b3de"
       ],
       "foodscene/margherita/Margherita.gd": [
-        18575,
-        "3d72a572e2e63b9aaaeb835bb0b883aa04c0ee599fcb8f171ae05f0b7c0eaf27",
-        "dee0e9ab29be08803889108fb8c46e8ae07ad79da3d734bea3cc0c4a7b561246"
+        18571,
+        "becedfe128ed8e7ab8ee585c2aac0f1ecd330ea913736d9ee767a11fa5ebee24",
+        "9e25366f75d045262a3c69bea15d92d1d2c62f5ee820f764c9404276b156954c"
       ],
       "foodscene/margherita/sound/Mozzarella.wav": [
         182094,
@@ -3067,9 +3061,9 @@
         "d51de9d90adfc65ed779482553d89a6f1d6b7e224646eacf4bc9d231182ccfa1"
       ],
       "foodscene/roastbeef_pizza/roastbeef_pizza_Manifest.txt": [
-        8421,
-        "3a3ed1f4fbcdb202eac975f17a85785bf6227980fc0d9545dbd1604f2b4efa68",
-        "e88ce9c0e1dd7dd1b4a91e225c543d60ca14b5ddc3e30eb08b13b0cbe8dc87c1"
+        8450,
+        "56f05a848ec87f15fadaa6056e4f7d2afcdf680775a912952bd66c301ef35cee",
+        "5bc5f5cf974126ad470566cf09da14b7a26f3954d65da0030bfad7ca6147c2f9"
       ],
       "foodscene/roastbeef_pizza/sound/RoastBeef.wav": [
         294990,
@@ -3093,9 +3087,9 @@
         "aaac5352020d39a274f847f70e7e63b2da486406cab646df533657128f28000c"
       ],
       "foodscene/shared/RecipeFlow.gd": [
-        30092,
-        "5183701017932e917e662f18a941707118232b827aa7cc9061bfca45269cf0e4",
-        "ab5a7f38a096e348449a1c27106153c191b7f2d25164ec46967b737ba07f26f1"
+        30095,
+        "05187e8c1c04430a9fdf0d260bf13f53ca8fac7779fa86da378dbdb362725548",
+        "a5be99a80cb7847df1b2afd11ac6c2d747f4d3bf9638b8382f7d08c7ccd28460"
       ],
       "foodscene/shared/sound/BlackPepper_Cumin_Paprika_Salt_Turmeric.mp3": [
         32688,
@@ -3150,7 +3144,7 @@
         "270d15442d4eaf81f7de69568f8f30c60e50386f296d8f6db313c084c8d3567c"
       ]
     },
-    "modelArchiveSha256": "7bc2913dd131636cb2f030917626254a834650a26eda0913196a2725c8430a87",
+    "modelArchiveSha256": "4b163a8c718983b627046d65f408fbb95900250eb3385c0c4aeb5a6b495ec8d4",
     "RequiredPay": "free"
   },
   {
@@ -3158,7 +3152,7 @@
     "category": "پیتزا",
     "version": 1,
     "needToUpdate": false,
-    "modelArchiveSha256": "7bc2913dd131636cb2f030917626254a834650a26eda0913196a2725c8430a87",
+    "modelArchiveSha256": "4b163a8c718983b627046d65f408fbb95900250eb3385c0c4aeb5a6b495ec8d4",
     "RequiredPay": "free"
   },
   {
@@ -3166,7 +3160,7 @@
     "category": "پیتزا",
     "version": 1,
     "needToUpdate": false,
-    "modelArchiveSha256": "7bc2913dd131636cb2f030917626254a834650a26eda0913196a2725c8430a87",
+    "modelArchiveSha256": "4b163a8c718983b627046d65f408fbb95900250eb3385c0c4aeb5a6b495ec8d4",
     "RequiredPay": "free"
   },
   {
@@ -3174,7 +3168,7 @@
     "category": "پیتزا",
     "version": 1,
     "needToUpdate": false,
-    "modelArchiveSha256": "7bc2913dd131636cb2f030917626254a834650a26eda0913196a2725c8430a87",
+    "modelArchiveSha256": "4b163a8c718983b627046d65f408fbb95900250eb3385c0c4aeb5a6b495ec8d4",
     "RequiredPay": "free"
   },
   {
@@ -3182,7 +3176,7 @@
     "category": "سالاد",
     "version": 1,
     "needToUpdate": false,
-    "modelArchiveSha256": "7bc2913dd131636cb2f030917626254a834650a26eda0913196a2725c8430a87",
+    "modelArchiveSha256": "4b163a8c718983b627046d65f408fbb95900250eb3385c0c4aeb5a6b495ec8d4",
     "RequiredPay": "free"
   },
   {
@@ -3190,7 +3184,7 @@
     "category": "سالاد",
     "version": 1,
     "needToUpdate": false,
-    "modelArchiveSha256": "7bc2913dd131636cb2f030917626254a834650a26eda0913196a2725c8430a87",
+    "modelArchiveSha256": "4b163a8c718983b627046d65f408fbb95900250eb3385c0c4aeb5a6b495ec8d4",
     "RequiredPay": "free"
   },
   {
@@ -3198,7 +3192,7 @@
     "category": "شیرینی",
     "version": 1,
     "needToUpdate": false,
-    "modelArchiveSha256": "7bc2913dd131636cb2f030917626254a834650a26eda0913196a2725c8430a87",
+    "modelArchiveSha256": "4b163a8c718983b627046d65f408fbb95900250eb3385c0c4aeb5a6b495ec8d4",
     "RequiredPay": "free"
   },
   {
@@ -3206,7 +3200,7 @@
     "category": "شیرینی",
     "version": 1,
     "needToUpdate": false,
-    "modelArchiveSha256": "7bc2913dd131636cb2f030917626254a834650a26eda0913196a2725c8430a87",
+    "modelArchiveSha256": "4b163a8c718983b627046d65f408fbb95900250eb3385c0c4aeb5a6b495ec8d4",
     "RequiredPay": "free"
   },
   {
@@ -3214,7 +3208,7 @@
     "category": "شیرینی",
     "version": 1,
     "needToUpdate": false,
-    "modelArchiveSha256": "7bc2913dd131636cb2f030917626254a834650a26eda0913196a2725c8430a87",
+    "modelArchiveSha256": "4b163a8c718983b627046d65f408fbb95900250eb3385c0c4aeb5a6b495ec8d4",
     "RequiredPay": "free"
   },
   {
@@ -3222,7 +3216,7 @@
     "category": "شیرینی",
     "version": 1,
     "needToUpdate": false,
-    "modelArchiveSha256": "7bc2913dd131636cb2f030917626254a834650a26eda0913196a2725c8430a87",
+    "modelArchiveSha256": "4b163a8c718983b627046d65f408fbb95900250eb3385c0c4aeb5a6b495ec8d4",
     "RequiredPay": "free"
   },
   {
@@ -3230,7 +3224,7 @@
     "Name": "کیک شکلاتی",
     "ScriptPath": "foodscene/chocolate_cake/ChocolateCake.gd",
     "category": "شیرینی",
-    "version": 2,
+    "version": 5,
     "needToUpdate": false,
     "assets": {
       "files": [
@@ -3295,8 +3289,8 @@
         "BakingSoda",
         "CakeFlour",
         "CakeOil",
-        "CakePlate",
         "CakeTin",
+        "CakeTray",
         "CasterSugar",
         "CoolingRack",
         "FineSalt",
@@ -3316,19 +3310,19 @@
     },
     "checksums": {
       "foodscene/chocolate_cake/ChocolateCake.gd": [
-        15190,
-        "44ce43fba999422fd8cd4fd11808048037cf3868629d0eb124dcd7e820c3641a",
-        "ca9e61445bcd5c330cbec74ab449bec644af5b97bbc439d10f5ad08f14e3ddf5"
+        16169,
+        "6d946113019a785f0c32e4faafa761c9f8ea1fb064e703136f876c359dd8e32c",
+        "74589e8ac6e9c08387bb3b299a440dfe6a5985af9e4cc4c94e373e507d1d666f"
       ],
       "foodscene/chocolate_cake/PastryProps.gd": [
         3135,
-        "c82d74cab995633f67eb99e44b1cfd9b0b6d815f8b21247af536c22928aa6211",
-        "a9e4b6f2ca7140cb5347d45fe6dbd0c28e49b38742c01c5e62c9b890a437f000"
+        "870262d84f2ff8be0e0f3e2df940cec22907256f8fa03a2a983c1b1c430de7ef",
+        "fb953781b9bdab8f44b5041a8ac376028a76dd2c92e17add05304faa58927b6e"
       ],
       "foodscene/chocolate_cake/chocolate_cake_Manifest.txt": [
-        26772,
-        "cc56ee40875103e7709c636b46a3fcec1488ca6f2575d0572b44ddb4da5163c2",
-        "20ff0fc1b88fa137bd3d10e3068701e077ef569105c0702cfb6b662b3702f994"
+        29689,
+        "86823639e3f14d132db2637bf858d1a5b15ab4914d518a49c30da171fd4d88fe",
+        "55a9907e886deb1fc0cebd7d69d9308476f053ca6da98b24608f312dcd535f90"
       ],
       "foodscene/chocolate_cake/sound/BakingSoda.wav": [
         114126,
@@ -3493,9 +3487,9 @@
         "aaac5352020d39a274f847f70e7e63b2da486406cab646df533657128f28000c"
       ],
       "foodscene/shared/RecipeFlow.gd": [
-        30092,
-        "5183701017932e917e662f18a941707118232b827aa7cc9061bfca45269cf0e4",
-        "ab5a7f38a096e348449a1c27106153c191b7f2d25164ec46967b737ba07f26f1"
+        30095,
+        "05187e8c1c04430a9fdf0d260bf13f53ca8fac7779fa86da378dbdb362725548",
+        "a5be99a80cb7847df1b2afd11ac6c2d747f4d3bf9638b8382f7d08c7ccd28460"
       ],
       "foodscene/shared/sound/BlackPepper_Cumin_Paprika_Salt_Turmeric.mp3": [
         32688,
@@ -3546,7 +3540,7 @@
         "5408322acd5760a5e7093dd74f3822fe5b8b98eb28c4e6cbb733831ed6885d6a"
       ]
     },
-    "modelArchiveSha256": "7bc2913dd131636cb2f030917626254a834650a26eda0913196a2725c8430a87",
+    "modelArchiveSha256": "4b163a8c718983b627046d65f408fbb95900250eb3385c0c4aeb5a6b495ec8d4",
     "RequiredPay": "free"
   },
   {
@@ -3554,7 +3548,7 @@
     "category": "نوشیدنی گرم",
     "version": 1,
     "needToUpdate": false,
-    "modelArchiveSha256": "7bc2913dd131636cb2f030917626254a834650a26eda0913196a2725c8430a87",
+    "modelArchiveSha256": "4b163a8c718983b627046d65f408fbb95900250eb3385c0c4aeb5a6b495ec8d4",
     "RequiredPay": "free"
   },
   {
@@ -3562,7 +3556,7 @@
     "category": "نوشیدنی گرم",
     "version": 1,
     "needToUpdate": false,
-    "modelArchiveSha256": "7bc2913dd131636cb2f030917626254a834650a26eda0913196a2725c8430a87",
+    "modelArchiveSha256": "4b163a8c718983b627046d65f408fbb95900250eb3385c0c4aeb5a6b495ec8d4",
     "RequiredPay": "free"
   },
   {
@@ -3570,7 +3564,7 @@
     "category": "نوشیدنی سرد",
     "version": 1,
     "needToUpdate": false,
-    "modelArchiveSha256": "7bc2913dd131636cb2f030917626254a834650a26eda0913196a2725c8430a87",
+    "modelArchiveSha256": "4b163a8c718983b627046d65f408fbb95900250eb3385c0c4aeb5a6b495ec8d4",
     "RequiredPay": "free"
   },
   {
@@ -3578,7 +3572,7 @@
     "category": "نوشیدنی سرد",
     "version": 1,
     "needToUpdate": false,
-    "modelArchiveSha256": "7bc2913dd131636cb2f030917626254a834650a26eda0913196a2725c8430a87",
+    "modelArchiveSha256": "4b163a8c718983b627046d65f408fbb95900250eb3385c0c4aeb5a6b495ec8d4",
     "RequiredPay": "free"
   }
 ]
