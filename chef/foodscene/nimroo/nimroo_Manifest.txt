@@ -148,137 +148,164 @@
     "Folder": "res://Audio/FriedEgg/",
     "Recordings": {
       "res://Audio/FriedEgg/bread.mp3": {
-        "Text": "[warm] بوی نون رو حس می‌کنی؟ 🥖 یه تکه نون از جعبه بردار تا کنار نیمرو بذاریم.",
+        "Text": "بوی نون رو حس می‌کنی؟ <short pause> یه تکه نون از جعبه بردار تا کنار نیمرو بذاریم.",
+        "Style": "Warm, friendly Persian-speaking narrator. Use a conversational pace and clear instructions.",
         "Notes": "راوی؛ فعل دستور را روشن بگو و بین دو حرکت مکث کن.",
         "Source": "Existing FriedEgg.gd line"
       },
       "res://Audio/FriedEgg/bring_cart.mp3": {
-        "Text": "[bright] چرخ سرو رو بیار کنار میز. 🛎️ سفارش مهمون آماده‌ی حرکته!",
+        "Text": "چرخ سرو رو بیار کنار میز. <short pause> سفارش مهمون آمادهٔ حرکته!",
+        "Style": "Bright, upbeat Persian-speaking narrator. Keep the instruction clear and lively.",
         "Notes": "راوی؛ فعل دستور را روشن بگو و بین دو حرکت مکث کن.",
         "Source": "Existing FriedEgg.gd line"
       },
       "res://Audio/FriedEgg/crack_and_season.mp3": {
-        "Text": "[quietly] حالا... تَق! 🥚 تخم مرغ‌ها رو یکی‌یکی توی تابه بشکن. زرده‌ها سالم بمونن! یه ذره هم نمک بپاش.",
+        "Text": "حالا تخم‌مرغ‌ها رو یکی‌یکی توی تابه بشکن. <short pause> مواظب باش زرده‌ها سالم بمونن. بعد کمی نمک بپاش.",
+        "Style": "Calm, attentive Persian-speaking narrator. Speak clearly and gently, with a brief pause between actions.",
         "Notes": "راوی؛ فعل دستور را روشن بگو و بین دو حرکت مکث کن.",
         "Source": "Existing FriedEgg.gd line"
       },
       "res://Audio/FriedEgg/deliver.mp3": {
-        "Text": "[encouraging] آفرین! 👏 حالا بذارش روی میز کار.",
+        "Text": "آفرین! <short pause> حالا بذارش روی میز کار.",
+        "Style": "Encouraging, warm Persian-speaking narrator. Keep the praise brief and natural.",
         "Notes": "راوی؛ فعل دستور را روشن بگو و بین دو حرکت مکث کن.",
         "Source": "Existing FriedEgg.gd line"
       },
       "res://Audio/FriedEgg/deliver_eggs.mp3": {
-        "Text": "[gentle] عالیه! 🥚 حالا هر دو تا رو آروم، کنار هم روی میز بذار.",
+        "Text": "عالیه! <short pause> حالا هر دو تا رو آروم و کنار هم روی میز بذار.",
+        "Style": "Gentle, reassuring Persian-speaking narrator. Speak at an unhurried pace.",
         "Notes": "راوی؛ فعل دستور را روشن بگو و بین دو حرکت مکث کن.",
         "Source": "Existing FriedEgg.gd line"
       },
       "res://Audio/FriedEgg/deliver_table.mp3": {
-        "Text": "[guiding] رسیدیم! سفارش رو از روی چرخ بردار و آروم روی میز مهمون بذار. 👩‍🍳",
+        "Text": "رسیدیم! سفارش رو از روی چرخ بردار و آروم روی میز مهمون بذار.",
+        "Style": "Guiding, friendly Persian-speaking narrator. Give the instruction calmly and clearly.",
         "Notes": "راوی؛ فعل دستور را روشن بگو و بین دو حرکت مکث کن.",
         "Source": "New remake script"
       },
       "res://Audio/FriedEgg/egg.mp3": {
-        "Text": "[playful] درِ یخچال رو باز کن. 🥚 دو تا تخم مرغ از شونه بردار. آروم، که پوسته‌شون سالم بمونه!",
+        "Text": "درِ یخچال رو باز کن. <short pause> دو تا تخم‌مرغ از شونه بردار. آروم، که پوسته‌شون سالم بمونه!",
+        "Style": "Playful, careful Persian-speaking narrator. Keep the delivery light and the instruction clear.",
         "Notes": "راوی؛ فعل دستور را روشن بگو و بین دو حرکت مکث کن.",
         "Source": "Existing FriedEgg.gd line"
       },
       "res://Audio/FriedEgg/extinguish.mp3": {
-        "Text": "[confident] سفیده‌ها بستن. 🔥 همین حالا شعله رو خاموش کن.",
+        "Text": "سفیده‌ها خودشون رو گرفتن. <short pause> حالا شعله رو خاموش کن.",
+        "Style": "Confident, focused Persian-speaking narrator. Give the final instruction firmly but warmly.",
         "Notes": "راوی؛ فعل دستور را روشن بگو و بین دو حرکت مکث کن.",
         "Source": "Existing FriedEgg.gd line"
       },
       "res://Audio/FriedEgg/finished.mp3": {
-        "Text": "[delighted] وااای، چه صبحونه‌ای! 🎉 از شونه‌ی تخم مرغ تا میز مهمون، همه‌ش کار خودت بود. [excited] آفرین سرآشپز! نوش جان!",
+        "Text": "وای، چه صبحونه‌ای! <breath> از شونهٔ تخم‌مرغ تا میز مهمون، همه‌ش کار خودت بود. <short pause> آفرین سرآشپز! نوش جان!",
+        "Style": "Delighted and celebratory Persian-speaking narrator. Sound genuinely pleased; pause briefly before praising the chef.",
         "Notes": "راوی؛ پیش از آفرین مکث کن و با شادی صدایت را کمی بالا ببر.",
         "Source": "Existing FriedEgg.gd line"
       },
       "res://Audio/FriedEgg/fry.mp3": {
-        "Text": "[curious] خوب نگاه کن! 👀 سفیده‌ها دارن از شفاف به سفید تغییر رنگ می‌دن. بذار خودشون رو بگیرن.",
+        "Text": "خوب نگاه کن! سفیده‌ها دارن از شفاف به سفید تغییر رنگ می‌دن. <short pause> بذار خودشون رو بگیرن.",
+        "Style": "Curious, observant Persian-speaking narrator. Keep the explanation friendly and easy to follow.",
         "Notes": "راوی؛ فعل دستور را روشن بگو و بین دو حرکت مکث کن.",
         "Source": "Existing FriedEgg.gd line"
       },
       "res://Audio/FriedEgg/fryingpan.mp3": {
-        "Text": "[confident] نوبت ماهیتابه‌ست! 🍳 دسته‌ش رو بگیر و از توی کابینت بردارش.",
+        "Text": "نوبت ماهیتابه‌ست! <short pause> دسته‌ش رو بگیر و از توی کابینت بردارش.",
+        "Style": "Confident, upbeat Persian-speaking narrator. Speak naturally and clearly.",
         "Notes": "راوی؛ فعل دستور را روشن بگو و بین دو حرکت مکث کن.",
         "Source": "Existing FriedEgg.gd line"
       },
       "res://Audio/FriedEgg/heat_oil.mp3": {
-        "Text": "[guiding] ماهیتابه رو بذار روی شعله. 🥄 یه قاشق چای‌خوری روغن توش بریز تا گرم بشه.",
+        "Text": "ماهیتابه رو بذار روی شعله. <short pause> یه قاشق چای‌خوری روغن توش بریز تا گرم بشه.",
+        "Style": "Guiding, patient Persian-speaking narrator. Separate the two steps with a brief pause.",
         "Notes": "راوی؛ فعل دستور را روشن بگو و بین دو حرکت مکث کن.",
         "Source": "Existing FriedEgg.gd line"
       },
       "res://Audio/FriedEgg/ignite.mp3": {
-        "Text": "[focused] وسایل آماده‌ست. 🔥 حالا شعله رو روشن کن تا پخت رو شروع کنیم.",
+        "Text": "وسایل آماده‌ست. <short pause> حالا شعله رو روشن کن تا پخت رو شروع کنیم.",
+        "Style": "Focused, encouraging Persian-speaking narrator. Give the instruction with calm confidence.",
         "Notes": "راوی؛ فعل دستور را روشن بگو و بین دو حرکت مکث کن.",
         "Source": "Existing FriedEgg.gd line"
       },
       "res://Audio/FriedEgg/load_cart.mp3": {
-        "Text": "[guiding] سفارش آماده‌ست! آروم بذارش روی طبقهٔ بالای چرخ. 👩‍🍳",
+        "Text": "سفارش آماده‌ست! <short pause> آروم بذارش روی طبقهٔ بالای چرخ.",
+        "Style": "Guiding, careful Persian-speaking narrator. Keep the instruction calm and precise.",
         "Notes": "راوی؛ فعل دستور را روشن بگو و بین دو حرکت مکث کن.",
         "Source": "New remake script"
       },
       "res://Audio/FriedEgg/oil.mp3": {
-        "Text": "[bright] حالا بطری روغن رو بردار. ✨ برای نیمروی امروز فقط یه قاشق چای‌خوری لازم داریم.",
+        "Text": "حالا بطری روغن رو بردار. <short pause> برای نیمروی امروز فقط یه قاشق چای‌خوری لازم داریم.",
+        "Style": "Bright, friendly Persian-speaking narrator. Use a conversational pace and clear instructions.",
         "Notes": "راوی؛ فعل دستور را روشن بگو و بین دو حرکت مکث کن.",
         "Source": "Existing FriedEgg.gd line"
       },
       "res://Audio/FriedEgg/pickup_plate.mp3": {
-        "Text": "[bright] یه بشقاب بردار. 🍽️ دو تا خورشید کوچولومون قراره اینجا بشینن!",
+        "Text": "یه بشقاب بردار. <short pause> دو تا خورشید کوچولومون قراره اینجا بشینن!",
+        "Style": "Bright, playful Persian-speaking narrator. Keep the image cheerful and natural.",
         "Notes": "راوی؛ فعل دستور را روشن بگو و بین دو حرکت مکث کن.",
         "Source": "Existing FriedEgg.gd line"
       },
       "res://Audio/FriedEgg/plate.mp3": {
-        "Text": "[gentle] کفگیر رو آروم زیر نیمرو سُر بده... 🍳 حالا بلندش کن و توی بشقاب بذار. چه زرده‌های خوش‌رنگی!",
+        "Text": "کفگیر رو آروم زیر نیمرو سُر بده. <short pause> حالا بلندش کن و توی بشقاب بذار. چه زرده‌های خوش‌رنگی!",
+        "Style": "Gentle, careful Persian-speaking narrator. Speak slowly enough to make each action easy to follow.",
         "Notes": "راوی؛ فعل دستور را روشن بگو و بین دو حرکت مکث کن.",
         "Source": "Existing FriedEgg.gd line"
       },
       "res://Audio/FriedEgg/push_cart.mp3": {
-        "Text": "[excited] راه بیفتیم، سرآشپز! 🛎️ چرخ رو تا کنار میز مهمون ببر.",
+        "Text": "راه بیفتیم، سرآشپز! <short pause> چرخ رو تا کنار میز مهمون ببر.",
+        "Style": "Excited, encouraging Persian-speaking narrator. Keep the delivery lively but easy to understand.",
         "Notes": "راوی؛ فعل دستور را روشن بگو و بین دو حرکت مکث کن.",
         "Source": "Existing FriedEgg.gd line"
       },
       "res://Audio/FriedEgg/salt.mp3": {
-        "Text": "[playful] نمکدون کجاست؟ 🧂 آها، همون‌جاست! برش دار، بعداً یه کوچولو نمک می‌پاشیم.",
+        "Text": "نمکدون کجاست؟ <short pause> آها، همون‌جاست! برش دار تا بعداً کمی نمک بپاشیم.",
+        "Style": "Playful, curious Persian-speaking narrator. Sound light and conversational.",
         "Notes": "راوی؛ فعل دستور را روشن بگو و بین دو حرکت مکث کن.",
         "Source": "Existing FriedEgg.gd line"
       },
       "res://Audio/FriedEgg/serve.mp3": {
-        "Text": "[guiding] سفارش رو بچین و آمادهٔ سرو کن. چه عطر خوبی! 👩‍🍳",
+        "Text": "سفارش رو بچین و آمادهٔ سرو کن. <short pause> چه عطر خوبی!",
+        "Style": "Guiding, warm Persian-speaking narrator. Finish with a pleasant, appreciative tone.",
         "Notes": "راوی؛ فعل دستور را روشن بگو و بین دو حرکت مکث کن.",
         "Source": "New remake script"
       },
       "res://Audio/FriedEgg/servingtray.mp3": {
-        "Text": "[guiding] سینی سرو رو بردار؛ می‌خوایم سفارش رو یک‌جا ببریم. 👩‍🍳",
+        "Text": "سینی سرو رو بردار. <short pause> می‌خوایم سفارش رو یک‌جا ببریم.",
+        "Style": "Guiding, friendly Persian-speaking narrator. Keep the two instructions distinct and clear.",
         "Notes": "راوی؛ فعل دستور را روشن بگو و بین دو حرکت مکث کن.",
         "Source": "New remake script"
       },
       "res://Audio/FriedEgg/spatula.mp3": {
-        "Text": "[warm] کفگیر رو هم بردار. ✨ تیغه‌ی پهنش کمک می‌کنه زرده‌هامون سالم به بشقاب برسن.",
+        "Text": "کفگیر رو هم بردار. <short pause> تیغهٔ پهنش کمک می‌کنه زرده‌هامون سالم به بشقاب برسن.",
+        "Style": "Warm, helpful Persian-speaking narrator. Speak clearly at a conversational pace.",
         "Notes": "راوی؛ فعل دستور را روشن بگو و بین دو حرکت مکث کن.",
         "Source": "Existing FriedEgg.gd line"
       },
       "res://Audio/FriedEgg/teaspoon.mp3": {
-        "Text": "[guiding] یه قاشق چای‌خوری بردار تا روغن رو اندازه بگیریم. 👩‍🍳",
+        "Text": "یه قاشق چای‌خوری بردار تا روغن رو اندازه بگیریم.",
+        "Style": "Guiding, patient Persian-speaking narrator. Keep the instruction simple and clear.",
         "Notes": "راوی؛ فعل دستور را روشن بگو و بین دو حرکت مکث کن.",
         "Source": "New remake script"
       },
       "res://Audio/FriedEgg/welcome.mp3": {
-        "Text": "[warm] سلااام سرآشپز! 👋 به آشپزخونه خوش اومدی. امروز مهمونمون یه صبحونه‌ی داغ سفارش داده. [curious] می‌دونی با دو تا تخم مرغ و یه قاشق روغن چی می‌شه ساخت؟ [excited] یه نیمروی خوش‌رنگ، با زرده‌هایی مثل دو تا خورشید کوچولو! 🍳 اول مواد و وسایلمون رو جمع می‌کنیم، بعد می‌ریم سراغ اجاق. آخرش هم خودت صبحونه رو می‌بری سر میز مهمون. پیش‌بندت بسته‌ست؟ آماده‌ای؟ [smiling] بزن بریم!",
-        "Notes": "راوی؛ سلام را کمی بکش و بخش بعد را با لبخند بگو.",
+        "Text": "سلام سرآشپز! <short pause> به آشپزخونه خوش اومدی. امروز مهمونمون یه صبحونهٔ داغ سفارش داده. <short pause> می‌دونی با دو تا تخم‌مرغ و یه قاشق روغن چی می‌شه درست کرد؟ یه نیمروی خوش‌رنگ با زرده‌هایی مثل دو تا خورشید کوچولو! <breath> اول مواد و وسایلمون رو جمع می‌کنیم، بعد می‌ریم سراغ اجاق. آخرش هم خودت صبحونه رو می‌بری سر میز مهمون. <short pause> پیش‌بندت بسته‌ست؟ آماده‌ای؟ بزن بریم!",
+        "Style": "Warm, welcoming Persian-speaking game narrator. Use an animated, conversational pace; sound curious on the question and enthusiastic in the invitation.",
+        "Notes": "راوی؛ خوشامدگویی گرم، لحن کنجکاو در پرسش و دعوتی پرانرژی در پایان.",
         "Source": "Existing FriedEgg.gd line"
       },
       "res://Audio/OrderCall/answer.mp3": {
-        "Text": "[warm] سلام، آشپزخونه‌ست. چی میل دارید؟ ☎️",
+        "Text": "سلام، آشپزخونه‌ست. چی میل دارید؟ <short pause>",
+        "Style": "Warm, concise Persian-speaking chef answering a phone call. Speak naturally and leave a brief pause at the end.",
         "Notes": "سرآشپز پشت تلفن؛ گرم و کوتاه، با مکثی طبیعی در پایان جمله.",
         "Source": "OrderCall.gd dialogue"
       },
       "res://Audio/OrderCall/nimroo.mp3": {
-        "Text": "[cheerful] سلام سرآشپز! لطفاً نیمرو برام آماده می‌کنید؟ 😊",
+        "Text": "سلام سرآشپز! لطفاً برام نیمرو آماده می‌کنید؟",
+        "Style": "Cheerful, polite Persian-speaking customer ordering by phone. Say the dish name clearly.",
         "Notes": "مشتری پشت تلفن؛ سفارش را خودمانی بگو و نام غذا را شمرده ادا کن.",
         "Source": "OrderCall.gd dialogue"
       },
       "res://Audio/OrderCall/accept.mp3": {
-        "Text": "[warm] با کمال میل! همین حالا سفارشتون رو آماده می‌کنم. ☎️",
+        "Text": "با کمال میل! همین حالا سفارشتون رو آماده می‌کنم.",
+        "Style": "Warm, reassuring Persian-speaking chef. Keep the response friendly and concise.",
         "Notes": "سرآشپز پشت تلفن؛ گرم و کوتاه، با مکثی طبیعی در پایان جمله.",
         "Source": "OrderCall.gd dialogue"
       }
