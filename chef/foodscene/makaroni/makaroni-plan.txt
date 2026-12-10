@@ -303,182 +303,182 @@
       "res://Audio/Makaroni/BlackPepper.mp3": {
         "Text": "فلفل سیاه رو بردار.",
         "Notes": "راوی؛ نام وسیله یا ماده را برجسته کن تا بازیکن فرصت پیدا کردنش را داشته باشد.",
-        "Source": "Microsoft Edge TTS (fa-IR-DilaraNeural)"
+        "Source": "ElevenLabs (Meisam - Multilingual Persian)"
       },
       "res://Audio/Makaroni/Colander.mp3": {
         "Text": "[playful] آبکش رو بردار و بیار روی میز کار. 🙂",
         "Notes": "راوی؛ نام وسیله یا ماده را برجسته کن تا بازیکن فرصت پیدا کردنش را داشته باشد.",
-        "Source": "New remake script"
+        "Source": "ElevenLabs (Meisam - Multilingual Persian)"
       },
       "res://Audio/Makaroni/Cumin.mp3": {
         "Text": "زیره رو بردار.",
         "Notes": "راوی؛ نام وسیله یا ماده را برجسته کن تا بازیکن فرصت پیدا کردنش را داشته باشد.",
-        "Source": "Microsoft Edge TTS (fa-IR-DilaraNeural)"
+        "Source": "ElevenLabs (Meisam - Multilingual Persian)"
       },
       "res://Audio/Makaroni/CuttingBoard.mp3": {
         "Text": "[playful] تختهٔ برش رو بردار و بیار روی میز کار. 🙂",
         "Notes": "راوی؛ نام وسیله یا ماده را برجسته کن تا بازیکن فرصت پیدا کردنش را داشته باشد.",
-        "Source": "New remake script"
+        "Source": "ElevenLabs (Meisam - Multilingual Persian)"
       },
       "res://Audio/Makaroni/GroundBeef.mp3": {
         "Text": "گوشت چرخ‌کرده رو بردار.",
         "Notes": "راوی؛ نام وسیله یا ماده را برجسته کن تا بازیکن فرصت پیدا کردنش را داشته باشد.",
-        "Source": "Microsoft Edge TTS (fa-IR-DilaraNeural)"
+        "Source": "ElevenLabs (Meisam - Multilingual Persian)"
       },
       "res://Audio/Makaroni/Oil.mp3": {
         "Text": "روغن رو بردار.",
         "Notes": "راوی؛ نام وسیله یا ماده را برجسته کن تا بازیکن فرصت پیدا کردنش را داشته باشد.",
-        "Source": "Microsoft Edge TTS (fa-IR-DilaraNeural)"
+        "Source": "ElevenLabs (Meisam - Multilingual Persian)"
       },
       "res://Audio/Makaroni/Onion.mp3": {
         "Text": "پیاز رو بردار.",
         "Notes": "راوی؛ نام وسیله یا ماده را برجسته کن تا بازیکن فرصت پیدا کردنش را داشته باشد.",
-        "Source": "Microsoft Edge TTS (fa-IR-DilaraNeural)"
+        "Source": "ElevenLabs (Meisam - Multilingual Persian)"
       },
       "res://Audio/Makaroni/Paprika.mp3": {
         "Text": "پاپریکا رو بردار.",
         "Notes": "راوی؛ نام وسیله یا ماده را برجسته کن تا بازیکن فرصت پیدا کردنش را داشته باشد.",
-        "Source": "Microsoft Edge TTS (fa-IR-DilaraNeural)"
+        "Source": "ElevenLabs (Meisam - Multilingual Persian)"
       },
       "res://Audio/Makaroni/Plate.mp3": {
         "Text": "[guiding] یه بشقاب تمیز بردار و روی میز بذار. 👩‍🍳",
         "Notes": "راوی؛ فعل دستور را روشن بگو و بین دو حرکت مکث کن.",
-        "Source": "New remake script"
+        "Source": "ElevenLabs (Meisam - Multilingual Persian)"
       },
       "res://Audio/Makaroni/PotLid.mp3": {
         "Text": "[playful] درِ قابلمه رو بردار و بیار روی میز کار. 🙂",
         "Notes": "راوی؛ نام وسیله یا ماده را برجسته کن تا بازیکن فرصت پیدا کردنش را داشته باشد.",
-        "Source": "New remake script"
+        "Source": "ElevenLabs (Meisam - Multilingual Persian)"
       },
       "res://Audio/Makaroni/Potato.mp3": {
         "Text": "سیب‌زمینی رو بردار.",
         "Notes": "راوی؛ نام وسیله یا ماده را برجسته کن تا بازیکن فرصت پیدا کردنش را داشته باشد.",
-        "Source": "Microsoft Edge TTS (fa-IR-DilaraNeural)"
+        "Source": "ElevenLabs (Meisam - Multilingual Persian)"
       },
       "res://Audio/Makaroni/Salt.mp3": {
         "Text": "نمک رو بردار.",
         "Notes": "راوی؛ جملهٔ کوتاه و مستقیم، بدون مقدار یا توضیح اضافه.",
-        "Source": "Microsoft Edge TTS (fa-IR-DilaraNeural)"
+        "Source": "ElevenLabs (Meisam - Multilingual Persian)"
       },
       "res://Audio/Makaroni/ServingTray.mp3": {
         "Text": "[guiding] سینی سرو رو بردار و بیار روی میز کار. 👩‍🍳",
         "Notes": "راوی؛ فعل دستور را روشن بگو و بین دو حرکت مکث کن.",
-        "Source": "New remake script"
+        "Source": "ElevenLabs (Meisam - Multilingual Persian)"
       },
       "res://Audio/Makaroni/Spaghetti.mp3": {
         "Text": "ماکارانی رو بردار.",
         "Notes": "راوی؛ نام وسیله یا ماده را برجسته کن تا بازیکن فرصت پیدا کردنش را داشته باشد.",
-        "Source": "Microsoft Edge TTS (fa-IR-DilaraNeural)"
+        "Source": "ElevenLabs (Meisam - Multilingual Persian)"
       },
       "res://Audio/Makaroni/Spatula.mp3": {
         "Text": "[guiding] کفگیر رو از دسته بگیر و بیار کنار تابه. 👩‍🍳",
         "Notes": "راوی؛ فعل دستور را روشن بگو و بین دو حرکت مکث کن.",
-        "Source": "New remake script"
+        "Source": "ElevenLabs (Meisam - Multilingual Persian)"
       },
       "res://Audio/Makaroni/StockPot.mp3": {
         "Text": "[playful] قابلمه رو بردار و بیار روی میز کار. 🙂",
         "Notes": "راوی؛ نام وسیله یا ماده را برجسته کن تا بازیکن فرصت پیدا کردنش را داشته باشد.",
-        "Source": "New remake script"
+        "Source": "ElevenLabs (Meisam - Multilingual Persian)"
       },
       "res://Audio/Makaroni/TableKnife.mp3": {
         "Text": "[playful] چاقو رو بردار و بیار روی میز کار. 🙂",
         "Notes": "راوی؛ نام وسیله یا ماده را برجسته کن تا بازیکن فرصت پیدا کردنش را داشته باشد.",
-        "Source": "New remake script"
+        "Source": "ElevenLabs (Meisam - Multilingual Persian)"
       },
       "res://Audio/Makaroni/TomatoPaste.mp3": {
         "Text": "رب گوجه‌فرنگی رو بردار.",
         "Notes": "راوی؛ نام وسیله یا ماده را برجسته کن تا بازیکن فرصت پیدا کردنش را داشته باشد.",
-        "Source": "Microsoft Edge TTS (fa-IR-DilaraNeural)"
+        "Source": "ElevenLabs (Meisam - Multilingual Persian)"
       },
       "res://Audio/Makaroni/Turmeric.mp3": {
         "Text": "زردچوبه رو بردار.",
         "Notes": "راوی؛ نام وسیله یا ماده را برجسته کن تا بازیکن فرصت پیدا کردنش را داشته باشد.",
-        "Source": "Microsoft Edge TTS (fa-IR-DilaraNeural)"
+        "Source": "ElevenLabs (Meisam - Multilingual Persian)"
       },
       "res://Audio/Makaroni/boil.mp3": {
         "Text": "[focused] قابلمه را کنار سینک از آب پر کن. روی اجاق بگذار، نمک اضافه کن و آب را به جوش بیاور. 👀",
         "Notes": "راوی؛ آهسته‌تر بگو و روی مقدار یا نشانهٔ پایان مرحله تأکید کن.",
-        "Source": "New remake script"
+        "Source": "ElevenLabs (Meisam - Multilingual Persian)"
       },
       "res://Audio/Makaroni/brown.mp3": {
         "Text": "[focused] گوشت را اضافه کن و تابه را تکان بده تا گوشت تفت بخورد. 👀",
         "Notes": "راوی؛ آهسته‌تر بگو و روی مقدار یا نشانهٔ پایان مرحله تأکید کن.",
-        "Source": "New remake script"
+        "Source": "ElevenLabs (Meisam - Multilingual Persian)"
       },
       "res://Audio/Makaroni/chop.mp3": {
         "Text": "[focused] روی تخته پیاز را نگینی خرد کن و سیب‌زمینی را برای ته‌دیگ حلقه کن. 👀",
         "Notes": "راوی؛ آهسته‌تر بگو و روی مقدار یا نشانهٔ پایان مرحله تأکید کن.",
-        "Source": "New remake script"
+        "Source": "ElevenLabs (Meisam - Multilingual Persian)"
       },
       "res://Audio/Makaroni/dish.mp3": {
         "Text": "[focused] قابلمه را بالای دیس برگردان تا ماکارونی و ته‌دیگ روی دیس قرار بگیرند. 👀",
         "Notes": "راوی؛ آهسته‌تر بگو و روی مقدار یا نشانهٔ پایان مرحله تأکید کن.",
-        "Source": "New remake script"
+        "Source": "ElevenLabs (Meisam - Multilingual Persian)"
       },
       "res://Audio/Makaroni/drain.mp3": {
         "Text": "[focused] آبکش را در سینک بگذار و رشته‌ها را داخل آن خالی کن. 👀",
         "Notes": "راوی؛ آهسته‌تر بگو و روی مقدار یا نشانهٔ پایان مرحله تأکید کن.",
-        "Source": "New remake script"
+        "Source": "ElevenLabs (Meisam - Multilingual Persian)"
       },
       "res://Audio/Makaroni/finished.mp3": {
         "Text": "[delighted] وااای، چه ماکارانی خوش‌رنگی! [excited] آفرین سرآشپز! سفارش مهمون آماده‌ست! 🎉",
         "Notes": "راوی؛ پیش از آفرین مکث کن و با شادی صدایت را کمی بالا ببر.",
-        "Source": "New remake script"
+        "Source": "ElevenLabs (Meisam - Multilingual Persian)"
       },
       "res://Audio/Makaroni/layer.mp3": {
         "Text": "[focused] رشته و مایهٔ گوشتی را لایه‌لایه روی سیب‌زمینی‌ها بریز. 👀",
         "Notes": "راوی؛ آهسته‌تر بگو و روی مقدار یا نشانهٔ پایان مرحله تأکید کن.",
-        "Source": "New remake script"
+        "Source": "ElevenLabs (Meisam - Multilingual Persian)"
       },
       "res://Audio/Makaroni/pasta.mp3": {
         "Text": "[focused] رشته‌ها را در آب جوش بریز و هم بزن. وقتی هنوز مغز رشته کمی سفت است، وقت آبکش کردن است. 👀",
         "Notes": "راوی؛ آهسته‌تر بگو و روی مقدار یا نشانهٔ پایان مرحله تأکید کن.",
-        "Source": "New remake script"
+        "Source": "ElevenLabs (Meisam - Multilingual Persian)"
       },
       "res://Audio/Makaroni/sauce.mp3": {
         "Text": "[focused] زردچوبه، فلفل سیاه، پاپریکا و کمی زیره بریز. رب را تفت بده، کمی آب اضافه کن و بگذار مایه غلیظ شود. 👀",
         "Notes": "راوی؛ آهسته‌تر بگو و روی مقدار یا نشانهٔ پایان مرحله تأکید کن.",
-        "Source": "New remake script"
+        "Source": "ElevenLabs (Meisam - Multilingual Persian)"
       },
       "res://Audio/Makaroni/saute.mp3": {
         "Text": "[focused] ماهیتابه را روی شعله بگذار. پیاز را با کمی روغن تفت بده تا طلایی شود. 👀",
         "Notes": "راوی؛ آهسته‌تر بگو و روی مقدار یا نشانهٔ پایان مرحله تأکید کن.",
-        "Source": "New remake script"
+        "Source": "ElevenLabs (Meisam - Multilingual Persian)"
       },
       "res://Audio/Makaroni/serve.mp3": {
         "Text": "[guiding] سفارش رو بچین و آمادهٔ سرو کن. چه عطر خوبی! 👩‍🍳",
         "Notes": "راوی؛ فعل دستور را روشن بگو و بین دو حرکت مکث کن.",
-        "Source": "New remake script"
+        "Source": "ElevenLabs (Meisam - Multilingual Persian)"
       },
       "res://Audio/Makaroni/steam.mp3": {
         "Text": "[focused] در قابلمه را بگذار. روی شعلهٔ کم دم بده تا رشته‌ها مزه بگیرند و ته‌دیگ طلایی شود. 👀",
         "Notes": "راوی؛ آهسته‌تر بگو و روی مقدار یا نشانهٔ پایان مرحله تأکید کن.",
-        "Source": "New remake script"
+        "Source": "ElevenLabs (Meisam - Multilingual Persian)"
       },
       "res://Audio/Makaroni/tahdig.mp3": {
         "Text": "[focused] کف قابلمه کمی روغن بریز و حلقه‌های سیب‌زمینی را کنار هم بچین. 👀",
         "Notes": "راوی؛ آهسته‌تر بگو و روی مقدار یا نشانهٔ پایان مرحله تأکید کن.",
-        "Source": "New remake script"
+        "Source": "ElevenLabs (Meisam - Multilingual Persian)"
       },
       "res://Audio/Makaroni/welcome.mp3": {
         "Text": "[excited] سلااام سرآشپز! امروز مهمونمون ماکارانی سفارش داده. آماده‌ای؟ [smiling] بزن بریم! 👋",
         "Notes": "راوی؛ سلام را کمی بکش و بخش بعد را با لبخند بگو.",
-        "Source": "New remake script"
+        "Source": "ElevenLabs (Meisam - Multilingual Persian)"
       },
       "res://Audio/OrderCall/answer.mp3": {
         "Text": "[warm] سلام، آشپزخونه‌ست. چی میل دارید؟ ☎️",
         "Notes": "سرآشپز پشت تلفن؛ گرم و کوتاه، با مکثی طبیعی در پایان جمله.",
-        "Source": "OrderCall.gd dialogue"
+        "Source": "ElevenLabs (Meisam - Multilingual Persian; dialogue from OrderCall.gd)"
       },
       "res://Audio/OrderCall/makaroni.mp3": {
         "Text": "[cheerful] سلام سرآشپز! لطفاً ماکارانی برام آماده می‌کنید؟ 😊",
         "Notes": "مشتری پشت تلفن؛ سفارش را خودمانی بگو و نام غذا را شمرده ادا کن.",
-        "Source": "OrderCall.gd dialogue"
+        "Source": "ElevenLabs (Sara - Neutral Persian Female; dialogue from OrderCall.gd)"
       },
       "res://Audio/OrderCall/accept.mp3": {
         "Text": "[warm] با کمال میل! همین حالا سفارشتون رو آماده می‌کنم. ☎️",
         "Notes": "سرآشپز پشت تلفن؛ گرم و کوتاه، با مکثی طبیعی در پایان جمله.",
-        "Source": "OrderCall.gd dialogue"
+        "Source": "ElevenLabs (Meisam - Multilingual Persian; dialogue from OrderCall.gd)"
       }
     },
     "SharedVoiceManifest": "res://Scripts/Foods/shared/Shared_Voices_Manifest.txt",

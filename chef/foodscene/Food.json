@@ -792,7 +792,7 @@
     "Name": "ماکارانی",
     "ScriptPath": "foodscene/makaroni/Makaroni.gd",
     "category": "غذای اصلی",
-    "version": 6,
+    "version": 7,
     "needToUpdate": false,
     "assets": {
       "files": [
@@ -915,145 +915,145 @@
         "9fd4bd697cdf8f9b0e75f6aa316a2b299fa159c876be51ecd541f1a746074792"
       ],
       "foodscene/makaroni/makaroni-plan.txt": [
-        26614,
-        "74ffb244cefc873c21b2f38487df3d4a40205cad83459eeba8288725d42eac3d",
-        "cd0e1b466a72c961753345333b31de49f252099e9f5e23944b713e049d1aed4b"
+        27344,
+        "be9ef2785f03fef8a8ebd8c833f679d7c25a7b10219b1d41de6ebeea5f1471cc",
+        "44a12a1ff2e1ffd20d72ad9fce4e9634a8213996925c3d5cfeac72e343f6fd6d"
       ],
       "foodscene/makaroni/sound/BlackPepper.mp3": [
-        14688,
-        "eaf9fbcd5a8a54a6bd350628dfeed81154f410c9a86828d0b6d8ccee226150bf"
+        44522,
+        "9ad3029a3a8a1f4f1f606a7b3b016d7638046fa8c65759c0e2cb82a7d8ae1d4b"
       ],
       "foodscene/makaroni/sound/Colander.mp3": [
-        18288,
-        "50d7d1d819cba9942b47ee0c468ba82f941d22b28260e6024a52185bb59e21f0"
+        53299,
+        "37c77e526262ed7f142010903f47fc89d0ebd73daa41dc6ec2281234deaece44"
       ],
       "foodscene/makaroni/sound/Cumin.mp3": [
-        11952,
-        "92dc64b57e168e754f97c898f33a553f4d6d815ce3196ff29dc20f235951cf62"
+        39506,
+        "30359c5a9447042204c36e8398c77c8d8aabd2dc3ebcb9e8e84e1bd5cac83542"
       ],
       "foodscene/makaroni/sound/CuttingBoard.mp3": [
-        19296,
-        "5112a8d2ac9f1f5726395c88c69e808bb738b61bfc7506a8b1eeb2f3814d6779"
+        72525,
+        "d796cc1d06b94fa4b2046add4d61da0bdb232d378c322ebf453ef45083102de2"
       ],
       "foodscene/makaroni/sound/GroundBeef.mp3": [
-        15408,
-        "7561018fd9550c51f0459e60245c00b3647b80ddd117612c22f07217347ea2ce"
+        50791,
+        "743bc326ffe923b77ca44a86c550e255ea79cb1b57900494f460ae408b87a581"
       ],
       "foodscene/makaroni/sound/Oil.mp3": [
-        12240,
-        "6ac3e837bda56fbf40c326da50ac750fe2aa347f017ec5242340b35e737742a6"
+        39506,
+        "4bc763a62e66fd29e9d93e8855514f8d7283b70b7ee094aba3a3c6b0615a3b8c"
       ],
       "foodscene/makaroni/sound/Onion.mp3": [
-        11952,
-        "000083b7488d5408c09840d29ef374a643612c0811301a52e183fbd6b55d2bd7"
+        39506,
+        "e0a142c18d7603d6cc9d0a1086146013239829ce0a6578f1a9d41c14c1951ce1"
       ],
       "foodscene/makaroni/sound/Paprika.mp3": [
-        13104,
-        "47016771151e5a8e7530def1fc3c3d2733a8e60d0cb4a78aaaf63fa88451da09"
+        36581,
+        "04acda21293ecaaca101ed9b0ae5f8c695997f4772ec72fa0e67fe7c6b8ac9e6"
       ],
       "foodscene/makaroni/sound/Plate.mp3": [
-        18432,
-        "e47e16d26f1049ec0ae9e65b00f5767f8c767de64c97ff45794cb3186f879e65"
+        54553,
+        "fe71be17c0083bf89cc89051d9473d12fe49968bc5a8b0f1d0230e49dc3cc0ca"
       ],
       "foodscene/makaroni/sound/PotLid.mp3": [
-        19440,
-        "4a750125dcbb1f10a7088890f95178d912a9200b97083569f750add3a20c1fb8"
+        57061,
+        "3aeaf13523c4fd20bff4c0064bb8607d4b8371842fe00f065be502f4840e6e90"
       ],
       "foodscene/makaroni/sound/Potato.mp3": [
-        13680,
-        "f5b8dd6658b70e857ef4a9454011744b216f76d2a96e3275c09a04f6fba80067"
+        37834,
+        "425c878d66585350f56b944206bb78c9ac49fc963045d413ece3d21a4f7fbd8a"
       ],
       "foodscene/makaroni/sound/Salt.mp3": [
-        12240,
-        "deb05909ce8bca9cc669d9c827c6906d7e6ddae55e1faeb215d6af85c2bafd2f"
+        39506,
+        "a9ee33bb9d1f811b2b27f84dbf7ebfe3ee6af6d5248205854f05e8ae9b2ba953"
       ],
       "foodscene/makaroni/sound/ServingTray.mp3": [
-        18144,
-        "1c7a5b9e8744a0599c9ec06867aef7654c6fdf710095c0886dbe2d132da4ca71"
+        57061,
+        "6afcf07e656b21314dc4913778c1ec28e206d7a8b65b17f438f8e44c3bd71fdf"
       ],
       "foodscene/makaroni/sound/Spaghetti.mp3": [
-        13536,
-        "cd620f6c38368506b3499770dc80730c989432c1faed5f39301abdc40767b5fb"
+        37834,
+        "84a253f94075e1f01661a1ae5605792717bec59fe60d947c4af33475c655a179"
       ],
       "foodscene/makaroni/sound/Spatula.mp3": [
-        18720,
-        "60671eb38608b80a66bf20f86365df41b584f12596c81e8ea3a131dd62ab53fe"
+        72525,
+        "37b67fa8b1dd315e15629cb0a702627a4de34795629188d4ac859caf0eecdd6e"
       ],
       "foodscene/makaroni/sound/StockPot.mp3": [
-        18576,
-        "6f76cfb3f977eba426958d1bc49cea6558ad207124c7578379920945ddcb9829"
+        62494,
+        "1c9b73e5ef217be4f5c82682340a1273f174be4e729963b9a739a35b4bfbc902"
       ],
       "foodscene/makaroni/sound/TableKnife.mp3": [
-        17856,
-        "954a7daf9aa44be6d9d9d0f5d4ca832097b3deef2c07d1ff0fb43326bd307d6a"
+        62494,
+        "914a6d472f8f25684d3f4a3a276d498c02750a3dc3ca4cf299312aac72740bfa"
       ],
       "foodscene/makaroni/sound/TomatoPaste.mp3": [
-        16704,
-        "21d04b0ea0b365ae4265dd1bff20cd0a939626e892fdc7f569e17aaa8cb357e3"
+        47030,
+        "9dbe67b3109e9837918737051b5a0465b2879b08151634e513667b700383f6f6"
       ],
       "foodscene/makaroni/sound/Turmeric.mp3": [
-        13104,
-        "04af5ba1cc319584c585ffd44f6c71d0cac49d8de761c1b042d3523975c6f281"
+        37834,
+        "0af7f02ccd4fadc224966417226cf8ebd465a8c3337fb303ad5fd03902f2a506"
       ],
       "foodscene/makaroni/sound/boil.mp3": [
-        41328,
-        "5dfde60416a5e00f04f141d3c3b798369f0803f48373f920613aefb22735d61c"
+        128950,
+        "1ab24f2f185e552b029e08eadf972b785890bc2b232af9fb23b59f1d34116110"
       ],
       "foodscene/makaroni/sound/brown.mp3": [
-        40608,
-        "d8f3fd9bb1e564abb6a40642713deae9f2b8ad25071ba8f5e7111930eb63a5a4"
+        90497,
+        "b35065c8f61fea990585ba41ce60de1acafeb1f5a83f018ef58638a5a0edd812"
       ],
       "foodscene/makaroni/sound/chop.mp3": [
-        29376,
-        "c7da53b48c5ad50de19d576aeeb7a6ed49bbfd6444ee0982ab87a70c5891b98b"
+        98021,
+        "e957c2782a22392f4d06c2058ea8254cbae20fa9bb9c1a4159e546c8d7d941d3"
       ],
       "foodscene/makaroni/sound/dish.mp3": [
-        38016,
-        "2949bef3f1722930b9a7dd7ca7e443dbb0cf6ba02161c5fecee1d43c8448adbd"
+        109723,
+        "faff94a2d6656bbb144b380ca0e507687857b7a0dbdeb1647281ab4715f96f27"
       ],
       "foodscene/makaroni/sound/drain.mp3": [
-        23904,
-        "504658763142c7d000bf8142927439dfe34136edadc018ae1199e6ed328a2df4"
+        78794,
+        "9fc0f8cc21b83413cbe5c3b330a2521ddda9e8f2a927507c98ed89f9c84437c3"
       ],
       "foodscene/makaroni/sound/finished.mp3": [
-        44064,
-        "8579923246fab6703ea1ae83567895983e82f309e419c32537fa5f1f16b5aa43"
+        121426,
+        "22477d9ebb76c0b2396d4b736d991a2eb27119f4c096b012dbf070fe724c6aca"
       ],
       "foodscene/makaroni/sound/layer.mp3": [
-        24624,
-        "b6834e39a8ce03572b9bce09735209f13bc017f88f40b296c50cb0ddcb6182df"
+        90497,
+        "c4b1d99c9cbcfb50ba31fd862ec4a65f4974b3c0c668d0e00aaf7a3451e62ae2"
       ],
       "foodscene/makaroni/sound/order.mp3": [
-        32688,
-        "064ce80f13bdb8cc3f492c0a2fd83de1ec096d294566b6330dc85bf5e5d5f951"
+        81720,
+        "70e01e322379446311030fc79d2666f9afaa9bf072954c09b44a2ea71e75cf9e"
       ],
       "foodscene/makaroni/sound/pasta.mp3": [
-        43776,
-        "4a7a30460bae1c94123212c5f20857747f89079255b00892d9b537e01fc1eb49"
+        128950,
+        "bc3964b14d3392ab361f621aed02ab539d03039450a007972df7d81a18516f1e"
       ],
       "foodscene/makaroni/sound/sauce.mp3": [
-        47664,
-        "311dca9170a9576234b72aad35b51274381ba3131c8d9debf4f0fd6e08b90491"
+        168656,
+        "d882cfb8df582d5864b6b57fe41985fc24132fd4e354e9ee259b6dcab729211d"
       ],
       "foodscene/makaroni/sound/saute.mp3": [
-        36000,
-        "79974338ec477e229217f685b67d86d87e8cd52d59aafdbb895a6eac6a6bac31"
+        108470,
+        "1657094193b7cdf26958200342c7b1eb72a10b7ff66467a601e79eb73a86caac"
       ],
       "foodscene/makaroni/sound/serve.mp3": [
-        19152,
-        "ad1ef2d523cf5c38506ad0cfa65453365b0b269d0c0485b63701e63e6e1c0892"
+        85482,
+        "e831069c5a69efc674205f08e9b12d7204db6a2e3b79997e1bc40ca744ebad85"
       ],
       "foodscene/makaroni/sound/steam.mp3": [
-        40896,
-        "cf8edc1851c145a256c49333917187eae4f481439ab4f0d925436a1da1dd7316"
+        130203,
+        "315b28c0a8a5ffb126de042346509d5c8ee58a822c63ce09f0c3b75bb19e4388"
       ],
       "foodscene/makaroni/sound/tahdig.mp3": [
-        28800,
-        "b57430136020a7f3d4627fc66f9351067eb12f97bda7da62e93d4b8898eb19f5"
+        98021,
+        "b5ffbe5e32775e5647bcf2af52ba1f976bc94ad5ee28350a9f7afe90a1b36dff"
       ],
       "foodscene/makaroni/sound/welcome.mp3": [
-        48816,
-        "e6b4110534f19bb8267f1e507bd1b971d102247f1a0d4b0d8ce27d6ef53113af"
+        115993,
+        "e95f63aed8499343da1812871f2b2448512c41c8e4e7c3da7dd7008e6c7e9d91"
       ],
       "foodscene/nimroo/sound/bread.mp3": [
         34992,
