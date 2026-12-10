@@ -432,7 +432,7 @@
     "Name": "جوجه کباب با پلو",
     "ScriptPath": "foodscene/joojeh_kabab/JoojehKabab.gd",
     "category": "غذای اصلی",
-    "version": 2,
+    "version": 4,
     "needToUpdate": false,
     "assets": {
       "files": [
@@ -721,9 +721,9 @@
         "4b127331e608f089331035dd89bc8f9c436973d6a299f663d07102d4163509f7"
       ],
       "foodscene/makaroni/Makaroni.gd": [
-        12334,
-        "598b84e3ff97fd801f202bb551c3782c56974b9672a937d6cc4f90cec05e4583",
-        "139db58cfb93229bba464f8d9e1a1520139e7eeb231e264c07b62b1141be5281"
+        12704,
+        "bbde26c30ac5cf552e900cb1a0c2034307d96391a142309873acb50fef708103",
+        "9fd4bd697cdf8f9b0e75f6aa316a2b299fa159c876be51ecd541f1a746074792"
       ],
       "foodscene/shared/CounterFoodProps.gd": [
         6201,
@@ -792,7 +792,7 @@
     "Name": "ماکارانی",
     "ScriptPath": "foodscene/makaroni/Makaroni.gd",
     "category": "غذای اصلی",
-    "version": 2,
+    "version": 5,
     "needToUpdate": false,
     "assets": {
       "files": [
@@ -811,6 +811,7 @@
         "foodscene/makaroni/sound/Plate.mp3",
         "foodscene/makaroni/sound/PotLid.mp3",
         "foodscene/makaroni/sound/Potato.mp3",
+        "foodscene/makaroni/sound/Salt.mp3",
         "foodscene/makaroni/sound/ServingTray.mp3",
         "foodscene/makaroni/sound/Spaghetti.mp3",
         "foodscene/makaroni/sound/Spatula.mp3",
@@ -909,46 +910,46 @@
         "2361055c9b3ab140540a846d275018c66a5ac95f7c8763fe85dfc1b4e124b3de"
       ],
       "foodscene/makaroni/Makaroni.gd": [
-        12334,
-        "598b84e3ff97fd801f202bb551c3782c56974b9672a937d6cc4f90cec05e4583",
-        "139db58cfb93229bba464f8d9e1a1520139e7eeb231e264c07b62b1141be5281"
+        12704,
+        "bbde26c30ac5cf552e900cb1a0c2034307d96391a142309873acb50fef708103",
+        "9fd4bd697cdf8f9b0e75f6aa316a2b299fa159c876be51ecd541f1a746074792"
       ],
       "foodscene/makaroni/makaroni_Manifest.txt": [
-        27994,
-        "416624cc674bae25306320d58583bf0b74c17b23630babc56a1850423c78018a",
-        "6b933e6278e8b0d1f62adc7ac44aa9f00a77fd09b9ba3135a45638e115cb3735"
+        26618,
+        "fef842d8b5e9ec859acc2fb934152efb9ef305cc37fc8d944418cb2de35a6620",
+        "67caa9315d0cf7b610e53e8a50298f07c40327da91f05f0ae944bfa0abf9df6f"
       ],
       "foodscene/makaroni/sound/BlackPepper.mp3": [
-        47232,
-        "f266f46f096df4de7718d8490f58dbb53f4c9f46147fc70e06ca6d5913a6856b"
+        14688,
+        "eaf9fbcd5a8a54a6bd350628dfeed81154f410c9a86828d0b6d8ccee226150bf"
       ],
       "foodscene/makaroni/sound/Colander.mp3": [
         18288,
         "50d7d1d819cba9942b47ee0c468ba82f941d22b28260e6024a52185bb59e21f0"
       ],
       "foodscene/makaroni/sound/Cumin.mp3": [
-        35712,
-        "eab441642b2629c7daf71182f55f8efe1b254e360973af043a3fcce03f90d952"
+        11952,
+        "92dc64b57e168e754f97c898f33a553f4d6d815ce3196ff29dc20f235951cf62"
       ],
       "foodscene/makaroni/sound/CuttingBoard.mp3": [
         19296,
         "5112a8d2ac9f1f5726395c88c69e808bb738b61bfc7506a8b1eeb2f3814d6779"
       ],
       "foodscene/makaroni/sound/GroundBeef.mp3": [
-        47376,
-        "2fa8518c8d3e6c9c61d4cb5d4397c0f0306f201beba0372681ea37d3e9f51c28"
+        15408,
+        "7561018fd9550c51f0459e60245c00b3647b80ddd117612c22f07217347ea2ce"
       ],
       "foodscene/makaroni/sound/Oil.mp3": [
-        40608,
-        "499a56e75d193133313d71e41eb7105b32927d11e4837d363671904de3a8ef82"
+        12240,
+        "6ac3e837bda56fbf40c326da50ac750fe2aa347f017ec5242340b35e737742a6"
       ],
       "foodscene/makaroni/sound/Onion.mp3": [
-        38592,
-        "51877ddd198950ba43c4ab99789e1be96f79ca613474c0df0b41d9edd0ba0135"
+        11952,
+        "000083b7488d5408c09840d29ef374a643612c0811301a52e183fbd6b55d2bd7"
       ],
       "foodscene/makaroni/sound/Paprika.mp3": [
-        42624,
-        "34afdf6e98b52e6d13e1a501468490d3f978408a5c334e8144f825cae012dc12"
+        13104,
+        "47016771151e5a8e7530def1fc3c3d2733a8e60d0cb4a78aaaf63fa88451da09"
       ],
       "foodscene/makaroni/sound/Plate.mp3": [
         18432,
@@ -959,16 +960,20 @@
         "4a750125dcbb1f10a7088890f95178d912a9200b97083569f750add3a20c1fb8"
       ],
       "foodscene/makaroni/sound/Potato.mp3": [
-        43200,
-        "72594b16b311c49a5b3349d23a36fff0ec03b4d465d76178b24b3092ae3665ca"
+        13680,
+        "f5b8dd6658b70e857ef4a9454011744b216f76d2a96e3275c09a04f6fba80067"
+      ],
+      "foodscene/makaroni/sound/Salt.mp3": [
+        12240,
+        "deb05909ce8bca9cc669d9c827c6906d7e6ddae55e1faeb215d6af85c2bafd2f"
       ],
       "foodscene/makaroni/sound/ServingTray.mp3": [
         18144,
         "1c7a5b9e8744a0599c9ec06867aef7654c6fdf710095c0886dbe2d132da4ca71"
       ],
       "foodscene/makaroni/sound/Spaghetti.mp3": [
-        44784,
-        "d1a4560419591c12e7ce939b751fde57ea8683140c7f76c2838541a0411acf09"
+        13536,
+        "cd620f6c38368506b3499770dc80730c989432c1faed5f39301abdc40767b5fb"
       ],
       "foodscene/makaroni/sound/Spatula.mp3": [
         18720,
@@ -983,12 +988,12 @@
         "954a7daf9aa44be6d9d9d0f5d4ca832097b3deef2c07d1ff0fb43326bd307d6a"
       ],
       "foodscene/makaroni/sound/TomatoPaste.mp3": [
-        48240,
-        "1d7e4c1c3ac4d5dd9177f645810bd102d3774246b0394c8a4c4b428dace7cd0b"
+        16704,
+        "21d04b0ea0b365ae4265dd1bff20cd0a939626e892fdc7f569e17aaa8cb357e3"
       ],
       "foodscene/makaroni/sound/Turmeric.mp3": [
-        42912,
-        "39d376e58d5bf6031d81703da30f327f902038755a8aefd0c96422a68e32c9f5"
+        13104,
+        "04af5ba1cc319584c585ffd44f6c71d0cac49d8de761c1b042d3523975c6f281"
       ],
       "foodscene/makaroni/sound/boil.mp3": [
         41328,
@@ -1215,7 +1220,7 @@
   {
     "Name": "زرشک‌پلو با مرغ",
     "category": "غذای اصلی",
-    "version": 2,
+    "version": 4,
     "needToUpdate": false,
     "modelArchiveSha256": "4b163a8c718983b627046d65f408fbb95900250eb3385c0c4aeb5a6b495ec8d4",
     "RequiredPay": "free",
@@ -1288,9 +1293,9 @@
         "2361055c9b3ab140540a846d275018c66a5ac95f7c8763fe85dfc1b4e124b3de"
       ],
       "foodscene/makaroni/Makaroni.gd": [
-        12334,
-        "598b84e3ff97fd801f202bb551c3782c56974b9672a937d6cc4f90cec05e4583",
-        "139db58cfb93229bba464f8d9e1a1520139e7eeb231e264c07b62b1141be5281"
+        12704,
+        "bbde26c30ac5cf552e900cb1a0c2034307d96391a142309873acb50fef708103",
+        "9fd4bd697cdf8f9b0e75f6aa316a2b299fa159c876be51ecd541f1a746074792"
       ],
       "foodscene/shared/CounterFoodProps.gd": [
         6201,
@@ -1370,7 +1375,7 @@
   {
     "Name": "قورمه‌سبزی",
     "category": "غذای اصلی",
-    "version": 2,
+    "version": 4,
     "needToUpdate": false,
     "modelArchiveSha256": "4b163a8c718983b627046d65f408fbb95900250eb3385c0c4aeb5a6b495ec8d4",
     "RequiredPay": "free",
@@ -1453,9 +1458,9 @@
         "2361055c9b3ab140540a846d275018c66a5ac95f7c8763fe85dfc1b4e124b3de"
       ],
       "foodscene/makaroni/Makaroni.gd": [
-        12334,
-        "598b84e3ff97fd801f202bb551c3782c56974b9672a937d6cc4f90cec05e4583",
-        "139db58cfb93229bba464f8d9e1a1520139e7eeb231e264c07b62b1141be5281"
+        12704,
+        "bbde26c30ac5cf552e900cb1a0c2034307d96391a142309873acb50fef708103",
+        "9fd4bd697cdf8f9b0e75f6aa316a2b299fa159c876be51ecd541f1a746074792"
       ],
       "foodscene/shared/CounterFoodProps.gd": [
         6201,
@@ -1527,7 +1532,7 @@
     "Name": "مرغ سوخاری",
     "ScriptPath": "foodscene/fried_chicken/FriedChicken.gd",
     "category": "سوخاری",
-    "version": 3,
+    "version": 5,
     "needToUpdate": false,
     "assets": {
       "files": [
@@ -1602,9 +1607,9 @@
         "2361055c9b3ab140540a846d275018c66a5ac95f7c8763fe85dfc1b4e124b3de"
       ],
       "foodscene/makaroni/Makaroni.gd": [
-        12334,
-        "598b84e3ff97fd801f202bb551c3782c56974b9672a937d6cc4f90cec05e4583",
-        "139db58cfb93229bba464f8d9e1a1520139e7eeb231e264c07b62b1141be5281"
+        12704,
+        "bbde26c30ac5cf552e900cb1a0c2034307d96391a142309873acb50fef708103",
+        "9fd4bd697cdf8f9b0e75f6aa316a2b299fa159c876be51ecd541f1a746074792"
       ],
       "foodscene/shared/CounterFoodProps.gd": [
         6201,
@@ -1678,7 +1683,7 @@
     "Name": "هات داگ",
     "ScriptPath": "foodscene/hot_dog/HotDog.gd",
     "category": "ساندویج",
-    "version": 3,
+    "version": 5,
     "needToUpdate": false,
     "assets": {
       "files": [
@@ -1747,9 +1752,9 @@
         "2361055c9b3ab140540a846d275018c66a5ac95f7c8763fe85dfc1b4e124b3de"
       ],
       "foodscene/makaroni/Makaroni.gd": [
-        12334,
-        "598b84e3ff97fd801f202bb551c3782c56974b9672a937d6cc4f90cec05e4583",
-        "139db58cfb93229bba464f8d9e1a1520139e7eeb231e264c07b62b1141be5281"
+        12704,
+        "bbde26c30ac5cf552e900cb1a0c2034307d96391a142309873acb50fef708103",
+        "9fd4bd697cdf8f9b0e75f6aa316a2b299fa159c876be51ecd541f1a746074792"
       ],
       "foodscene/shared/CounterFoodProps.gd": [
         6201,
