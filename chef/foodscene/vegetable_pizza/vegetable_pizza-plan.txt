@@ -222,7 +222,7 @@
       }
     },
     "SharedVoiceManifest": "res://Scripts/Foods/shared/Shared_Voices_Manifest.txt",
-    "MargheritaFallbackManifest": "res://Scripts/Foods/margherita/margherita_Manifest.txt"
+    "MargheritaFallbackManifest": "res://Scripts/Foods/margherita/margherita-plan.txt"
   },
   "Description": {
     "RequiredPay": "free",

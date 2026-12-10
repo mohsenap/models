@@ -4,13 +4,13 @@
     "Name": "پخت نان",
     "ScriptPath": "foodscene/bake_bread/BakeBread.gd",
     "category": "نان",
-    "version": 2,
+    "version": 3,
     "needToUpdate": false,
     "assets": {
       "files": [
         "foodscene/bake_bread/BakeBread.gd",
         "foodscene/bake_bread/BreadStation.gd",
-        "foodscene/bake_bread/bake_bread_Manifest.txt",
+        "foodscene/bake_bread/bake_bread-plan.txt",
         "foodscene/bake_bread/sound/bake.mp3",
         "foodscene/bake_bread/sound/box.mp3",
         "foodscene/bake_bread/sound/finished.mp3",
@@ -46,7 +46,7 @@
         "RollingPin"
       ],
       "script": "foodscene/bake_bread/BakeBread.gd",
-      "manifest": "foodscene/bake_bread/bake_bread_Manifest.txt",
+      "manifest": "foodscene/bake_bread/bake_bread-plan.txt",
       "pay": "free"
     },
     "checksums": {
@@ -60,7 +60,7 @@
         "90c9020e2fc1e71dbbe603864b4360f386012f5762aec0658f23d23a1fffc307",
         "aaa7176a46d43eb826e4100014356be677dcd1a06552288019d91475247bd8fd"
       ],
-      "foodscene/bake_bread/bake_bread_Manifest.txt": [
+      "foodscene/bake_bread/bake_bread-plan.txt": [
         6005,
         "1b131c612bd3a5b80855af69ac06c2a8e9a0a5608b77c951fd786b0771d8c635",
         "cacf3afccae87453ff5e0d89a924551b504ee6e4780768d13074c14ef9db52cc"
@@ -174,14 +174,14 @@
     "Name": "نیمرو",
     "ScriptPath": "foodscene/nimroo/FriedEgg.gd",
     "category": "صبحانه",
-    "version": 2,
+    "version": 3,
     "needToUpdate": false,
     "assets": {
       "files": [
         "foodscene/chocolate_cake/PastryProps.gd",
         "foodscene/joojeh_kabab/KababProps.gd",
         "foodscene/nimroo/FriedEgg.gd",
-        "foodscene/nimroo/nimroo_Manifest.txt",
+        "foodscene/nimroo/nimroo-plan.txt",
         "foodscene/nimroo/sound/bread.mp3",
         "foodscene/nimroo/sound/bring_cart.mp3",
         "foodscene/nimroo/sound/crack_and_season.mp3",
@@ -233,7 +233,7 @@
         "Spatula"
       ],
       "script": "foodscene/nimroo/FriedEgg.gd",
-      "manifest": "foodscene/nimroo/nimroo_Manifest.txt",
+      "manifest": "foodscene/nimroo/nimroo-plan.txt",
       "pay": "free"
     },
     "checksums": {
@@ -252,7 +252,7 @@
         "175721f96312cf65a57d6508704a559e5671588374c05b1eb294fd0cb407874e",
         "e5bc17b019e997a9c0f5f11ab18c96bdf2b777b551062fad5ffeb35631dfe30b"
       ],
-      "foodscene/nimroo/nimroo_Manifest.txt": [
+      "foodscene/nimroo/nimroo-plan.txt": [
         19089,
         "0456f7239cb29b279368146c1ca689a055e51fd61714b087a9ac32308c4df66f",
         "ef0443a4ff856153b2ec2c94fd7e0df861fcf41276002f2dd30b7077b8747956"
@@ -432,14 +432,14 @@
     "Name": "جوجه کباب با پلو",
     "ScriptPath": "foodscene/joojeh_kabab/JoojehKabab.gd",
     "category": "غذای اصلی",
-    "version": 4,
+    "version": 5,
     "needToUpdate": false,
     "assets": {
       "files": [
         "foodscene/chocolate_cake/PastryProps.gd",
         "foodscene/joojeh_kabab/JoojehKabab.gd",
         "foodscene/joojeh_kabab/KababProps.gd",
-        "foodscene/joojeh_kabab/joojeh_kabab_Manifest.txt",
+        "foodscene/joojeh_kabab/joojeh_kabab-plan.txt",
         "foodscene/joojeh_kabab/sound/BlackPepper.mp3",
         "foodscene/joojeh_kabab/sound/Chicken.mp3",
         "foodscene/joojeh_kabab/sound/Colander.mp3",
@@ -524,7 +524,7 @@
         "Yogurt"
       ],
       "script": "foodscene/joojeh_kabab/JoojehKabab.gd",
-      "manifest": "foodscene/joojeh_kabab/joojeh_kabab_Manifest.txt",
+      "manifest": "foodscene/joojeh_kabab/joojeh_kabab-plan.txt",
       "pay": "free"
     },
     "checksums": {
@@ -543,7 +543,7 @@
         "8a227cac0e1630c98d0072c835f4a729ff3ae1c0371051c2252939ebdff25198",
         "2361055c9b3ab140540a846d275018c66a5ac95f7c8763fe85dfc1b4e124b3de"
       ],
-      "foodscene/joojeh_kabab/joojeh_kabab_Manifest.txt": [
+      "foodscene/joojeh_kabab/joojeh_kabab-plan.txt": [
         34617,
         "c3d369af05d65f6b91bef2c8d39408179ba7b7ad5898971c4edf5aac358363fb",
         "b33a9a69889bd6002de589dca939d8dc19703442fa3695e5f570c39631939f0e"
@@ -792,14 +792,14 @@
     "Name": "ماکارانی",
     "ScriptPath": "foodscene/makaroni/Makaroni.gd",
     "category": "غذای اصلی",
-    "version": 5,
+    "version": 6,
     "needToUpdate": false,
     "assets": {
       "files": [
         "foodscene/chocolate_cake/PastryProps.gd",
         "foodscene/joojeh_kabab/KababProps.gd",
         "foodscene/makaroni/Makaroni.gd",
-        "foodscene/makaroni/makaroni_Manifest.txt",
+        "foodscene/makaroni/makaroni-plan.txt",
         "foodscene/makaroni/sound/BlackPepper.mp3",
         "foodscene/makaroni/sound/Colander.mp3",
         "foodscene/makaroni/sound/Cumin.mp3",
@@ -895,7 +895,7 @@
         "Turmeric"
       ],
       "script": "foodscene/makaroni/Makaroni.gd",
-      "manifest": "foodscene/makaroni/makaroni_Manifest.txt",
+      "manifest": "foodscene/makaroni/makaroni-plan.txt",
       "pay": "free"
     },
     "checksums": {
@@ -914,10 +914,10 @@
         "bbde26c30ac5cf552e900cb1a0c2034307d96391a142309873acb50fef708103",
         "9fd4bd697cdf8f9b0e75f6aa316a2b299fa159c876be51ecd541f1a746074792"
       ],
-      "foodscene/makaroni/makaroni_Manifest.txt": [
-        26618,
-        "fef842d8b5e9ec859acc2fb934152efb9ef305cc37fc8d944418cb2de35a6620",
-        "67caa9315d0cf7b610e53e8a50298f07c40327da91f05f0ae944bfa0abf9df6f"
+      "foodscene/makaroni/makaroni-plan.txt": [
+        26614,
+        "74ffb244cefc873c21b2f38487df3d4a40205cad83459eeba8288725d42eac3d",
+        "cd0e1b466a72c961753345333b31de49f252099e9f5e23944b713e049d1aed4b"
       ],
       "foodscene/makaroni/sound/BlackPepper.mp3": [
         14688,
@@ -1220,7 +1220,7 @@
   {
     "Name": "زرشک‌پلو با مرغ",
     "category": "غذای اصلی",
-    "version": 4,
+    "version": 5,
     "needToUpdate": false,
     "modelArchiveSha256": "4b163a8c718983b627046d65f408fbb95900250eb3385c0c4aeb5a6b495ec8d4",
     "RequiredPay": "free",
@@ -1248,7 +1248,7 @@
         "foodscene/shared/sound/pan_down.mp3",
         "foodscene/shared/sound/pour.mp3",
         "foodscene/zereshk_polo/ZereshkPolo.gd",
-        "foodscene/zereshk_polo/zereshk_polo_Manifest.txt"
+        "foodscene/zereshk_polo/zereshk_polo-plan.txt"
       ],
       "kinds": [
         "BlackPepper",
@@ -1273,7 +1273,7 @@
         "زرشک"
       ],
       "script": "foodscene/zereshk_polo/ZereshkPolo.gd",
-      "manifest": "foodscene/zereshk_polo/zereshk_polo_Manifest.txt",
+      "manifest": "foodscene/zereshk_polo/zereshk_polo-plan.txt",
       "pay": "free"
     },
     "checksums": {
@@ -1365,7 +1365,7 @@
         "265fbf7a0d6ccf02c0d2e24bf46b8f832071fca889686dae3096832ecfb394bb",
         "9e8cb988589111aa5efafc00e5a0e2efb54faafcc7fbdbafd4e00274384584ff"
       ],
-      "foodscene/zereshk_polo/zereshk_polo_Manifest.txt": [
+      "foodscene/zereshk_polo/zereshk_polo-plan.txt": [
         12706,
         "78ecfed98d635dada017e51c0d0aacab3862f075c7d0f12d160ffb826f935d68",
         "cc20c1c24cb0c60680019614d2265e8ad7026914269a9d320c409b554e03a908"
@@ -1375,7 +1375,7 @@
   {
     "Name": "قورمه‌سبزی",
     "category": "غذای اصلی",
-    "version": 4,
+    "version": 5,
     "needToUpdate": false,
     "modelArchiveSha256": "4b163a8c718983b627046d65f408fbb95900250eb3385c0c4aeb5a6b495ec8d4",
     "RequiredPay": "free",
@@ -1385,7 +1385,7 @@
       "files": [
         "foodscene/chocolate_cake/PastryProps.gd",
         "foodscene/ghormeh_sabzi/GhormehSabzi.gd",
-        "foodscene/ghormeh_sabzi/ghormeh_sabzi_Manifest.txt",
+        "foodscene/ghormeh_sabzi/ghormeh_sabzi-plan.txt",
         "foodscene/joojeh_kabab/JoojehKabab.gd",
         "foodscene/joojeh_kabab/KababProps.gd",
         "foodscene/makaroni/Makaroni.gd",
@@ -1428,7 +1428,7 @@
         "گوشت خورشتی"
       ],
       "script": "foodscene/ghormeh_sabzi/GhormehSabzi.gd",
-      "manifest": "foodscene/ghormeh_sabzi/ghormeh_sabzi_Manifest.txt",
+      "manifest": "foodscene/ghormeh_sabzi/ghormeh_sabzi-plan.txt",
       "pay": "free"
     },
     "checksums": {
@@ -1442,7 +1442,7 @@
         "265fbf7a0d6ccf02c0d2e24bf46b8f832071fca889686dae3096832ecfb394bb",
         "9e8cb988589111aa5efafc00e5a0e2efb54faafcc7fbdbafd4e00274384584ff"
       ],
-      "foodscene/ghormeh_sabzi/ghormeh_sabzi_Manifest.txt": [
+      "foodscene/ghormeh_sabzi/ghormeh_sabzi-plan.txt": [
         12923,
         "3935f5db87cf6d160206bd2e164a6972ed645685559afa7702155a1676d2eff7",
         "166b80105b2bf3b1dffee57523271127ec0901f34e3b59a39c07117fffaa63aa"
@@ -1532,13 +1532,13 @@
     "Name": "مرغ سوخاری",
     "ScriptPath": "foodscene/fried_chicken/FriedChicken.gd",
     "category": "سوخاری",
-    "version": 5,
+    "version": 6,
     "needToUpdate": false,
     "assets": {
       "files": [
         "foodscene/chocolate_cake/PastryProps.gd",
         "foodscene/fried_chicken/FriedChicken.gd",
-        "foodscene/fried_chicken/fried_chicken_Manifest.txt",
+        "foodscene/fried_chicken/fried_chicken-plan.txt",
         "foodscene/fried_chicken/sound/order.mp3",
         "foodscene/joojeh_kabab/KababProps.gd",
         "foodscene/makaroni/Makaroni.gd",
@@ -1578,7 +1578,7 @@
         "Yogurt"
       ],
       "script": "foodscene/fried_chicken/FriedChicken.gd",
-      "manifest": "foodscene/fried_chicken/fried_chicken_Manifest.txt",
+      "manifest": "foodscene/fried_chicken/fried_chicken-plan.txt",
       "pay": "free"
     },
     "checksums": {
@@ -1592,7 +1592,7 @@
         "b76eee7f66ddcf3c2bdd90584d7e148d7478ba9ddbfcc41689e03386d439b8d0",
         "ab651281d2dcd65d102d64f9d192bf0e9749b37a210fbe62994629651d722e49"
       ],
-      "foodscene/fried_chicken/fried_chicken_Manifest.txt": [
+      "foodscene/fried_chicken/fried_chicken-plan.txt": [
         15310,
         "0ad87bd127c99d97c97cd66b1d241a9c4bc1d57e94121bbaa84a874922bd9ff7",
         "b6086ba89605ca32f38a0ce67369bd6c74896cc998dc255923c97fff79291cd9"
@@ -1683,13 +1683,13 @@
     "Name": "هات داگ",
     "ScriptPath": "foodscene/hot_dog/HotDog.gd",
     "category": "ساندویج",
-    "version": 5,
+    "version": 6,
     "needToUpdate": false,
     "assets": {
       "files": [
         "foodscene/chocolate_cake/PastryProps.gd",
         "foodscene/hot_dog/HotDog.gd",
-        "foodscene/hot_dog/hot_dog_Manifest.txt",
+        "foodscene/hot_dog/hot_dog-plan.txt",
         "foodscene/hot_dog/sound/order.mp3",
         "foodscene/joojeh_kabab/KababProps.gd",
         "foodscene/makaroni/Makaroni.gd",
@@ -1723,7 +1723,7 @@
         "Tomatoes"
       ],
       "script": "foodscene/hot_dog/HotDog.gd",
-      "manifest": "foodscene/hot_dog/hot_dog_Manifest.txt",
+      "manifest": "foodscene/hot_dog/hot_dog-plan.txt",
       "pay": "free"
     },
     "checksums": {
@@ -1737,7 +1737,7 @@
         "b76eee7f66ddcf3c2bdd90584d7e148d7478ba9ddbfcc41689e03386d439b8d0",
         "ab651281d2dcd65d102d64f9d192bf0e9749b37a210fbe62994629651d722e49"
       ],
-      "foodscene/hot_dog/hot_dog_Manifest.txt": [
+      "foodscene/hot_dog/hot_dog-plan.txt": [
         11379,
         "50b5d2c9bc494ca8db47693da7763f6dd6a38cc01f41d698f1e54e7b1c415670",
         "8779528300fefb533752ef43667fe2f85ecc467f20262f47627ffd34065b5e99"
@@ -1828,7 +1828,7 @@
     "Name": "مارگاریتا",
     "ScriptPath": "foodscene/margherita/Margherita.gd",
     "category": "پیتزا",
-    "version": 3,
+    "version": 4,
     "needToUpdate": false,
     "assets": {
       "files": [
@@ -1837,7 +1837,7 @@
         "foodscene/chocolate_cake/PastryProps.gd",
         "foodscene/joojeh_kabab/KababProps.gd",
         "foodscene/margherita/Margherita.gd",
-        "foodscene/margherita/margherita_Manifest.txt",
+        "foodscene/margherita/margherita-plan.txt",
         "foodscene/margherita/sound/Mozzarella.wav",
         "foodscene/margherita/sound/PizzaSauce.wav",
         "foodscene/margherita/sound/TableKnife.wav",
@@ -1890,7 +1890,7 @@
         "ServingBoard"
       ],
       "script": "foodscene/margherita/Margherita.gd",
-      "manifest": "foodscene/margherita/margherita_Manifest.txt",
+      "manifest": "foodscene/margherita/margherita-plan.txt",
       "pay": "free"
     },
     "checksums": {
@@ -1919,7 +1919,7 @@
         "becedfe128ed8e7ab8ee585c2aac0f1ecd330ea913736d9ee767a11fa5ebee24",
         "9e25366f75d045262a3c69bea15d92d1d2c62f5ee820f764c9404276b156954c"
       ],
-      "foodscene/margherita/margherita_Manifest.txt": [
+      "foodscene/margherita/margherita-plan.txt": [
         13300,
         "bfa03e0cb489918faf7be238577f6a3c9834d6b531a1d31c38e3362646550440",
         "08fe9c37202de7554cb9db39c7f5542c8fefee4c7bd643bd82b8964bcf911702"
@@ -2067,7 +2067,7 @@
     "Name": "پیتزای سبزیجات",
     "ScriptPath": "foodscene/vegetable_pizza/VegetablePizza.gd",
     "category": "پیتزا",
-    "version": 3,
+    "version": 4,
     "needToUpdate": false,
     "assets": {
       "files": [
@@ -2117,7 +2117,7 @@
         "foodscene/vegetable_pizza/sound/serve.wav",
         "foodscene/vegetable_pizza/sound/vegetables.wav",
         "foodscene/vegetable_pizza/sound/welcome.wav",
-        "foodscene/vegetable_pizza/vegetable_pizza_Manifest.txt"
+        "foodscene/vegetable_pizza/vegetable_pizza-plan.txt"
       ],
       "kinds": [
         "BreadPeel",
@@ -2140,7 +2140,7 @@
         "ShreddedMozzarella"
       ],
       "script": "foodscene/vegetable_pizza/VegetablePizza.gd",
-      "manifest": "foodscene/vegetable_pizza/vegetable_pizza_Manifest.txt",
+      "manifest": "foodscene/vegetable_pizza/vegetable_pizza-plan.txt",
       "pay": "free"
     },
     "checksums": {
@@ -2336,10 +2336,10 @@
         375630,
         "9af414c040d4bb8b6d34a18dfd4288c53a4506b583a06ba472246d4ed9c2ab59"
       ],
-      "foodscene/vegetable_pizza/vegetable_pizza_Manifest.txt": [
-        11542,
-        "b902861acaac340af577e51b35f8e33bb77d83027e4011664f5a7d1e4d594027",
-        "1122400a272eabe28f6df8e3fb018cbc596dc4e20b80ac8874d16eabd26a133c"
+      "foodscene/vegetable_pizza/vegetable_pizza-plan.txt": [
+        11538,
+        "2de12c94aabf2178646107c2fe1d4a94988c08439895dc8fd6fb760168b6273c",
+        "9652f369fa3de88bea6f062cd856c42918d2316cb37003cbeab6212d10e14458"
       ]
     },
     "modelArchiveSha256": "4b163a8c718983b627046d65f408fbb95900250eb3385c0c4aeb5a6b495ec8d4",
@@ -2350,7 +2350,7 @@
     "Name": "پیتزای کالباس",
     "ScriptPath": "foodscene/mortadella_pizza/MortadellaPizza.gd",
     "category": "پیتزا",
-    "version": 3,
+    "version": 4,
     "needToUpdate": false,
     "assets": {
       "files": [
@@ -2378,7 +2378,7 @@
         "foodscene/margherita/sound/slice.wav",
         "foodscene/margherita/sound/welcome.wav",
         "foodscene/mortadella_pizza/MortadellaPizza.gd",
-        "foodscene/mortadella_pizza/mortadella_pizza_Manifest.txt",
+        "foodscene/mortadella_pizza/mortadella_pizza-plan.txt",
         "foodscene/mortadella_pizza/sound/Mortadella.wav",
         "foodscene/mortadella_pizza/sound/add_meat.wav",
         "foodscene/mortadella_pizza/sound/cut_meat.wav",
@@ -2419,7 +2419,7 @@
         "TableKnife"
       ],
       "script": "foodscene/mortadella_pizza/MortadellaPizza.gd",
-      "manifest": "foodscene/mortadella_pizza/mortadella_pizza_Manifest.txt",
+      "manifest": "foodscene/mortadella_pizza/mortadella_pizza-plan.txt",
       "pay": "free"
     },
     "checksums": {
@@ -2525,10 +2525,10 @@
         "66887b59c28ab87e17365b855254b1b7d97b32bbb40374ad4df947513c23b7e7",
         "d51de9d90adfc65ed779482553d89a6f1d6b7e224646eacf4bc9d231182ccfa1"
       ],
-      "foodscene/mortadella_pizza/mortadella_pizza_Manifest.txt": [
-        9462,
-        "9cdcaa7d80afcbb2ba9b1541bd0f5834ff77f09a9f1fc6c87090e5853f7d1b6b",
-        "bde6e9fa39e432c20523fd26c85985ad79901efb4558baa2aab8d34d7885ef03"
+      "foodscene/mortadella_pizza/mortadella_pizza-plan.txt": [
+        9454,
+        "56c4d3d1db206eede2744a38b398d6452e73f7ec2cfff6aa837c4a2b2cf1d3f6",
+        "9f74275b287da2ce92f979cf20c98a55a6d1a3abd6b32ecb157022c2c2f86bdb"
       ],
       "foodscene/mortadella_pizza/sound/Mortadella.wav": [
         271950,
@@ -2621,7 +2621,7 @@
     "Name": "پیتزای سوسیس",
     "ScriptPath": "foodscene/sausage_pizza/SausagePizza.gd",
     "category": "پیتزا",
-    "version": 3,
+    "version": 4,
     "needToUpdate": false,
     "assets": {
       "files": [
@@ -2649,7 +2649,7 @@
         "foodscene/margherita/sound/slice.wav",
         "foodscene/margherita/sound/welcome.wav",
         "foodscene/sausage_pizza/SausagePizza.gd",
-        "foodscene/sausage_pizza/sausage_pizza_Manifest.txt",
+        "foodscene/sausage_pizza/sausage_pizza-plan.txt",
         "foodscene/sausage_pizza/sound/Sausage.wav",
         "foodscene/sausage_pizza/sound/add_meat.wav",
         "foodscene/sausage_pizza/sound/cut_meat.wav",
@@ -2690,7 +2690,7 @@
         "TableKnife"
       ],
       "script": "foodscene/sausage_pizza/SausagePizza.gd",
-      "manifest": "foodscene/sausage_pizza/sausage_pizza_Manifest.txt",
+      "manifest": "foodscene/sausage_pizza/sausage_pizza-plan.txt",
       "pay": "free"
     },
     "checksums": {
@@ -2796,10 +2796,10 @@
         "66887b59c28ab87e17365b855254b1b7d97b32bbb40374ad4df947513c23b7e7",
         "d51de9d90adfc65ed779482553d89a6f1d6b7e224646eacf4bc9d231182ccfa1"
       ],
-      "foodscene/sausage_pizza/sausage_pizza_Manifest.txt": [
-        9398,
-        "5d9ecf82aaf04ea2e4d3158e5b5a24bc4499ca935f3aaa554d8c2f3f758ed549",
-        "7927c79ebe3c2504b20f38251c11d9ebfc833c8139dc011df5733c60a8f1bac1"
+      "foodscene/sausage_pizza/sausage_pizza-plan.txt": [
+        9390,
+        "adf1ab534d586a277e94cf80e35817193e50dd3932e71cc2043cd7b778f977c8",
+        "021cb97a5643a519843083c6ac4424098595891f080745408117556421405b06"
       ],
       "foodscene/sausage_pizza/sound/Sausage.wav": [
         268494,
@@ -2892,7 +2892,7 @@
     "Name": "پیتزای رست‌بیف",
     "ScriptPath": "foodscene/roastbeef_pizza/RoastbeefPizza.gd",
     "category": "پیتزا",
-    "version": 3,
+    "version": 4,
     "needToUpdate": false,
     "assets": {
       "files": [
@@ -2920,7 +2920,7 @@
         "foodscene/margherita/sound/slice.wav",
         "foodscene/margherita/sound/welcome.wav",
         "foodscene/roastbeef_pizza/RoastbeefPizza.gd",
-        "foodscene/roastbeef_pizza/roastbeef_pizza_Manifest.txt",
+        "foodscene/roastbeef_pizza/roastbeef_pizza-plan.txt",
         "foodscene/roastbeef_pizza/sound/RoastBeef.wav",
         "foodscene/roastbeef_pizza/sound/add_meat.wav",
         "foodscene/roastbeef_pizza/sound/order.mp3",
@@ -2959,7 +2959,7 @@
         "ServingBoard"
       ],
       "script": "foodscene/roastbeef_pizza/RoastbeefPizza.gd",
-      "manifest": "foodscene/roastbeef_pizza/roastbeef_pizza_Manifest.txt",
+      "manifest": "foodscene/roastbeef_pizza/roastbeef_pizza-plan.txt",
       "pay": "free"
     },
     "checksums": {
@@ -3065,10 +3065,10 @@
         "66887b59c28ab87e17365b855254b1b7d97b32bbb40374ad4df947513c23b7e7",
         "d51de9d90adfc65ed779482553d89a6f1d6b7e224646eacf4bc9d231182ccfa1"
       ],
-      "foodscene/roastbeef_pizza/roastbeef_pizza_Manifest.txt": [
-        8450,
-        "56f05a848ec87f15fadaa6056e4f7d2afcdf680775a912952bd66c301ef35cee",
-        "5bc5f5cf974126ad470566cf09da14b7a26f3954d65da0030bfad7ca6147c2f9"
+      "foodscene/roastbeef_pizza/roastbeef_pizza-plan.txt": [
+        8442,
+        "3817b8c31d44a043a1e94aba7fce11cd7fbf33a8085fa53a6259669d11d60330",
+        "a32bb595b21021b348999c7e7b04329aed9178b6657e915ddff6abf4a8ebaade"
       ],
       "foodscene/roastbeef_pizza/sound/RoastBeef.wav": [
         294990,
@@ -3229,13 +3229,13 @@
     "Name": "کیک شکلاتی",
     "ScriptPath": "foodscene/chocolate_cake/ChocolateCake.gd",
     "category": "شیرینی",
-    "version": 5,
+    "version": 6,
     "needToUpdate": false,
     "assets": {
       "files": [
         "foodscene/chocolate_cake/ChocolateCake.gd",
         "foodscene/chocolate_cake/PastryProps.gd",
-        "foodscene/chocolate_cake/chocolate_cake_Manifest.txt",
+        "foodscene/chocolate_cake/chocolate_cake-plan.txt",
         "foodscene/chocolate_cake/sound/BakingSoda.wav",
         "foodscene/chocolate_cake/sound/CakeFlour.wav",
         "foodscene/chocolate_cake/sound/CakeOil.wav",
@@ -3310,7 +3310,7 @@
         "WhiteVinegar"
       ],
       "script": "foodscene/chocolate_cake/ChocolateCake.gd",
-      "manifest": "foodscene/chocolate_cake/chocolate_cake_Manifest.txt",
+      "manifest": "foodscene/chocolate_cake/chocolate_cake-plan.txt",
       "pay": "free"
     },
     "checksums": {
@@ -3324,7 +3324,7 @@
         "870262d84f2ff8be0e0f3e2df940cec22907256f8fa03a2a983c1b1c430de7ef",
         "fb953781b9bdab8f44b5041a8ac376028a76dd2c92e17add05304faa58927b6e"
       ],
-      "foodscene/chocolate_cake/chocolate_cake_Manifest.txt": [
+      "foodscene/chocolate_cake/chocolate_cake-plan.txt": [
         29689,
         "86823639e3f14d132db2637bf858d1a5b15ab4914d518a49c30da171fd4d88fe",
         "55a9907e886deb1fc0cebd7d69d9308476f053ca6da98b24608f312dcd535f90"

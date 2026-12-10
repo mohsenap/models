@@ -482,7 +482,7 @@
       }
     },
     "SharedVoiceManifest": "res://Scripts/Foods/shared/Shared_Voices_Manifest.txt",
-    "SharedFriedEggCueManifest": "res://Scripts/Foods/nimroo/nimroo_Manifest.txt"
+    "SharedFriedEggCueManifest": "res://Scripts/Foods/nimroo/nimroo-plan.txt"
   },
   "Description": {
     "RequiredPay": "free",
