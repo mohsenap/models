@@ -317,7 +317,7 @@ func speak_step() -> void:
 		if not carrying and instruction.get("Items",[]).size() > 1:
 			var keys: Array = instruction.Items.duplicate()
 			keys.sort()
-			var path := "user://foodscene/shared/sound/" + "_".join(keys) + ".mp3"
+			var path := "user://foodscene/sharedsounds/" + "_".join(keys) + ".mp3"
 			if FileAccess.file_exists(path):
 				narrate(ModelLibrary.voice(path))
 				return

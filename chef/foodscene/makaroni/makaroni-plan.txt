@@ -297,7 +297,7 @@
     }
   },
   "Voices": {
-    "Policy": "Use SHARED_LINES for shared FriedEgg recordings. Platter, brown, dish, load_cart and deliver_table are silent.",
+    "Policy": "Load shared FriedEgg recordings from foodscene/sharedsounds. Platter and Tray use the ServingTray recording; brown, dish, load_cart and deliver_table are silent.",
     "Folder": "res://Audio/Makaroni/",
     "Recordings": {
       "res://Audio/Makaroni/BlackPepper.mp3": {

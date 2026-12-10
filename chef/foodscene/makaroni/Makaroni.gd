@@ -4,8 +4,7 @@ const Props := preload("user://foodscene/joojeh_kabab/KababProps.gd")
 const SINK := Vector3(22.98,.93,4.43)
 const SHARED_LINES := {
 	"FryingPan":"fryingpan", "deliver":"deliver",
-	"bring_cart":"bring_cart", "load_cart":"load_cart", "push_cart":"push_cart",
-	"deliver_table":"deliver_table"
+	"bring_cart":"bring_cart", "push_cart":"push_cart"
 }
 var onion: Node3D
 var sauce: Node3D
@@ -16,17 +15,18 @@ var steam: CPUParticles3D
 var slices: Array[Node3D] = []
 
 func voice_for(cue: String) -> AudioStream:
-	if cue in ["Platter","brown","dish","load_cart","deliver_table"]:
+	if cue in ["brown","dish","load_cart","deliver_table"]:
 		return null
-	if SHARED_LINES.has(cue):
-		return ModelLibrary.voice("user://foodscene/nimroo/sound/%s.mp3" % SHARED_LINES[cue])
-	return ModelLibrary.voice("user://foodscene/makaroni/sound/%s.mp3" % cue)
+	var voice_cue := "ServingTray" if cue in ["Platter","Tray"] else cue
+	if SHARED_LINES.has(voice_cue):
+		return ModelLibrary.voice("user://foodscene/sharedsounds/%s.mp3" % SHARED_LINES[voice_cue])
+	return ModelLibrary.voice("user://foodscene/makaroni/sound/%s.mp3" % voice_cue)
 
 func present_pickup(unit: Dictionary) -> void:
-	if unit.kind in ["Onion","Potato"]:
+	if unit.kind in ["Oil","Onion","Potato","StockPot","FryingPan","PotLid","Colander"]:
 		var focus: Vector3 = unit.node.global_position + Vector3.UP * .015
 		var eye_direction := (camera.global_position - focus).normalized()
-		await visit(camera.global_position + eye_direction * .2,focus,camera.fov)
+		await visit(camera.global_position + eye_direction * .3,focus,camera.fov)
 	var clip := voice_for(unit.kind)
 	if clip:
 		narrate(clip)
