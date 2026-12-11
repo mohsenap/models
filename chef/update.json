@@ -1,14 +1,9 @@
 {
   "archives": {
     "fixedmodels": {
-      "version": 8,
+      "version": 9,
       "size": 45706182,
       "sha256": "2ea8888e94aad104f9e098b8367dc2095dfd49b05786bb7006c8b9d923fc2076"
-    },
-    "foodmodels": {
-      "version": 8,
-      "size": 10768935,
-      "sha256": "b831904e59a1bd9235ec1d66981548e0dceea69afd4619f441411a5c5e5a1b89"
     }
   }
 }

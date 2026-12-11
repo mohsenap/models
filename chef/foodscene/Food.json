@@ -4,10 +4,29 @@
     "Name": "پخت نان",
     "ScriptPath": "foodscene/bake_bread/BakeBread.gd",
     "category": "نان",
-    "version": 6,
+    "version": 7,
     "needToUpdate": false,
     "assets": {
+      "materials": [
+        "Dough",
+        "Flour"
+      ],
+      "tools": [
+        "BreadBox",
+        "BreadOven",
+        "BreadPeel",
+        "PizzaPeel",
+        "RollingPin"
+      ],
+      "models": [
+        "foodmodels/BreadPeel.glb",
+        "foodmodels/Materials/Bread.glb",
+        "foodmodels/PizzaPeel.glb"
+      ],
       "files": [
+        "foodmodels/BreadPeel.glb",
+        "foodmodels/Materials/Bread.glb",
+        "foodmodels/PizzaPeel.glb",
         "foodscene/bake_bread/BakeBread.gd",
         "foodscene/bake_bread/BreadStation.gd",
         "foodscene/bake_bread/bake_bread-plan.txt",
@@ -54,6 +73,18 @@
       "pay": "free"
     },
     "checksums": {
+      "foodmodels/BreadPeel.glb": [
+        59668,
+        "ac2a1cf6cfafdf5eeafd425e445832e86fe768e6ea84a3abce5b0160c3551189"
+      ],
+      "foodmodels/Materials/Bread.glb": [
+        513592,
+        "9f23cdf0ddad85b142cf82392547183247c154de207fe573f098d0b3376a64dc"
+      ],
+      "foodmodels/PizzaPeel.glb": [
+        72860,
+        "e6f2d46550cda4e2237b9a71c8488378a8677f9a76619e82044cfa18afd4ffb0"
+      ],
       "foodscene/bake_bread/BakeBread.gd": [
         5524,
         "bef97532167d35ddb09246342aa879c8ea06d293797b57788e3c19763438d12b",
@@ -186,7 +217,6 @@
         "a0a10d84ce012bb3387426c3b6413a6eddfe2f46eafe0ef34779b5b40e824225"
       ]
     },
-    "modelArchiveSha256": "4b163a8c718983b627046d65f408fbb95900250eb3385c0c4aeb5a6b495ec8d4",
     "RequiredPay": "free"
   },
   {
@@ -194,10 +224,39 @@
     "Name": "نیمرو",
     "ScriptPath": "foodscene/nimroo/FriedEgg.gd",
     "category": "صبحانه",
-    "version": 4,
+    "version": 5,
     "needToUpdate": false,
     "assets": {
+      "materials": [
+        "Bread",
+        "Egg",
+        "Oil",
+        "Salt"
+      ],
+      "tools": [
+        "FryingPan",
+        "Plate",
+        "Spatula"
+      ],
+      "models": [
+        "foodmodels/Materials/Bread.glb",
+        "foodmodels/Materials/Egg.glb",
+        "foodmodels/Materials/Oil.glb",
+        "foodmodels/Materials/Salt.glb",
+        "foodmodels/Prepared/FriedEgg.glb",
+        "foodmodels/Storage/EggCarton.glb",
+        "foodmodels/Tools/FryingPan.glb",
+        "foodmodels/Tools/Spatula.glb"
+      ],
       "files": [
+        "foodmodels/Materials/Bread.glb",
+        "foodmodels/Materials/Egg.glb",
+        "foodmodels/Materials/Oil.glb",
+        "foodmodels/Materials/Salt.glb",
+        "foodmodels/Prepared/FriedEgg.glb",
+        "foodmodels/Storage/EggCarton.glb",
+        "foodmodels/Tools/FryingPan.glb",
+        "foodmodels/Tools/Spatula.glb",
         "foodscene/chocolate_cake/PastryProps.gd",
         "foodscene/joojeh_kabab/KababProps.gd",
         "foodscene/nimroo/FriedEgg.gd",
@@ -257,6 +316,38 @@
       "pay": "free"
     },
     "checksums": {
+      "foodmodels/Materials/Bread.glb": [
+        513592,
+        "9f23cdf0ddad85b142cf82392547183247c154de207fe573f098d0b3376a64dc"
+      ],
+      "foodmodels/Materials/Egg.glb": [
+        24928,
+        "9b66b9c425a30783ec6f19940f42eeb7a306a56cb5ad683b0a879b1019b30f35"
+      ],
+      "foodmodels/Materials/Oil.glb": [
+        54312,
+        "a5733b2d0ad3da02cbcf83442726e4dbe6414fa91b7e61ae7cd1fa449e17315d"
+      ],
+      "foodmodels/Materials/Salt.glb": [
+        33272,
+        "ae9c76d0d6504ebc89a0eced2d7a0fdda8251c12e943507e8788077d9c2ebc64"
+      ],
+      "foodmodels/Prepared/FriedEgg.glb": [
+        37584,
+        "06f0c0cf5e8490876afffecd938ffac220d2e4fecba58fab016232a9f7d88c66"
+      ],
+      "foodmodels/Storage/EggCarton.glb": [
+        1505824,
+        "2df834804f847b89bf93e8409203a541a8b330156ed33db64f47e41362c604b2"
+      ],
+      "foodmodels/Tools/FryingPan.glb": [
+        75748,
+        "4b4f3c44abd1a20c225e7238e7e695aac21ab1f8f10e936eccc5abde165a8384"
+      ],
+      "foodmodels/Tools/Spatula.glb": [
+        17792,
+        "7684f3f30ac28e1984a6a6685cef50e5dbe77672f276a9e9dc97f7da8c7c7e58"
+      ],
       "foodscene/chocolate_cake/PastryProps.gd": [
         3135,
         "870262d84f2ff8be0e0f3e2df940cec22907256f8fa03a2a983c1b1c430de7ef",
@@ -436,7 +527,6 @@
         "a0a10d84ce012bb3387426c3b6413a6eddfe2f46eafe0ef34779b5b40e824225"
       ]
     },
-    "modelArchiveSha256": "4b163a8c718983b627046d65f408fbb95900250eb3385c0c4aeb5a6b495ec8d4",
     "RequiredPay": "free"
   },
   {
@@ -452,10 +542,68 @@
     "Name": "جوجه کباب با پلو",
     "ScriptPath": "foodscene/joojeh_kabab/JoojehKabab.gd",
     "category": "غذای اصلی",
-    "version": 8,
+    "version": 9,
     "needToUpdate": false,
     "assets": {
+      "materials": [
+        "BlackPepper",
+        "Chicken",
+        "LemonJuice",
+        "Oil",
+        "Onion",
+        "Potato",
+        "RiceBag",
+        "Saffron",
+        "Salt",
+        "Tomatoes",
+        "Yogurt"
+      ],
+      "tools": [
+        "Colander",
+        "CuttingBoard",
+        "MarinadeBowl",
+        "Platter",
+        "PotLid",
+        "RiceCup",
+        "SautePan",
+        "ServingTray",
+        "StockPot",
+        "TableKnife",
+        "Teaspoon"
+      ],
+      "models": [
+        "foodmodels/Materials/BlackPepper.glb",
+        "foodmodels/Materials/Oil.glb",
+        "foodmodels/Materials/Onion.glb",
+        "foodmodels/Materials/Potato.glb",
+        "foodmodels/Materials/Salt.glb",
+        "foodmodels/Prepared/BoiledSpaghetti.glb",
+        "foodmodels/Prepared/Makaroni.glb",
+        "foodmodels/Prepared/MeatSauce.glb",
+        "foodmodels/Tools/Colander.glb",
+        "foodmodels/Tools/CuttingBoard.glb",
+        "foodmodels/Tools/PotLid.glb",
+        "foodmodels/Tools/SautePan.glb",
+        "foodmodels/Tools/ServingTray.glb",
+        "foodmodels/Tools/StockPot.glb",
+        "foodmodels/Tools/TableKnife.glb"
+      ],
       "files": [
+        "foodmodels/Materials/BlackPepper.glb",
+        "foodmodels/Materials/Oil.glb",
+        "foodmodels/Materials/Onion.glb",
+        "foodmodels/Materials/Potato.glb",
+        "foodmodels/Materials/Salt.glb",
+        "foodmodels/Prepared/BoiledSpaghetti.glb",
+        "foodmodels/Prepared/Makaroni.glb",
+        "foodmodels/Prepared/MeatSauce.glb",
+        "foodmodels/Tools/Colander.glb",
+        "foodmodels/Tools/CuttingBoard.glb",
+        "foodmodels/Tools/PotLid.glb",
+        "foodmodels/Tools/SautePan.glb",
+        "foodmodels/Tools/ServingTray.glb",
+        "foodmodels/Tools/StockPot.glb",
+        "foodmodels/Tools/TableKnife.glb",
         "foodscene/chocolate_cake/PastryProps.gd",
         "foodscene/joojeh_kabab/JoojehKabab.gd",
         "foodscene/joojeh_kabab/KababProps.gd",
@@ -552,6 +700,66 @@
       "pay": "free"
     },
     "checksums": {
+      "foodmodels/Materials/BlackPepper.glb": [
+        38956,
+        "25e614c757f9de06db6a2125e86ca6ed3dfcf3f2fddb0ba2ba66ce09fec44b4d"
+      ],
+      "foodmodels/Materials/Oil.glb": [
+        54312,
+        "a5733b2d0ad3da02cbcf83442726e4dbe6414fa91b7e61ae7cd1fa449e17315d"
+      ],
+      "foodmodels/Materials/Onion.glb": [
+        13856,
+        "d2f7927d87832335e98bc934bc83340fedd95356626ead8873de107bc28a32ad"
+      ],
+      "foodmodels/Materials/Potato.glb": [
+        58888,
+        "d080bbe1a0d798d88dbadfed19e8c258236ec9a06fe81c53855f57b98564f894"
+      ],
+      "foodmodels/Materials/Salt.glb": [
+        33272,
+        "ae9c76d0d6504ebc89a0eced2d7a0fdda8251c12e943507e8788077d9c2ebc64"
+      ],
+      "foodmodels/Prepared/BoiledSpaghetti.glb": [
+        501116,
+        "94e9dd7bd81be981a963df4292fed015bf2dcd1c4bc695f72636c990da9c73b0"
+      ],
+      "foodmodels/Prepared/Makaroni.glb": [
+        658292,
+        "00c3a899f23b9f41216efcc25a9fb33cf9f0b81636b777c1e9132fe404be5764"
+      ],
+      "foodmodels/Prepared/MeatSauce.glb": [
+        1050280,
+        "fe394c0856e2088a4bf7b838cd1e7d3dac7a98f7eeb34e3d05fa2103949fe826"
+      ],
+      "foodmodels/Tools/Colander.glb": [
+        208920,
+        "a5a967030303ace98214ade39943a404f5eae46a0cd779cd5b55add41ff03773"
+      ],
+      "foodmodels/Tools/CuttingBoard.glb": [
+        1776,
+        "5f679e29faf11e294c23ebee000f774562af5ef9e7c28b9296557829ddd75ae3"
+      ],
+      "foodmodels/Tools/PotLid.glb": [
+        60044,
+        "dabebe6c92566670500d341d8f978d01ae15176dfaa58c3bffad4b224f1337af"
+      ],
+      "foodmodels/Tools/SautePan.glb": [
+        6424892,
+        "7e1336de0d849a19b4a3078a978415e8cfc80ab12502712657ba666df3a6699b"
+      ],
+      "foodmodels/Tools/ServingTray.glb": [
+        370712,
+        "b4e75f03e8e40f7a5958041396e41a79b66447549005923e2a8b90f19bdedcb3"
+      ],
+      "foodmodels/Tools/StockPot.glb": [
+        69128,
+        "af319a1e52cb6ac881d9dc8fc85a3a8a75ef3104e3ae058716e5ee70b031bb43"
+      ],
+      "foodmodels/Tools/TableKnife.glb": [
+        3796,
+        "4e570594114a2c1f985788ee51ea0b351164e0265b8fc130e0438d1e22518f24"
+      ],
       "foodscene/chocolate_cake/PastryProps.gd": [
         3135,
         "870262d84f2ff8be0e0f3e2df940cec22907256f8fa03a2a983c1b1c430de7ef",
@@ -824,7 +1032,6 @@
         "a0a10d84ce012bb3387426c3b6413a6eddfe2f46eafe0ef34779b5b40e824225"
       ]
     },
-    "modelArchiveSha256": "4b163a8c718983b627046d65f408fbb95900250eb3385c0c4aeb5a6b495ec8d4",
     "RequiredPay": "free"
   },
   {
@@ -832,10 +1039,74 @@
     "Name": "ماکارانی",
     "ScriptPath": "foodscene/makaroni/Makaroni.gd",
     "category": "غذای اصلی",
-    "version": 8,
+    "version": 9,
     "needToUpdate": false,
     "assets": {
+      "materials": [
+        "BlackPepper",
+        "Cumin",
+        "GroundBeef",
+        "Oil",
+        "Onion",
+        "Paprika",
+        "Potato",
+        "Salt",
+        "Spaghetti",
+        "TomatoPaste",
+        "Turmeric"
+      ],
+      "tools": [
+        "Colander",
+        "CuttingBoard",
+        "FryingPan",
+        "Platter",
+        "PotLid",
+        "StockPot",
+        "TableKnife"
+      ],
+      "models": [
+        "foodmodels/Materials/BlackPepper.glb",
+        "foodmodels/Materials/Cumin.glb",
+        "foodmodels/Materials/GroundBeef.glb",
+        "foodmodels/Materials/Oil.glb",
+        "foodmodels/Materials/Onion.glb",
+        "foodmodels/Materials/Paprika.glb",
+        "foodmodels/Materials/Potato.glb",
+        "foodmodels/Materials/Salt.glb",
+        "foodmodels/Materials/Spaghetti.glb",
+        "foodmodels/Materials/TomatoPaste.glb",
+        "foodmodels/Materials/Turmeric.glb",
+        "foodmodels/Prepared/BoiledSpaghetti.glb",
+        "foodmodels/Prepared/Makaroni.glb",
+        "foodmodels/Prepared/MeatSauce.glb",
+        "foodmodels/Tools/Colander.glb",
+        "foodmodels/Tools/CuttingBoard.glb",
+        "foodmodels/Tools/FryingPan.glb",
+        "foodmodels/Tools/PotLid.glb",
+        "foodmodels/Tools/StockPot.glb",
+        "foodmodels/Tools/TableKnife.glb"
+      ],
       "files": [
+        "foodmodels/Materials/BlackPepper.glb",
+        "foodmodels/Materials/Cumin.glb",
+        "foodmodels/Materials/GroundBeef.glb",
+        "foodmodels/Materials/Oil.glb",
+        "foodmodels/Materials/Onion.glb",
+        "foodmodels/Materials/Paprika.glb",
+        "foodmodels/Materials/Potato.glb",
+        "foodmodels/Materials/Salt.glb",
+        "foodmodels/Materials/Spaghetti.glb",
+        "foodmodels/Materials/TomatoPaste.glb",
+        "foodmodels/Materials/Turmeric.glb",
+        "foodmodels/Prepared/BoiledSpaghetti.glb",
+        "foodmodels/Prepared/Makaroni.glb",
+        "foodmodels/Prepared/MeatSauce.glb",
+        "foodmodels/Tools/Colander.glb",
+        "foodmodels/Tools/CuttingBoard.glb",
+        "foodmodels/Tools/FryingPan.glb",
+        "foodmodels/Tools/PotLid.glb",
+        "foodmodels/Tools/StockPot.glb",
+        "foodmodels/Tools/TableKnife.glb",
         "foodscene/chocolate_cake/PastryProps.gd",
         "foodscene/joojeh_kabab/KababProps.gd",
         "foodscene/makaroni/Makaroni.gd",
@@ -918,6 +1189,86 @@
       "pay": "free"
     },
     "checksums": {
+      "foodmodels/Materials/BlackPepper.glb": [
+        38956,
+        "25e614c757f9de06db6a2125e86ca6ed3dfcf3f2fddb0ba2ba66ce09fec44b4d"
+      ],
+      "foodmodels/Materials/Cumin.glb": [
+        38952,
+        "e4577c5f372f220b6a0c2647e7daf6d55801e76862de8bad866060eb025e2c09"
+      ],
+      "foodmodels/Materials/GroundBeef.glb": [
+        839296,
+        "fa0475527f4cad59f059ed58ad7e32f87f94fb18bfca2612bc7a4768a787ec7b"
+      ],
+      "foodmodels/Materials/Oil.glb": [
+        54312,
+        "a5733b2d0ad3da02cbcf83442726e4dbe6414fa91b7e61ae7cd1fa449e17315d"
+      ],
+      "foodmodels/Materials/Onion.glb": [
+        13856,
+        "d2f7927d87832335e98bc934bc83340fedd95356626ead8873de107bc28a32ad"
+      ],
+      "foodmodels/Materials/Paprika.glb": [
+        38952,
+        "f219113d8d2db4ae34b24871be5ea03e5e2d00817add07ce39a307da15ba6bc5"
+      ],
+      "foodmodels/Materials/Potato.glb": [
+        58888,
+        "d080bbe1a0d798d88dbadfed19e8c258236ec9a06fe81c53855f57b98564f894"
+      ],
+      "foodmodels/Materials/Salt.glb": [
+        33272,
+        "ae9c76d0d6504ebc89a0eced2d7a0fdda8251c12e943507e8788077d9c2ebc64"
+      ],
+      "foodmodels/Materials/Spaghetti.glb": [
+        129248,
+        "9a751e307913b599610f48897edb9c979c654e4bdad659ea08d5c21f31c3df41"
+      ],
+      "foodmodels/Materials/TomatoPaste.glb": [
+        32192,
+        "d84455cc9dfad07717f827251c165c77a9d61553a00fa00aebf9255b11975a93"
+      ],
+      "foodmodels/Materials/Turmeric.glb": [
+        38904,
+        "7f6e7da0e08ffc06d3b6bf4ba5b34e041d2d679364d93e3bee1174dbbbf8a14d"
+      ],
+      "foodmodels/Prepared/BoiledSpaghetti.glb": [
+        501116,
+        "94e9dd7bd81be981a963df4292fed015bf2dcd1c4bc695f72636c990da9c73b0"
+      ],
+      "foodmodels/Prepared/Makaroni.glb": [
+        658292,
+        "00c3a899f23b9f41216efcc25a9fb33cf9f0b81636b777c1e9132fe404be5764"
+      ],
+      "foodmodels/Prepared/MeatSauce.glb": [
+        1050280,
+        "fe394c0856e2088a4bf7b838cd1e7d3dac7a98f7eeb34e3d05fa2103949fe826"
+      ],
+      "foodmodels/Tools/Colander.glb": [
+        208920,
+        "a5a967030303ace98214ade39943a404f5eae46a0cd779cd5b55add41ff03773"
+      ],
+      "foodmodels/Tools/CuttingBoard.glb": [
+        1776,
+        "5f679e29faf11e294c23ebee000f774562af5ef9e7c28b9296557829ddd75ae3"
+      ],
+      "foodmodels/Tools/FryingPan.glb": [
+        75748,
+        "4b4f3c44abd1a20c225e7238e7e695aac21ab1f8f10e936eccc5abde165a8384"
+      ],
+      "foodmodels/Tools/PotLid.glb": [
+        60044,
+        "dabebe6c92566670500d341d8f978d01ae15176dfaa58c3bffad4b224f1337af"
+      ],
+      "foodmodels/Tools/StockPot.glb": [
+        69128,
+        "af319a1e52cb6ac881d9dc8fc85a3a8a75ef3104e3ae058716e5ee70b031bb43"
+      ],
+      "foodmodels/Tools/TableKnife.glb": [
+        3796,
+        "4e570594114a2c1f985788ee51ea0b351164e0265b8fc130e0438d1e22518f24"
+      ],
       "foodscene/chocolate_cake/PastryProps.gd": [
         3135,
         "870262d84f2ff8be0e0f3e2df940cec22907256f8fa03a2a983c1b1c430de7ef",
@@ -1149,20 +1500,76 @@
         "a0a10d84ce012bb3387426c3b6413a6eddfe2f46eafe0ef34779b5b40e824225"
       ]
     },
-    "modelArchiveSha256": "4b163a8c718983b627046d65f408fbb95900250eb3385c0c4aeb5a6b495ec8d4",
     "RequiredPay": "free"
   },
   {
     "Name": "زرشک‌پلو با مرغ",
     "category": "غذای اصلی",
-    "version": 8,
+    "version": 9,
     "needToUpdate": false,
-    "modelArchiveSha256": "4b163a8c718983b627046d65f408fbb95900250eb3385c0c4aeb5a6b495ec8d4",
     "RequiredPay": "free",
     "Id": "zereshk_polo",
     "ScriptPath": "foodscene/zereshk_polo/ZereshkPolo.gd",
     "assets": {
+      "materials": [
+        "BlackPepper",
+        "Chicken",
+        "Oil",
+        "Onion",
+        "RiceBag",
+        "Saffron",
+        "Salt",
+        "TomatoPaste",
+        "Turmeric",
+        "زرشک"
+      ],
+      "tools": [
+        "Colander",
+        "CuttingBoard",
+        "FryingPan",
+        "Platter",
+        "PotLid",
+        "RiceCup",
+        "SautePan",
+        "StockPot",
+        "TableKnife",
+        "Teaspoon"
+      ],
+      "models": [
+        "foodmodels/Materials/BlackPepper.glb",
+        "foodmodels/Materials/Oil.glb",
+        "foodmodels/Materials/Onion.glb",
+        "foodmodels/Materials/Salt.glb",
+        "foodmodels/Materials/TomatoPaste.glb",
+        "foodmodels/Materials/Turmeric.glb",
+        "foodmodels/Prepared/BoiledSpaghetti.glb",
+        "foodmodels/Prepared/Makaroni.glb",
+        "foodmodels/Prepared/MeatSauce.glb",
+        "foodmodels/Tools/Colander.glb",
+        "foodmodels/Tools/CuttingBoard.glb",
+        "foodmodels/Tools/FryingPan.glb",
+        "foodmodels/Tools/PotLid.glb",
+        "foodmodels/Tools/SautePan.glb",
+        "foodmodels/Tools/StockPot.glb",
+        "foodmodels/Tools/TableKnife.glb"
+      ],
       "files": [
+        "foodmodels/Materials/BlackPepper.glb",
+        "foodmodels/Materials/Oil.glb",
+        "foodmodels/Materials/Onion.glb",
+        "foodmodels/Materials/Salt.glb",
+        "foodmodels/Materials/TomatoPaste.glb",
+        "foodmodels/Materials/Turmeric.glb",
+        "foodmodels/Prepared/BoiledSpaghetti.glb",
+        "foodmodels/Prepared/Makaroni.glb",
+        "foodmodels/Prepared/MeatSauce.glb",
+        "foodmodels/Tools/Colander.glb",
+        "foodmodels/Tools/CuttingBoard.glb",
+        "foodmodels/Tools/FryingPan.glb",
+        "foodmodels/Tools/PotLid.glb",
+        "foodmodels/Tools/SautePan.glb",
+        "foodmodels/Tools/StockPot.glb",
+        "foodmodels/Tools/TableKnife.glb",
         "foodscene/chocolate_cake/PastryProps.gd",
         "foodscene/joojeh_kabab/JoojehKabab.gd",
         "foodscene/joojeh_kabab/KababProps.gd",
@@ -1216,6 +1623,70 @@
       "pay": "free"
     },
     "checksums": {
+      "foodmodels/Materials/BlackPepper.glb": [
+        38956,
+        "25e614c757f9de06db6a2125e86ca6ed3dfcf3f2fddb0ba2ba66ce09fec44b4d"
+      ],
+      "foodmodels/Materials/Oil.glb": [
+        54312,
+        "a5733b2d0ad3da02cbcf83442726e4dbe6414fa91b7e61ae7cd1fa449e17315d"
+      ],
+      "foodmodels/Materials/Onion.glb": [
+        13856,
+        "d2f7927d87832335e98bc934bc83340fedd95356626ead8873de107bc28a32ad"
+      ],
+      "foodmodels/Materials/Salt.glb": [
+        33272,
+        "ae9c76d0d6504ebc89a0eced2d7a0fdda8251c12e943507e8788077d9c2ebc64"
+      ],
+      "foodmodels/Materials/TomatoPaste.glb": [
+        32192,
+        "d84455cc9dfad07717f827251c165c77a9d61553a00fa00aebf9255b11975a93"
+      ],
+      "foodmodels/Materials/Turmeric.glb": [
+        38904,
+        "7f6e7da0e08ffc06d3b6bf4ba5b34e041d2d679364d93e3bee1174dbbbf8a14d"
+      ],
+      "foodmodels/Prepared/BoiledSpaghetti.glb": [
+        501116,
+        "94e9dd7bd81be981a963df4292fed015bf2dcd1c4bc695f72636c990da9c73b0"
+      ],
+      "foodmodels/Prepared/Makaroni.glb": [
+        658292,
+        "00c3a899f23b9f41216efcc25a9fb33cf9f0b81636b777c1e9132fe404be5764"
+      ],
+      "foodmodels/Prepared/MeatSauce.glb": [
+        1050280,
+        "fe394c0856e2088a4bf7b838cd1e7d3dac7a98f7eeb34e3d05fa2103949fe826"
+      ],
+      "foodmodels/Tools/Colander.glb": [
+        208920,
+        "a5a967030303ace98214ade39943a404f5eae46a0cd779cd5b55add41ff03773"
+      ],
+      "foodmodels/Tools/CuttingBoard.glb": [
+        1776,
+        "5f679e29faf11e294c23ebee000f774562af5ef9e7c28b9296557829ddd75ae3"
+      ],
+      "foodmodels/Tools/FryingPan.glb": [
+        75748,
+        "4b4f3c44abd1a20c225e7238e7e695aac21ab1f8f10e936eccc5abde165a8384"
+      ],
+      "foodmodels/Tools/PotLid.glb": [
+        60044,
+        "dabebe6c92566670500d341d8f978d01ae15176dfaa58c3bffad4b224f1337af"
+      ],
+      "foodmodels/Tools/SautePan.glb": [
+        6424892,
+        "7e1336de0d849a19b4a3078a978415e8cfc80ab12502712657ba666df3a6699b"
+      ],
+      "foodmodels/Tools/StockPot.glb": [
+        69128,
+        "af319a1e52cb6ac881d9dc8fc85a3a8a75ef3104e3ae058716e5ee70b031bb43"
+      ],
+      "foodmodels/Tools/TableKnife.glb": [
+        3796,
+        "4e570594114a2c1f985788ee51ea0b351164e0265b8fc130e0438d1e22518f24"
+      ],
       "foodscene/chocolate_cake/PastryProps.gd": [
         3135,
         "870262d84f2ff8be0e0f3e2df940cec22907256f8fa03a2a983c1b1c430de7ef",
@@ -1332,10 +1803,53 @@
     "Name": "مرغ سوخاری",
     "ScriptPath": "foodscene/fried_chicken/FriedChicken.gd",
     "category": "سوخاری",
-    "version": 7,
+    "version": 8,
     "needToUpdate": false,
     "assets": {
+      "materials": [
+        "Baguette",
+        "BlackPepper",
+        "CakeFlour",
+        "Chicken",
+        "DillPickle",
+        "Paprika",
+        "Potato",
+        "Salt",
+        "Tomatoes",
+        "Yogurt"
+      ],
+      "tools": [
+        "CuttingBoard",
+        "FryerSkimmer",
+        "MarinadeBowl",
+        "MixBowl",
+        "ServingTray",
+        "TableKnife",
+        "Whisk"
+      ],
+      "models": [
+        "foodmodels/Materials/BlackPepper.glb",
+        "foodmodels/Materials/Paprika.glb",
+        "foodmodels/Materials/Potato.glb",
+        "foodmodels/Materials/Salt.glb",
+        "foodmodels/Prepared/BoiledSpaghetti.glb",
+        "foodmodels/Prepared/Makaroni.glb",
+        "foodmodels/Prepared/MeatSauce.glb",
+        "foodmodels/Tools/CuttingBoard.glb",
+        "foodmodels/Tools/ServingTray.glb",
+        "foodmodels/Tools/TableKnife.glb"
+      ],
       "files": [
+        "foodmodels/Materials/BlackPepper.glb",
+        "foodmodels/Materials/Paprika.glb",
+        "foodmodels/Materials/Potato.glb",
+        "foodmodels/Materials/Salt.glb",
+        "foodmodels/Prepared/BoiledSpaghetti.glb",
+        "foodmodels/Prepared/Makaroni.glb",
+        "foodmodels/Prepared/MeatSauce.glb",
+        "foodmodels/Tools/CuttingBoard.glb",
+        "foodmodels/Tools/ServingTray.glb",
+        "foodmodels/Tools/TableKnife.glb",
         "foodscene/chocolate_cake/PastryProps.gd",
         "foodscene/fried_chicken/FriedChicken.gd",
         "foodscene/fried_chicken/fried_chicken-plan.txt",
@@ -1386,6 +1900,46 @@
       "pay": "free"
     },
     "checksums": {
+      "foodmodels/Materials/BlackPepper.glb": [
+        38956,
+        "25e614c757f9de06db6a2125e86ca6ed3dfcf3f2fddb0ba2ba66ce09fec44b4d"
+      ],
+      "foodmodels/Materials/Paprika.glb": [
+        38952,
+        "f219113d8d2db4ae34b24871be5ea03e5e2d00817add07ce39a307da15ba6bc5"
+      ],
+      "foodmodels/Materials/Potato.glb": [
+        58888,
+        "d080bbe1a0d798d88dbadfed19e8c258236ec9a06fe81c53855f57b98564f894"
+      ],
+      "foodmodels/Materials/Salt.glb": [
+        33272,
+        "ae9c76d0d6504ebc89a0eced2d7a0fdda8251c12e943507e8788077d9c2ebc64"
+      ],
+      "foodmodels/Prepared/BoiledSpaghetti.glb": [
+        501116,
+        "94e9dd7bd81be981a963df4292fed015bf2dcd1c4bc695f72636c990da9c73b0"
+      ],
+      "foodmodels/Prepared/Makaroni.glb": [
+        658292,
+        "00c3a899f23b9f41216efcc25a9fb33cf9f0b81636b777c1e9132fe404be5764"
+      ],
+      "foodmodels/Prepared/MeatSauce.glb": [
+        1050280,
+        "fe394c0856e2088a4bf7b838cd1e7d3dac7a98f7eeb34e3d05fa2103949fe826"
+      ],
+      "foodmodels/Tools/CuttingBoard.glb": [
+        1776,
+        "5f679e29faf11e294c23ebee000f774562af5ef9e7c28b9296557829ddd75ae3"
+      ],
+      "foodmodels/Tools/ServingTray.glb": [
+        370712,
+        "b4e75f03e8e40f7a5958041396e41a79b66447549005923e2a8b90f19bdedcb3"
+      ],
+      "foodmodels/Tools/TableKnife.glb": [
+        3796,
+        "4e570594114a2c1f985788ee51ea0b351164e0265b8fc130e0438d1e22518f24"
+      ],
       "foodscene/chocolate_cake/PastryProps.gd": [
         3135,
         "870262d84f2ff8be0e0f3e2df940cec22907256f8fa03a2a983c1b1c430de7ef",
@@ -1495,7 +2049,6 @@
         "a0a10d84ce012bb3387426c3b6413a6eddfe2f46eafe0ef34779b5b40e824225"
       ]
     },
-    "modelArchiveSha256": "4b163a8c718983b627046d65f408fbb95900250eb3385c0c4aeb5a6b495ec8d4",
     "RequiredPay": "free"
   },
   {
@@ -1503,10 +2056,43 @@
     "Name": "هات داگ",
     "ScriptPath": "foodscene/hot_dog/HotDog.gd",
     "category": "ساندویج",
-    "version": 7,
+    "version": 8,
     "needToUpdate": false,
     "assets": {
+      "materials": [
+        "Baguette",
+        "BeefFrank",
+        "DillPickle",
+        "Potato",
+        "Salt",
+        "Tomatoes"
+      ],
+      "tools": [
+        "CuttingBoard",
+        "FryerSkimmer",
+        "FryerTongs",
+        "ServingTray",
+        "TableKnife"
+      ],
+      "models": [
+        "foodmodels/Materials/Potato.glb",
+        "foodmodels/Materials/Salt.glb",
+        "foodmodels/Prepared/BoiledSpaghetti.glb",
+        "foodmodels/Prepared/Makaroni.glb",
+        "foodmodels/Prepared/MeatSauce.glb",
+        "foodmodels/Tools/CuttingBoard.glb",
+        "foodmodels/Tools/ServingTray.glb",
+        "foodmodels/Tools/TableKnife.glb"
+      ],
       "files": [
+        "foodmodels/Materials/Potato.glb",
+        "foodmodels/Materials/Salt.glb",
+        "foodmodels/Prepared/BoiledSpaghetti.glb",
+        "foodmodels/Prepared/Makaroni.glb",
+        "foodmodels/Prepared/MeatSauce.glb",
+        "foodmodels/Tools/CuttingBoard.glb",
+        "foodmodels/Tools/ServingTray.glb",
+        "foodmodels/Tools/TableKnife.glb",
         "foodscene/chocolate_cake/PastryProps.gd",
         "foodscene/hot_dog/HotDog.gd",
         "foodscene/hot_dog/hot_dog-plan.txt",
@@ -1551,6 +2137,38 @@
       "pay": "free"
     },
     "checksums": {
+      "foodmodels/Materials/Potato.glb": [
+        58888,
+        "d080bbe1a0d798d88dbadfed19e8c258236ec9a06fe81c53855f57b98564f894"
+      ],
+      "foodmodels/Materials/Salt.glb": [
+        33272,
+        "ae9c76d0d6504ebc89a0eced2d7a0fdda8251c12e943507e8788077d9c2ebc64"
+      ],
+      "foodmodels/Prepared/BoiledSpaghetti.glb": [
+        501116,
+        "94e9dd7bd81be981a963df4292fed015bf2dcd1c4bc695f72636c990da9c73b0"
+      ],
+      "foodmodels/Prepared/Makaroni.glb": [
+        658292,
+        "00c3a899f23b9f41216efcc25a9fb33cf9f0b81636b777c1e9132fe404be5764"
+      ],
+      "foodmodels/Prepared/MeatSauce.glb": [
+        1050280,
+        "fe394c0856e2088a4bf7b838cd1e7d3dac7a98f7eeb34e3d05fa2103949fe826"
+      ],
+      "foodmodels/Tools/CuttingBoard.glb": [
+        1776,
+        "5f679e29faf11e294c23ebee000f774562af5ef9e7c28b9296557829ddd75ae3"
+      ],
+      "foodmodels/Tools/ServingTray.glb": [
+        370712,
+        "b4e75f03e8e40f7a5958041396e41a79b66447549005923e2a8b90f19bdedcb3"
+      ],
+      "foodmodels/Tools/TableKnife.glb": [
+        3796,
+        "4e570594114a2c1f985788ee51ea0b351164e0265b8fc130e0438d1e22518f24"
+      ],
       "foodscene/chocolate_cake/PastryProps.gd": [
         3135,
         "870262d84f2ff8be0e0f3e2df940cec22907256f8fa03a2a983c1b1c430de7ef",
@@ -1660,7 +2278,6 @@
         "a0a10d84ce012bb3387426c3b6413a6eddfe2f46eafe0ef34779b5b40e824225"
       ]
     },
-    "modelArchiveSha256": "4b163a8c718983b627046d65f408fbb95900250eb3385c0c4aeb5a6b495ec8d4",
     "RequiredPay": "free"
   },
   {
@@ -1668,10 +2285,52 @@
     "Name": "مارگاریتا",
     "ScriptPath": "foodscene/margherita/Margherita.gd",
     "category": "پیتزا",
-    "version": 5,
+    "version": 6,
     "needToUpdate": false,
     "assets": {
+      "materials": [
+        "Basil",
+        "Dough",
+        "KetchupBottle",
+        "Mozzarella"
+      ],
+      "tools": [
+        "BreadPeel",
+        "PizzaBox",
+        "PizzaPeel",
+        "PizzaRocker",
+        "RollingPin",
+        "ServingBoard"
+      ],
+      "models": [
+        "foodmodels/BreadPeel.glb",
+        "foodmodels/Margherita.glb",
+        "foodmodels/Materials/Bread.glb",
+        "foodmodels/Pizza/CutCrust.glb",
+        "foodmodels/Pizza/FrenchBottle.glb",
+        "foodmodels/Pizza/FrenchPacket.glb",
+        "foodmodels/Pizza/KetchupBottle.glb",
+        "foodmodels/Pizza/KetchupPacket.glb",
+        "foodmodels/Pizza/MayoPacket.glb",
+        "foodmodels/Pizza/Mozzarella.glb",
+        "foodmodels/Pizza/MustardBottle.glb",
+        "foodmodels/Pizza/PizzaBox.glb",
+        "foodmodels/PizzaPeel.glb"
+      ],
       "files": [
+        "foodmodels/BreadPeel.glb",
+        "foodmodels/Margherita.glb",
+        "foodmodels/Materials/Bread.glb",
+        "foodmodels/Pizza/CutCrust.glb",
+        "foodmodels/Pizza/FrenchBottle.glb",
+        "foodmodels/Pizza/FrenchPacket.glb",
+        "foodmodels/Pizza/KetchupBottle.glb",
+        "foodmodels/Pizza/KetchupPacket.glb",
+        "foodmodels/Pizza/MayoPacket.glb",
+        "foodmodels/Pizza/Mozzarella.glb",
+        "foodmodels/Pizza/MustardBottle.glb",
+        "foodmodels/Pizza/PizzaBox.glb",
+        "foodmodels/PizzaPeel.glb",
         "foodscene/bake_bread/BakeBread.gd",
         "foodscene/bake_bread/BreadStation.gd",
         "foodscene/chocolate_cake/PastryProps.gd",
@@ -1738,6 +2397,58 @@
       "pay": "free"
     },
     "checksums": {
+      "foodmodels/BreadPeel.glb": [
+        59668,
+        "ac2a1cf6cfafdf5eeafd425e445832e86fe768e6ea84a3abce5b0160c3551189"
+      ],
+      "foodmodels/Margherita.glb": [
+        1450708,
+        "071e536a219f2e81acf5966130669e4db371443b5208b221ec2d29b8d953f173"
+      ],
+      "foodmodels/Materials/Bread.glb": [
+        513592,
+        "9f23cdf0ddad85b142cf82392547183247c154de207fe573f098d0b3376a64dc"
+      ],
+      "foodmodels/Pizza/CutCrust.glb": [
+        887640,
+        "7448390a95353f62f7c82819395312e1ac1bec63dc52fa65b7911aeeb127ccc5"
+      ],
+      "foodmodels/Pizza/FrenchBottle.glb": [
+        265900,
+        "8f797f8c155640a8c1be03cbb124638c9f4b178b1b5cbfa24edf1924e83aea7f"
+      ],
+      "foodmodels/Pizza/FrenchPacket.glb": [
+        343860,
+        "1943b2928a0f0a6a64093f073eabe87bd51bc554ef7adaeea1a5cb2805a7a8b5"
+      ],
+      "foodmodels/Pizza/KetchupBottle.glb": [
+        265604,
+        "671d6548b224735e3d483c28da41479f7a162164a47789b59b6c21277001ae8d"
+      ],
+      "foodmodels/Pizza/KetchupPacket.glb": [
+        343576,
+        "d4eb3484a59cc6e46930c3b1e429c3528c055c6d324c14f621f5ecb50ff5bd5a"
+      ],
+      "foodmodels/Pizza/MayoPacket.glb": [
+        342612,
+        "26c24ce302af294e0b906f408c660f473b17707edde64065885e07cab659572a"
+      ],
+      "foodmodels/Pizza/Mozzarella.glb": [
+        79780,
+        "6285fde5d6b4143b4dca605e23434a34c5bea6f3031cd52d28773f297ffa218a"
+      ],
+      "foodmodels/Pizza/MustardBottle.glb": [
+        268392,
+        "a533889f997e2367afd35bd8d8905c52972174bb52d49c43c86662b9b3662676"
+      ],
+      "foodmodels/Pizza/PizzaBox.glb": [
+        15684,
+        "b71f82ffd8690dd0943ef8c626e4c7ec9813f40b1006f709e1219b0334ba1069"
+      ],
+      "foodmodels/PizzaPeel.glb": [
+        72860,
+        "e6f2d46550cda4e2237b9a71c8488378a8677f9a76619e82044cfa18afd4ffb0"
+      ],
       "foodscene/bake_bread/BakeBread.gd": [
         5524,
         "bef97532167d35ddb09246342aa879c8ea06d293797b57788e3c19763438d12b",
@@ -1919,7 +2630,6 @@
         "a0a10d84ce012bb3387426c3b6413a6eddfe2f46eafe0ef34779b5b40e824225"
       ]
     },
-    "modelArchiveSha256": "4b163a8c718983b627046d65f408fbb95900250eb3385c0c4aeb5a6b495ec8d4",
     "RequiredPay": "free"
   },
   {
@@ -1927,10 +2637,63 @@
     "Name": "پیتزای سبزیجات",
     "ScriptPath": "foodscene/vegetable_pizza/VegetablePizza.gd",
     "category": "پیتزا",
-    "version": 5,
+    "version": 6,
     "needToUpdate": false,
     "assets": {
+      "materials": [
+        "Corn",
+        "Dough",
+        "Gouda",
+        "KetchupBottle",
+        "Mushrooms",
+        "Olives",
+        "ShreddedMozzarella"
+      ],
+      "tools": [
+        "BreadPeel",
+        "PizzaBox",
+        "PizzaPeel",
+        "PizzaRocker",
+        "RollingPin",
+        "ServingBoard"
+      ],
+      "models": [
+        "foodmodels/BreadPeel.glb",
+        "foodmodels/Margherita.glb",
+        "foodmodels/Materials/Bread.glb",
+        "foodmodels/Pizza/Corn.glb",
+        "foodmodels/Pizza/CutCrust.glb",
+        "foodmodels/Pizza/FrenchBottle.glb",
+        "foodmodels/Pizza/FrenchPacket.glb",
+        "foodmodels/Pizza/Gouda.glb",
+        "foodmodels/Pizza/KetchupBottle.glb",
+        "foodmodels/Pizza/KetchupPacket.glb",
+        "foodmodels/Pizza/MayoPacket.glb",
+        "foodmodels/Pizza/Mushrooms.glb",
+        "foodmodels/Pizza/MustardBottle.glb",
+        "foodmodels/Pizza/Olives.glb",
+        "foodmodels/Pizza/PizzaBox.glb",
+        "foodmodels/Pizza/ShreddedMozzarella.glb",
+        "foodmodels/PizzaPeel.glb"
+      ],
       "files": [
+        "foodmodels/BreadPeel.glb",
+        "foodmodels/Margherita.glb",
+        "foodmodels/Materials/Bread.glb",
+        "foodmodels/Pizza/Corn.glb",
+        "foodmodels/Pizza/CutCrust.glb",
+        "foodmodels/Pizza/FrenchBottle.glb",
+        "foodmodels/Pizza/FrenchPacket.glb",
+        "foodmodels/Pizza/Gouda.glb",
+        "foodmodels/Pizza/KetchupBottle.glb",
+        "foodmodels/Pizza/KetchupPacket.glb",
+        "foodmodels/Pizza/MayoPacket.glb",
+        "foodmodels/Pizza/Mushrooms.glb",
+        "foodmodels/Pizza/MustardBottle.glb",
+        "foodmodels/Pizza/Olives.glb",
+        "foodmodels/Pizza/PizzaBox.glb",
+        "foodmodels/Pizza/ShreddedMozzarella.glb",
+        "foodmodels/PizzaPeel.glb",
         "foodscene/bake_bread/BakeBread.gd",
         "foodscene/bake_bread/BreadStation.gd",
         "foodscene/chocolate_cake/PastryProps.gd",
@@ -2008,6 +2771,74 @@
       "pay": "free"
     },
     "checksums": {
+      "foodmodels/BreadPeel.glb": [
+        59668,
+        "ac2a1cf6cfafdf5eeafd425e445832e86fe768e6ea84a3abce5b0160c3551189"
+      ],
+      "foodmodels/Margherita.glb": [
+        1450708,
+        "071e536a219f2e81acf5966130669e4db371443b5208b221ec2d29b8d953f173"
+      ],
+      "foodmodels/Materials/Bread.glb": [
+        513592,
+        "9f23cdf0ddad85b142cf82392547183247c154de207fe573f098d0b3376a64dc"
+      ],
+      "foodmodels/Pizza/Corn.glb": [
+        314944,
+        "ebc3bf88a379eec800c7805ff98476c153b5823782796505ed0404965894c3e9"
+      ],
+      "foodmodels/Pizza/CutCrust.glb": [
+        887640,
+        "7448390a95353f62f7c82819395312e1ac1bec63dc52fa65b7911aeeb127ccc5"
+      ],
+      "foodmodels/Pizza/FrenchBottle.glb": [
+        265900,
+        "8f797f8c155640a8c1be03cbb124638c9f4b178b1b5cbfa24edf1924e83aea7f"
+      ],
+      "foodmodels/Pizza/FrenchPacket.glb": [
+        343860,
+        "1943b2928a0f0a6a64093f073eabe87bd51bc554ef7adaeea1a5cb2805a7a8b5"
+      ],
+      "foodmodels/Pizza/Gouda.glb": [
+        141328,
+        "14b08383c07cb096b85a21c1be3bb29187fec464f3612ed07c43b6c29470b0a9"
+      ],
+      "foodmodels/Pizza/KetchupBottle.glb": [
+        265604,
+        "671d6548b224735e3d483c28da41479f7a162164a47789b59b6c21277001ae8d"
+      ],
+      "foodmodels/Pizza/KetchupPacket.glb": [
+        343576,
+        "d4eb3484a59cc6e46930c3b1e429c3528c055c6d324c14f621f5ecb50ff5bd5a"
+      ],
+      "foodmodels/Pizza/MayoPacket.glb": [
+        342612,
+        "26c24ce302af294e0b906f408c660f473b17707edde64065885e07cab659572a"
+      ],
+      "foodmodels/Pizza/Mushrooms.glb": [
+        708124,
+        "6f038dec8aed9117831a2c3d0bae7b2a5ed9a12482f7d9f005b252bba7a5256c"
+      ],
+      "foodmodels/Pizza/MustardBottle.glb": [
+        268392,
+        "a533889f997e2367afd35bd8d8905c52972174bb52d49c43c86662b9b3662676"
+      ],
+      "foodmodels/Pizza/Olives.glb": [
+        172508,
+        "d8bf385fae10f28559e3636104cfa0ad4cc27817a406ba61075f71cfdb5aa1e6"
+      ],
+      "foodmodels/Pizza/PizzaBox.glb": [
+        15684,
+        "b71f82ffd8690dd0943ef8c626e4c7ec9813f40b1006f709e1219b0334ba1069"
+      ],
+      "foodmodels/Pizza/ShreddedMozzarella.glb": [
+        349316,
+        "8754164fd9659a7858b1443192eb7f34886043dd737e1b6d92f2fde0328bc945"
+      ],
+      "foodmodels/PizzaPeel.glb": [
+        72860,
+        "e6f2d46550cda4e2237b9a71c8488378a8677f9a76619e82044cfa18afd4ffb0"
+      ],
       "foodscene/bake_bread/BakeBread.gd": [
         5524,
         "bef97532167d35ddb09246342aa879c8ea06d293797b57788e3c19763438d12b",
@@ -2222,7 +3053,6 @@
         "9652f369fa3de88bea6f062cd856c42918d2316cb37003cbeab6212d10e14458"
       ]
     },
-    "modelArchiveSha256": "4b163a8c718983b627046d65f408fbb95900250eb3385c0c4aeb5a6b495ec8d4",
     "RequiredPay": "free"
   },
   {
@@ -2230,10 +3060,57 @@
     "Name": "پیتزای کالباس",
     "ScriptPath": "foodscene/mortadella_pizza/MortadellaPizza.gd",
     "category": "پیتزا",
-    "version": 5,
+    "version": 6,
     "needToUpdate": false,
     "assets": {
+      "materials": [
+        "Dough",
+        "KetchupBottle",
+        "Mortadella",
+        "Mozzarella"
+      ],
+      "tools": [
+        "BreadPeel",
+        "PizzaBox",
+        "PizzaPeel",
+        "PizzaRocker",
+        "RollingPin",
+        "ServingBoard",
+        "TableKnife"
+      ],
+      "models": [
+        "foodmodels/BreadPeel.glb",
+        "foodmodels/Margherita.glb",
+        "foodmodels/Materials/Bread.glb",
+        "foodmodels/Pizza/CutCrust.glb",
+        "foodmodels/Pizza/FrenchBottle.glb",
+        "foodmodels/Pizza/FrenchPacket.glb",
+        "foodmodels/Pizza/KetchupBottle.glb",
+        "foodmodels/Pizza/KetchupPacket.glb",
+        "foodmodels/Pizza/MayoPacket.glb",
+        "foodmodels/Pizza/Mortadella.glb",
+        "foodmodels/Pizza/Mozzarella.glb",
+        "foodmodels/Pizza/MustardBottle.glb",
+        "foodmodels/Pizza/PizzaBox.glb",
+        "foodmodels/PizzaPeel.glb",
+        "foodmodels/Tools/TableKnife.glb"
+      ],
       "files": [
+        "foodmodels/BreadPeel.glb",
+        "foodmodels/Margherita.glb",
+        "foodmodels/Materials/Bread.glb",
+        "foodmodels/Pizza/CutCrust.glb",
+        "foodmodels/Pizza/FrenchBottle.glb",
+        "foodmodels/Pizza/FrenchPacket.glb",
+        "foodmodels/Pizza/KetchupBottle.glb",
+        "foodmodels/Pizza/KetchupPacket.glb",
+        "foodmodels/Pizza/MayoPacket.glb",
+        "foodmodels/Pizza/Mortadella.glb",
+        "foodmodels/Pizza/Mozzarella.glb",
+        "foodmodels/Pizza/MustardBottle.glb",
+        "foodmodels/Pizza/PizzaBox.glb",
+        "foodmodels/PizzaPeel.glb",
+        "foodmodels/Tools/TableKnife.glb",
         "foodscene/bake_bread/BakeBread.gd",
         "foodscene/bake_bread/BreadStation.gd",
         "foodscene/chocolate_cake/PastryProps.gd",
@@ -2307,6 +3184,66 @@
       "pay": "free"
     },
     "checksums": {
+      "foodmodels/BreadPeel.glb": [
+        59668,
+        "ac2a1cf6cfafdf5eeafd425e445832e86fe768e6ea84a3abce5b0160c3551189"
+      ],
+      "foodmodels/Margherita.glb": [
+        1450708,
+        "071e536a219f2e81acf5966130669e4db371443b5208b221ec2d29b8d953f173"
+      ],
+      "foodmodels/Materials/Bread.glb": [
+        513592,
+        "9f23cdf0ddad85b142cf82392547183247c154de207fe573f098d0b3376a64dc"
+      ],
+      "foodmodels/Pizza/CutCrust.glb": [
+        887640,
+        "7448390a95353f62f7c82819395312e1ac1bec63dc52fa65b7911aeeb127ccc5"
+      ],
+      "foodmodels/Pizza/FrenchBottle.glb": [
+        265900,
+        "8f797f8c155640a8c1be03cbb124638c9f4b178b1b5cbfa24edf1924e83aea7f"
+      ],
+      "foodmodels/Pizza/FrenchPacket.glb": [
+        343860,
+        "1943b2928a0f0a6a64093f073eabe87bd51bc554ef7adaeea1a5cb2805a7a8b5"
+      ],
+      "foodmodels/Pizza/KetchupBottle.glb": [
+        265604,
+        "671d6548b224735e3d483c28da41479f7a162164a47789b59b6c21277001ae8d"
+      ],
+      "foodmodels/Pizza/KetchupPacket.glb": [
+        343576,
+        "d4eb3484a59cc6e46930c3b1e429c3528c055c6d324c14f621f5ecb50ff5bd5a"
+      ],
+      "foodmodels/Pizza/MayoPacket.glb": [
+        342612,
+        "26c24ce302af294e0b906f408c660f473b17707edde64065885e07cab659572a"
+      ],
+      "foodmodels/Pizza/Mortadella.glb": [
+        500556,
+        "11895ad69ae242eb7e54ce9abdf2c5b85f27d26b61dbb6aac9629757ea1e7fd5"
+      ],
+      "foodmodels/Pizza/Mozzarella.glb": [
+        79780,
+        "6285fde5d6b4143b4dca605e23434a34c5bea6f3031cd52d28773f297ffa218a"
+      ],
+      "foodmodels/Pizza/MustardBottle.glb": [
+        268392,
+        "a533889f997e2367afd35bd8d8905c52972174bb52d49c43c86662b9b3662676"
+      ],
+      "foodmodels/Pizza/PizzaBox.glb": [
+        15684,
+        "b71f82ffd8690dd0943ef8c626e4c7ec9813f40b1006f709e1219b0334ba1069"
+      ],
+      "foodmodels/PizzaPeel.glb": [
+        72860,
+        "e6f2d46550cda4e2237b9a71c8488378a8677f9a76619e82044cfa18afd4ffb0"
+      ],
+      "foodmodels/Tools/TableKnife.glb": [
+        3796,
+        "4e570594114a2c1f985788ee51ea0b351164e0265b8fc130e0438d1e22518f24"
+      ],
       "foodscene/bake_bread/BakeBread.gd": [
         5524,
         "bef97532167d35ddb09246342aa879c8ea06d293797b57788e3c19763438d12b",
@@ -2513,7 +3450,6 @@
         "270d15442d4eaf81f7de69568f8f30c60e50386f296d8f6db313c084c8d3567c"
       ]
     },
-    "modelArchiveSha256": "4b163a8c718983b627046d65f408fbb95900250eb3385c0c4aeb5a6b495ec8d4",
     "RequiredPay": "free"
   },
   {
@@ -2521,10 +3457,57 @@
     "Name": "پیتزای سوسیس",
     "ScriptPath": "foodscene/sausage_pizza/SausagePizza.gd",
     "category": "پیتزا",
-    "version": 5,
+    "version": 6,
     "needToUpdate": false,
     "assets": {
+      "materials": [
+        "Dough",
+        "KetchupBottle",
+        "Mozzarella",
+        "Sausage"
+      ],
+      "tools": [
+        "BreadPeel",
+        "PizzaBox",
+        "PizzaPeel",
+        "PizzaRocker",
+        "RollingPin",
+        "ServingBoard",
+        "TableKnife"
+      ],
+      "models": [
+        "foodmodels/BreadPeel.glb",
+        "foodmodels/Margherita.glb",
+        "foodmodels/Materials/Bread.glb",
+        "foodmodels/Pizza/CutCrust.glb",
+        "foodmodels/Pizza/FrenchBottle.glb",
+        "foodmodels/Pizza/FrenchPacket.glb",
+        "foodmodels/Pizza/KetchupBottle.glb",
+        "foodmodels/Pizza/KetchupPacket.glb",
+        "foodmodels/Pizza/MayoPacket.glb",
+        "foodmodels/Pizza/Mozzarella.glb",
+        "foodmodels/Pizza/MustardBottle.glb",
+        "foodmodels/Pizza/PizzaBox.glb",
+        "foodmodels/Pizza/Sausage.glb",
+        "foodmodels/PizzaPeel.glb",
+        "foodmodels/Tools/TableKnife.glb"
+      ],
       "files": [
+        "foodmodels/BreadPeel.glb",
+        "foodmodels/Margherita.glb",
+        "foodmodels/Materials/Bread.glb",
+        "foodmodels/Pizza/CutCrust.glb",
+        "foodmodels/Pizza/FrenchBottle.glb",
+        "foodmodels/Pizza/FrenchPacket.glb",
+        "foodmodels/Pizza/KetchupBottle.glb",
+        "foodmodels/Pizza/KetchupPacket.glb",
+        "foodmodels/Pizza/MayoPacket.glb",
+        "foodmodels/Pizza/Mozzarella.glb",
+        "foodmodels/Pizza/MustardBottle.glb",
+        "foodmodels/Pizza/PizzaBox.glb",
+        "foodmodels/Pizza/Sausage.glb",
+        "foodmodels/PizzaPeel.glb",
+        "foodmodels/Tools/TableKnife.glb",
         "foodscene/bake_bread/BakeBread.gd",
         "foodscene/bake_bread/BreadStation.gd",
         "foodscene/chocolate_cake/PastryProps.gd",
@@ -2598,6 +3581,66 @@
       "pay": "free"
     },
     "checksums": {
+      "foodmodels/BreadPeel.glb": [
+        59668,
+        "ac2a1cf6cfafdf5eeafd425e445832e86fe768e6ea84a3abce5b0160c3551189"
+      ],
+      "foodmodels/Margherita.glb": [
+        1450708,
+        "071e536a219f2e81acf5966130669e4db371443b5208b221ec2d29b8d953f173"
+      ],
+      "foodmodels/Materials/Bread.glb": [
+        513592,
+        "9f23cdf0ddad85b142cf82392547183247c154de207fe573f098d0b3376a64dc"
+      ],
+      "foodmodels/Pizza/CutCrust.glb": [
+        887640,
+        "7448390a95353f62f7c82819395312e1ac1bec63dc52fa65b7911aeeb127ccc5"
+      ],
+      "foodmodels/Pizza/FrenchBottle.glb": [
+        265900,
+        "8f797f8c155640a8c1be03cbb124638c9f4b178b1b5cbfa24edf1924e83aea7f"
+      ],
+      "foodmodels/Pizza/FrenchPacket.glb": [
+        343860,
+        "1943b2928a0f0a6a64093f073eabe87bd51bc554ef7adaeea1a5cb2805a7a8b5"
+      ],
+      "foodmodels/Pizza/KetchupBottle.glb": [
+        265604,
+        "671d6548b224735e3d483c28da41479f7a162164a47789b59b6c21277001ae8d"
+      ],
+      "foodmodels/Pizza/KetchupPacket.glb": [
+        343576,
+        "d4eb3484a59cc6e46930c3b1e429c3528c055c6d324c14f621f5ecb50ff5bd5a"
+      ],
+      "foodmodels/Pizza/MayoPacket.glb": [
+        342612,
+        "26c24ce302af294e0b906f408c660f473b17707edde64065885e07cab659572a"
+      ],
+      "foodmodels/Pizza/Mozzarella.glb": [
+        79780,
+        "6285fde5d6b4143b4dca605e23434a34c5bea6f3031cd52d28773f297ffa218a"
+      ],
+      "foodmodels/Pizza/MustardBottle.glb": [
+        268392,
+        "a533889f997e2367afd35bd8d8905c52972174bb52d49c43c86662b9b3662676"
+      ],
+      "foodmodels/Pizza/PizzaBox.glb": [
+        15684,
+        "b71f82ffd8690dd0943ef8c626e4c7ec9813f40b1006f709e1219b0334ba1069"
+      ],
+      "foodmodels/Pizza/Sausage.glb": [
+        500812,
+        "10ce9af3dcbb3de6e09563d405dcbc2efae452003a2ccbe7bcac881394a824ff"
+      ],
+      "foodmodels/PizzaPeel.glb": [
+        72860,
+        "e6f2d46550cda4e2237b9a71c8488378a8677f9a76619e82044cfa18afd4ffb0"
+      ],
+      "foodmodels/Tools/TableKnife.glb": [
+        3796,
+        "4e570594114a2c1f985788ee51ea0b351164e0265b8fc130e0438d1e22518f24"
+      ],
       "foodscene/bake_bread/BakeBread.gd": [
         5524,
         "bef97532167d35ddb09246342aa879c8ea06d293797b57788e3c19763438d12b",
@@ -2804,7 +3847,6 @@
         "270d15442d4eaf81f7de69568f8f30c60e50386f296d8f6db313c084c8d3567c"
       ]
     },
-    "modelArchiveSha256": "4b163a8c718983b627046d65f408fbb95900250eb3385c0c4aeb5a6b495ec8d4",
     "RequiredPay": "free"
   },
   {
@@ -2812,10 +3854,54 @@
     "Name": "پیتزای رست‌بیف",
     "ScriptPath": "foodscene/roastbeef_pizza/RoastbeefPizza.gd",
     "category": "پیتزا",
-    "version": 5,
+    "version": 6,
     "needToUpdate": false,
     "assets": {
+      "materials": [
+        "Dough",
+        "KetchupBottle",
+        "Mozzarella",
+        "RoastBeef"
+      ],
+      "tools": [
+        "BreadPeel",
+        "PizzaBox",
+        "PizzaPeel",
+        "PizzaRocker",
+        "RollingPin",
+        "ServingBoard"
+      ],
+      "models": [
+        "foodmodels/BreadPeel.glb",
+        "foodmodels/Margherita.glb",
+        "foodmodels/Materials/Bread.glb",
+        "foodmodels/Pizza/CutCrust.glb",
+        "foodmodels/Pizza/FrenchBottle.glb",
+        "foodmodels/Pizza/FrenchPacket.glb",
+        "foodmodels/Pizza/KetchupBottle.glb",
+        "foodmodels/Pizza/KetchupPacket.glb",
+        "foodmodels/Pizza/MayoPacket.glb",
+        "foodmodels/Pizza/Mozzarella.glb",
+        "foodmodels/Pizza/MustardBottle.glb",
+        "foodmodels/Pizza/PizzaBox.glb",
+        "foodmodels/Pizza/RoastBeef.glb",
+        "foodmodels/PizzaPeel.glb"
+      ],
       "files": [
+        "foodmodels/BreadPeel.glb",
+        "foodmodels/Margherita.glb",
+        "foodmodels/Materials/Bread.glb",
+        "foodmodels/Pizza/CutCrust.glb",
+        "foodmodels/Pizza/FrenchBottle.glb",
+        "foodmodels/Pizza/FrenchPacket.glb",
+        "foodmodels/Pizza/KetchupBottle.glb",
+        "foodmodels/Pizza/KetchupPacket.glb",
+        "foodmodels/Pizza/MayoPacket.glb",
+        "foodmodels/Pizza/Mozzarella.glb",
+        "foodmodels/Pizza/MustardBottle.glb",
+        "foodmodels/Pizza/PizzaBox.glb",
+        "foodmodels/Pizza/RoastBeef.glb",
+        "foodmodels/PizzaPeel.glb",
         "foodscene/bake_bread/BakeBread.gd",
         "foodscene/bake_bread/BreadStation.gd",
         "foodscene/chocolate_cake/PastryProps.gd",
@@ -2887,6 +3973,62 @@
       "pay": "free"
     },
     "checksums": {
+      "foodmodels/BreadPeel.glb": [
+        59668,
+        "ac2a1cf6cfafdf5eeafd425e445832e86fe768e6ea84a3abce5b0160c3551189"
+      ],
+      "foodmodels/Margherita.glb": [
+        1450708,
+        "071e536a219f2e81acf5966130669e4db371443b5208b221ec2d29b8d953f173"
+      ],
+      "foodmodels/Materials/Bread.glb": [
+        513592,
+        "9f23cdf0ddad85b142cf82392547183247c154de207fe573f098d0b3376a64dc"
+      ],
+      "foodmodels/Pizza/CutCrust.glb": [
+        887640,
+        "7448390a95353f62f7c82819395312e1ac1bec63dc52fa65b7911aeeb127ccc5"
+      ],
+      "foodmodels/Pizza/FrenchBottle.glb": [
+        265900,
+        "8f797f8c155640a8c1be03cbb124638c9f4b178b1b5cbfa24edf1924e83aea7f"
+      ],
+      "foodmodels/Pizza/FrenchPacket.glb": [
+        343860,
+        "1943b2928a0f0a6a64093f073eabe87bd51bc554ef7adaeea1a5cb2805a7a8b5"
+      ],
+      "foodmodels/Pizza/KetchupBottle.glb": [
+        265604,
+        "671d6548b224735e3d483c28da41479f7a162164a47789b59b6c21277001ae8d"
+      ],
+      "foodmodels/Pizza/KetchupPacket.glb": [
+        343576,
+        "d4eb3484a59cc6e46930c3b1e429c3528c055c6d324c14f621f5ecb50ff5bd5a"
+      ],
+      "foodmodels/Pizza/MayoPacket.glb": [
+        342612,
+        "26c24ce302af294e0b906f408c660f473b17707edde64065885e07cab659572a"
+      ],
+      "foodmodels/Pizza/Mozzarella.glb": [
+        79780,
+        "6285fde5d6b4143b4dca605e23434a34c5bea6f3031cd52d28773f297ffa218a"
+      ],
+      "foodmodels/Pizza/MustardBottle.glb": [
+        268392,
+        "a533889f997e2367afd35bd8d8905c52972174bb52d49c43c86662b9b3662676"
+      ],
+      "foodmodels/Pizza/PizzaBox.glb": [
+        15684,
+        "b71f82ffd8690dd0943ef8c626e4c7ec9813f40b1006f709e1219b0334ba1069"
+      ],
+      "foodmodels/Pizza/RoastBeef.glb": [
+        299812,
+        "85a5ff9e19808a3db6e6f77e5d6914d07f3cd1fae50d24514937680027bfc064"
+      ],
+      "foodmodels/PizzaPeel.glb": [
+        72860,
+        "e6f2d46550cda4e2237b9a71c8488378a8677f9a76619e82044cfa18afd4ffb0"
+      ],
       "foodscene/bake_bread/BakeBread.gd": [
         5524,
         "bef97532167d35ddb09246342aa879c8ea06d293797b57788e3c19763438d12b",
@@ -3089,7 +4231,6 @@
         "270d15442d4eaf81f7de69568f8f30c60e50386f296d8f6db313c084c8d3567c"
       ]
     },
-    "modelArchiveSha256": "4b163a8c718983b627046d65f408fbb95900250eb3385c0c4aeb5a6b495ec8d4",
     "RequiredPay": "free"
   },
   {
@@ -3169,10 +4310,35 @@
     "Name": "کیک شکلاتی",
     "ScriptPath": "foodscene/chocolate_cake/ChocolateCake.gd",
     "category": "شیرینی",
-    "version": 13,
+    "version": 14,
     "needToUpdate": false,
     "assets": {
+      "materials": [
+        "BakingSoda",
+        "CakeFlour",
+        "CakeOil",
+        "CasterSugar",
+        "FineSalt",
+        "NaturalCocoa",
+        "Water",
+        "WhiteVinegar"
+      ],
+      "tools": [
+        "CakeTin",
+        "CakeTray",
+        "CoolingRack",
+        "MixBowl",
+        "OvenMitts",
+        "PastryBrush",
+        "PastryDeckOven",
+        "Scale",
+        "Whisk"
+      ],
+      "models": [
+        "foodmodels/Tools/CakeTray.glb"
+      ],
       "files": [
+        "foodmodels/Tools/CakeTray.glb",
         "foodscene/chocolate_cake/ChocolateCake.gd",
         "foodscene/chocolate_cake/PastryProps.gd",
         "foodscene/chocolate_cake/chocolate_cake-plan.txt",
@@ -3263,8 +4429,13 @@
       "pay": "free"
     },
     "checksums": {
+      "foodmodels/Tools/CakeTray.glb": [
+        133752,
+        "b8ac008df939acaac072ac1fcecca3721cd1aed9f443bd25ce57283391f54377"
+      ],
       "foodscene/chocolate_cake/ChocolateCake.gd": [
-        17209,
+        16815,
+        "3e7cf41898815b50b04951d5d2a5802a6c0a5301229b50c521c4229d32e37d61",
         "11c39f5fcec459363cd9aeb6dc56d9f8c63b24fa29adb6c55da2980a16f78aee"
       ],
       "foodscene/chocolate_cake/PastryProps.gd": [
@@ -3529,7 +4700,6 @@
         "a0a10d84ce012bb3387426c3b6413a6eddfe2f46eafe0ef34779b5b40e824225"
       ]
     },
-    "modelArchiveSha256": "4b163a8c718983b627046d65f408fbb95900250eb3385c0c4aeb5a6b495ec8d4",
     "RequiredPay": "free"
   },
   {
