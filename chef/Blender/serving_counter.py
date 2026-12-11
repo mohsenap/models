@@ -75,9 +75,11 @@ for side in (-1,1):
 bpy.ops.object.select_all(action='DESELECT')
 for o in [root,*root.children_recursive]:
     o.select_set(True)
-bpy.ops.export_scene.gltf(filepath=str(out.parent/'export'/'MDFServingCounter.glb'),use_selection=True)
+preview = out / 'previews'
+preview.mkdir(parents=True, exist_ok=True)
+bpy.ops.export_scene.gltf(filepath=str(preview/'MDFServingCounter.glb'),use_selection=True)
 root.location=(0,24.45,0)
 bpy.ops.object.select_all(action='DESELECT')
 bpy.context.preferences.filepaths.save_version=0
 bpy.ops.wm.save_as_mainfile(filepath=str(out/'Restaurant.blend'))
-bpy.ops.export_scene.gltf(filepath=str(out.parent/'export'/'Restaurant.glb'))
+bpy.ops.export_scene.gltf(filepath=str(preview/'Restaurant.glb'))

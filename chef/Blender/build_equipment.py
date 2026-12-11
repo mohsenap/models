@@ -495,7 +495,10 @@ for index,(name, build) in enumerate([
     bpy.ops.object.select_all(action='DESELECT')
     for obj in [root,*root.children_recursive]:
         obj.select_set(True)
-    bpy.ops.export_scene.gltf(filepath=str(folder.parent/"export"/(name+".glb")),
+    pack = "foodmodels" if name in {"BreadPeel", "PizzaPeel"} else "fixedmodels"
+    output = folder.parent / pack / (name + ".glb")
+    output.parent.mkdir(parents=True, exist_ok=True)
+    bpy.ops.export_scene.gltf(filepath=str(output),
                               use_selection=True,export_apply=True)
     root.location.x = index*3.2
 

@@ -113,7 +113,7 @@ def export(category=""):
     bpy.ops.object.select_all(action='DESELECT')
     for o in [root,*root.children_recursive]:
         o.select_set(True)
-    directory=out.parent/'export'/category
+    directory = out.parent / ("fixedmodels" if category == "Dining" else "foodmodels") / category if category else out / "previews"
     directory.mkdir(parents=True,exist_ok=True)
     bpy.ops.export_scene.gltf(filepath=str(directory/(root.name+'.glb')),use_selection=True)
 

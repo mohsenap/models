@@ -142,6 +142,8 @@ for index,(x,y,angle,clear) in enumerate(bays):
 bpy.ops.object.select_all(action='DESELECT')
 for obj in salon.objects:
     obj.select_set(True)
-bpy.ops.export_scene.gltf(filepath=str(folder.parent/"export/Dining/Salon.glb"),use_selection=True,export_lights=True)
+output = folder.parent / "fixedmodels" / "Dining" / "Salon.glb"
+output.parent.mkdir(parents=True, exist_ok=True)
+bpy.ops.export_scene.gltf(filepath=str(output),use_selection=True,export_lights=True)
 bpy.context.preferences.filepaths.save_version=0
 bpy.ops.wm.save_as_mainfile(filepath=str(folder/"Restaurant.blend"))

@@ -251,7 +251,9 @@ for index,(name,build) in enumerate(assets):
     for obj in collection.objects: obj.select_set(True)
     import sys
     if "--new-appliances" not in sys.argv or index >= 3:
-        bpy.ops.export_scene.gltf(filepath=str(folder.parent/"export"/(name+".glb")),use_selection=True)
+        output = folder.parent / "fixedmodels" / (name + ".glb")
+        output.parent.mkdir(parents=True, exist_ok=True)
+        bpy.ops.export_scene.gltf(filepath=str(output),use_selection=True)
     # Space the editable assemblies apart in the Blender project.
     for obj in collection.objects: obj.location.x += index*2.5
 bpy.context.preferences.filepaths.save_version = 0

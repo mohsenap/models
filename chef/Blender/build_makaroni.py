@@ -17,7 +17,7 @@ for collection in bpy.context.scene.collection.children:
         obj.location -= collection.instance_offset
     try:
         bpy.ops.export_scene.gltf(
-            filepath=str(project.parents[1] / "export" / (asset + ".glb")),
+            filepath=str(project.parents[1] / "foodmodels" / (asset + ".glb")),
             use_selection=True,
             export_extras=False,
         )

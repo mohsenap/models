@@ -126,6 +126,8 @@ for obj,pos,angle,size in [(fridge,(10,-7.1,0),math.pi,(1.02,.70,2.04)),
 bpy.ops.object.select_all(action='DESELECT')
 for obj in collection.objects:
     obj.select_set(True)
-bpy.ops.export_scene.gltf(filepath=str(folder.parent/"export"/"DisplayStorage.glb"),use_selection=True)
+output = folder.parent / "fixedmodels" / "DisplayStorage.glb"
+output.parent.mkdir(parents=True, exist_ok=True)
+bpy.ops.export_scene.gltf(filepath=str(output),use_selection=True)
 bpy.context.preferences.filepaths.save_version=0
 bpy.ops.wm.save_as_mainfile(filepath=str(folder/"Restaurant.blend"))

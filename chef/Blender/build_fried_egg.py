@@ -7,7 +7,7 @@ import numpy as np
 from mathutils import Vector
 
 source = Path(__file__).resolve().parent
-output = source.parent / "export"
+model_root = source.parent
 bpy.ops.wm.read_factory_settings(use_empty=True)
 metal = (.44, .48, .52)
 white = (.94, .92, .83)
@@ -30,7 +30,15 @@ def part(name, xyz, radii, rgb, cylinder=False):
 
 
 def export(name, category, objects):
-    folder = output / category
+    key = f"{category}/{name}.glb"
+    fixed = category == "Dining" or key in {
+        "Storage/BreadBox.glb",
+        "Tools/Fork.glb",
+        "Tools/Plate.glb",
+        "Tools/Teaspoon.glb",
+    }
+    pack = "fixedmodels" if fixed else "foodmodels"
+    folder = model_root / pack / category
     folder.mkdir(parents=True, exist_ok=True)
     bpy.ops.object.select_all(action="DESELECT")
     group = bpy.data.collections.new(name)

@@ -153,4 +153,6 @@ for master in masters:
     for o in [*master.children,master]: bpy.data.objects.remove(o,do_unlink=True)
 bpy.context.preferences.filepaths.save_version=0
 bpy.ops.wm.save_as_mainfile(filepath=str(out/'Restaurant.blend'))
-bpy.ops.export_scene.gltf(filepath=str(out.parent/'export'/'Restaurant.glb'))
+preview = out / 'previews' / 'Restaurant.glb'
+preview.parent.mkdir(parents=True, exist_ok=True)
+bpy.ops.export_scene.gltf(filepath=str(preview))

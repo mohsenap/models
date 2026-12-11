@@ -204,7 +204,9 @@ for area in bpy.context.screen.areas:
 bpy.ops.object.select_all(action='DESELECT')
 bpy.context.preferences.filepaths.save_version = 0
 restaurant = out/'Restaurant.blend'
-bpy.ops.export_scene.gltf(filepath=str(out.parent/'export'/'Kitchen.glb'))
+model_path = out.parent / 'fixedmodels' / 'Kitchen.glb'
+model_path.parent.mkdir(parents=True, exist_ok=True)
+bpy.ops.export_scene.gltf(filepath=str(model_path))
 for image in bpy.data.images:
     if image.filepath:
         image.filepath_raw = '//images/' + Path(image.filepath).name
