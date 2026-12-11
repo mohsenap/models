@@ -255,7 +255,9 @@ func cook(operation: String) -> void:
 			var stop := tray.global_position + Vector3.BACK*1.4
 			stop.y = service.cart.global_position.y
 			await service.drive(stop,camera)
-		"push_cart","deliver_table":
+		"push_cart":
+			await push_cake_cart_to_guest()
+		"deliver_table":
 			await super.cook(operation)
 	await finish_cue()
 	caption.hide()
@@ -279,6 +281,20 @@ func refrigerate() -> void:
 	await slide(picked.CakeTray.node,"global_position",landing,.65)
 	inventory.move(picked.CakeTray,top,"یخچال ویترینی")
 	await slide(display_hinge,"rotation:y",0.,.45)
+
+func push_cake_cart_to_guest() -> void:
+	var table: Node3D = service.tables[int(steps[step].TableSeats)]
+	var portal: Dictionary = service.portals[1]
+	var doorway: Vector3 = portal.world
+	var approach := doorway + Vector3(1.7,0,0)
+	await service.drive(approach,camera)
+	while float(portal.open) < .99:
+		await get_tree().process_frame
+	await service.drive(doorway-Vector3(2.4,0,0),camera)
+	var distance := float(table.get_meta("radius"))+.80
+	var parking := table.global_position+Vector3(0,0,distance)
+	await service.drive(Vector3(parking.x,parking.y,doorway.z),camera)
+	await service.drive(parking,camera)
 
 func stir(bowl: Node3D) -> void:
 	caption.text = "با همزن دستی گلوله‌های کاکائو را باز کن." if steps[step].Action == "dry" else "فقط تا ناپدید شدن رگه‌های آرد هم بزن."

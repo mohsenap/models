@@ -1,4 +1,14 @@
 {
-  "version": 1,
-  "sha256": "7e6a3ef44af018c839c631f6e1d6859dfa4ccb98d2188109b55587bcfd5c0eb5"
+  "version": 2,
+  "sha256": "08afa4d7904dfc3073dcf64991e5f026e0bb13b55ef3b06f935721282e179b51",
+  "archives": {
+    "fixedmodels": {
+      "size": 45194852,
+      "sha256": "1634bf669756714344d0e60e33ae77d99e44a8931130e356dd0affbe75e62cf1"
+    },
+    "foodmodels": {
+      "size": 10623668,
+      "sha256": "2997afd5b3d069da29f7ad23ea86412237db90caf2fe0d161715788b81bf1abf"
+    }
+  }
 }

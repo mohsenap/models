@@ -1,0 +1,12 @@
+FILE: res://Audio/OrderCall/answer.mp3
+سلام، آشپزخونه‌ست. چی میل دارید؟ 👩‍🍳
+
+
+
+FILE: res://Audio/OrderCall/hot_dog.mp3
+سلام سرآشپز! لطفاً هات داگ برام آماده می‌کنید؟ 👩‍🍳
+
+
+
+FILE: res://Audio/OrderCall/accept.mp3
+با کمال میل! همین حالا سفارشتون رو آماده می‌کنم. 👩‍🍳
