@@ -342,8 +342,8 @@
         "f318bc84074a86739de4af94b4483b91540d3019049af82ffec33b1c078a7699"
       ],
       "foodscene/nimroo/sound/serve.mp3": [
-        31824,
-        "916ada045a22e60d68d5a40d22ec751d25bc7c42bcfa81da1ba9b255882f2af9"
+        85482,
+        "e831069c5a69efc674205f08e9b12d7204db6a2e3b79997e1bc40ca744ebad85"
       ],
       "foodscene/nimroo/sound/servingtray.mp3": [
         32400,
@@ -452,7 +452,7 @@
     "Name": "جوجه کباب با پلو",
     "ScriptPath": "foodscene/joojeh_kabab/JoojehKabab.gd",
     "category": "غذای اصلی",
-    "version": 6,
+    "version": 8,
     "needToUpdate": false,
     "assets": {
       "files": [
@@ -558,9 +558,9 @@
         "fb953781b9bdab8f44b5041a8ac376028a76dd2c92e17add05304faa58927b6e"
       ],
       "foodscene/joojeh_kabab/JoojehKabab.gd": [
-        20095,
-        "b613d972aad230653f38ced309c71bd0d3b51b6c0030d6bc66e14f03b4b2550e",
-        "3652a55cfeff07e7564c1989c05b9558b6ed2e09c8954ded536c22667024137d"
+        20139,
+        "2e0859e3269118469471b92de0c918376eabc4cf5f7e01b5bcdcde5fe04b8e66",
+        "0d1c07bd1edf0f33038a84cf6640e5ffcb3d582a728b4310da62dbb3535a5c8f"
       ],
       "foodscene/joojeh_kabab/KababProps.gd": [
         6272,
@@ -581,12 +581,12 @@
         "f71e2f462cd56e6d3a210db0b05b3149dccd383a2837f192ab125406cf5aa909"
       ],
       "foodscene/joojeh_kabab/sound/Colander.mp3": [
-        12960,
-        "97fa0b7d69408729d4fb20d56befd08e8e84843d0f1c174829982960223028d1"
+        53299,
+        "37c77e526262ed7f142010903f47fc89d0ebd73daa41dc6ec2281234deaece44"
       ],
       "foodscene/joojeh_kabab/sound/CuttingBoard.mp3": [
-        14400,
-        "b5ba9866c2a4c4bf30c3df99a9269725350ef41277629f8c234dcba76006abeb"
+        72525,
+        "d796cc1d06b94fa4b2046add4d61da0bdb232d378c322ebf453ef45083102de2"
       ],
       "foodscene/joojeh_kabab/sound/LemonJuice.mp3": [
         13392,
@@ -613,8 +613,8 @@
         "398ebf203ef79a497e1ddf896b16cb817c2ddc2ba343c9fa06f9661152c9a215"
       ],
       "foodscene/joojeh_kabab/sound/PotLid.mp3": [
-        14544,
-        "bf499474fe8c99c4ae949867ca2afa4f9d48a613eb7da5961cb529e981fda639"
+        57061,
+        "3aeaf13523c4fd20bff4c0064bb8607d4b8371842fe00f065be502f4840e6e90"
       ],
       "foodscene/joojeh_kabab/sound/Potato.mp3": [
         14256,
@@ -645,12 +645,12 @@
         "78848be80f127d703e7f9dfe71dd5045c7f05bdd5086f21919f8d36251a1af69"
       ],
       "foodscene/joojeh_kabab/sound/StockPot.mp3": [
-        13392,
-        "72968fe0033ca3f07a9a0a68454cafeee3bf8df7a7462a5ab733cfec71e238a4"
+        62494,
+        "1c9b73e5ef217be4f5c82682340a1273f174be4e729963b9a739a35b4bfbc902"
       ],
       "foodscene/joojeh_kabab/sound/TableKnife.mp3": [
-        12384,
-        "c6a9e56123a1cfb036e8628c9c241230d3bf692cb6c97e6cbf135440a135ea45"
+        62494,
+        "914a6d472f8f25684d3f4a3a276d498c02750a3dc3ca4cf299312aac72740bfa"
       ],
       "foodscene/joojeh_kabab/sound/Teaspoon.mp3": [
         12672,
@@ -1155,7 +1155,7 @@
   {
     "Name": "زرشک‌پلو با مرغ",
     "category": "غذای اصلی",
-    "version": 6,
+    "version": 8,
     "needToUpdate": false,
     "modelArchiveSha256": "4b163a8c718983b627046d65f408fbb95900250eb3385c0c4aeb5a6b495ec8d4",
     "RequiredPay": "free",
@@ -1222,9 +1222,9 @@
         "fb953781b9bdab8f44b5041a8ac376028a76dd2c92e17add05304faa58927b6e"
       ],
       "foodscene/joojeh_kabab/JoojehKabab.gd": [
-        20095,
-        "b613d972aad230653f38ced309c71bd0d3b51b6c0030d6bc66e14f03b4b2550e",
-        "3652a55cfeff07e7564c1989c05b9558b6ed2e09c8954ded536c22667024137d"
+        20139,
+        "2e0859e3269118469471b92de0c918376eabc4cf5f7e01b5bcdcde5fe04b8e66",
+        "0d1c07bd1edf0f33038a84cf6640e5ffcb3d582a728b4310da62dbb3535a5c8f"
       ],
       "foodscene/joojeh_kabab/KababProps.gd": [
         6272,
@@ -1242,9 +1242,9 @@
         "aaac5352020d39a274f847f70e7e63b2da486406cab646df533657128f28000c"
       ],
       "foodscene/shared/PersianRiceMeals.gd": [
-        7669,
-        "8d6bd5aa10b96d03670608df21b47dc7762223e66154b6a826529423e0ac2be9",
-        "ace2d287bc35e6ee0f35a7ab9e6df967cbd81380b89441c63971420c1d921545"
+        7832,
+        "674ab8cd56d9d091fb8fa22277de3ef425f5524443b54336c177f8071e4b45ad",
+        "9dc6d3595d6b746598edbbb294d3de9db8e6fea0e7a5c82c805df7bd93c88c5a"
       ],
       "foodscene/shared/RecipeFlow.gd": [
         30095,
@@ -1330,7 +1330,7 @@
   {
     "Name": "قورمه‌سبزی",
     "category": "غذای اصلی",
-    "version": 6,
+    "version": 8,
     "needToUpdate": false,
     "modelArchiveSha256": "4b163a8c718983b627046d65f408fbb95900250eb3385c0c4aeb5a6b495ec8d4",
     "RequiredPay": "free",
@@ -1407,9 +1407,9 @@
         "166b80105b2bf3b1dffee57523271127ec0901f34e3b59a39c07117fffaa63aa"
       ],
       "foodscene/joojeh_kabab/JoojehKabab.gd": [
-        20095,
-        "b613d972aad230653f38ced309c71bd0d3b51b6c0030d6bc66e14f03b4b2550e",
-        "3652a55cfeff07e7564c1989c05b9558b6ed2e09c8954ded536c22667024137d"
+        20139,
+        "2e0859e3269118469471b92de0c918376eabc4cf5f7e01b5bcdcde5fe04b8e66",
+        "0d1c07bd1edf0f33038a84cf6640e5ffcb3d582a728b4310da62dbb3535a5c8f"
       ],
       "foodscene/joojeh_kabab/KababProps.gd": [
         6272,
@@ -1427,9 +1427,9 @@
         "aaac5352020d39a274f847f70e7e63b2da486406cab646df533657128f28000c"
       ],
       "foodscene/shared/PersianRiceMeals.gd": [
-        7669,
-        "8d6bd5aa10b96d03670608df21b47dc7762223e66154b6a826529423e0ac2be9",
-        "ace2d287bc35e6ee0f35a7ab9e6df967cbd81380b89441c63971420c1d921545"
+        7832,
+        "674ab8cd56d9d091fb8fa22277de3ef425f5524443b54336c177f8071e4b45ad",
+        "9dc6d3595d6b746598edbbb294d3de9db8e6fea0e7a5c82c805df7bd93c88c5a"
       ],
       "foodscene/shared/RecipeFlow.gd": [
         30095,

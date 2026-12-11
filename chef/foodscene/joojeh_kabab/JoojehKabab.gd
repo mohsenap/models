@@ -1,6 +1,5 @@
 extends "user://foodscene/makaroni/Makaroni.gd"
 
-const Props := preload("user://foodscene/joojeh_kabab/KababProps.gd")
 const COLD := "طبقهٔ پایین یخچال"
 var fridge_shelf: Node3D
 var fridge_door: Node3D
@@ -61,11 +60,11 @@ func prop(kind: String) -> Node3D:
 func close_up(point: Vector3) -> void:
 	await visit(point+Vector3(-.25,.48,.28),point,46.)
 
-func frame_chicken_transfer(other: Node3D) -> void:
-	var tray := prop("ServingTray")
+func frame_chicken_transfer(other: Node3D, destination: Node3D = null, framing := 1.73) -> void:
+	var tray := destination if destination != null else prop("ServingTray")
 	var midpoint := (other.global_position+tray.global_position)*.5+Vector3.UP*.04
 	var viewport_size := camera.get_viewport().get_visible_rect().size
-	var distance := maxf(.96,1.73*viewport_size.y/viewport_size.x)
+	var distance := maxf(.96,framing*viewport_size.y/viewport_size.x)
 	await visit(midpoint+Vector3(0,.92,.39).normalized()*distance,midpoint,50.)
 
 func cut(kind: String, cuts: int) -> void:
@@ -90,6 +89,8 @@ func cut(kind: String, cuts: int) -> void:
 				piece.rotation.y = i+j*.72
 				chicken.append(piece)
 			prop(kind).scale *= .79
+	if kind == "Onion":
+		onion = Props.onion_crescents(board)
 	prop(kind).hide()
 	await slide(knife,"global_rotation",Vector3.ZERO,.2)
 	await return_item("TableKnife")
@@ -175,9 +176,8 @@ func cook(action_id: String) -> void:
 				await move_food(piece,tray,Vector3(piece.position.x,.029,piece.position.z),Vector3.ZERO,false)
 			await wash_tools()
 			await cut("Onion",4)
-			var crescents := Props.onion_crescents(board)
 			await close_up(board.global_position)
-			await move_food(crescents,bowl,Vector3.UP*.025,Vector3.ONE)
+			await move_food(onion,bowl,Vector3.UP*.025,Vector3.ONE)
 			var cup := prop("RiceCup")
 			await add_to_bowl("Saffron",Color("#b65619"),true,"RiceCup")
 			var kettle := get_parent().get_node("PrepareKitchen/CafeTeaMaker") as Node3D
@@ -268,7 +268,7 @@ func cook(action_id: String) -> void:
 			await move_item("SautePan",BURNER+Vector3(.12,.24,0),"بالای قابلمه")
 			await slide(pan,"rotation:z",1.1,.38)
 			await pour_ingredient("RiceBag",pan.to_global(Vector3(-.126,.068,0)),water.global_position,.8,Color("#f3edda"))
-			await move_food(grain_pile,pot,Vector3.UP*.102)
+			await move_food(grain_pile,pot,Vector3.UP*.102,Vector3.ONE)
 			await slide(pan,"rotation:z",0.,.28)
 			await return_item("SautePan")
 			await time_card(BURNER+Vector3.UP*.19,"جوشیدن برنج  •  حدود ۷ دقیقه")
@@ -450,7 +450,7 @@ func plate_food() -> void:
 		var axis := skewers[i]
 		var point := dish.global_position+Vector3((i-2)*.052,.14,.33)
 		await slide(axis,"global_position",point,.45)
-		await close_up(dish.global_position)
+		await frame_chicken_transfer(axis,dish,2.2)
 		var portions: Array[Node] = []
 		for child in axis.get_children():
 			if not (child is MeshInstance3D) or child in chicken:
