@@ -4,7 +4,7 @@
     "Name": "پخت نان",
     "ScriptPath": "foodscene/bake_bread/BakeBread.gd",
     "category": "نان",
-    "version": 7,
+    "version": 8,
     "needToUpdate": false,
     "assets": {
       "materials": [
@@ -86,9 +86,9 @@
         "e6f2d46550cda4e2237b9a71c8488378a8677f9a76619e82044cfa18afd4ffb0"
       ],
       "foodscene/bake_bread/BakeBread.gd": [
-        5524,
-        "bef97532167d35ddb09246342aa879c8ea06d293797b57788e3c19763438d12b",
-        "50409993b8f0588dc637d9e670594e3b90a4d72c711846adfd21aac7865bf3b9"
+        6065,
+        "7164a71e5e8e1f2516071a40b756890b203d22c7b63c9b12ab1d9969b9b80b13",
+        "12060723fbff6384b7695111e5b5e090e39f86fb9de8727b7d0be26001284daa"
       ],
       "foodscene/bake_bread/BreadStation.gd": [
         1707,
@@ -1803,7 +1803,7 @@
     "Name": "مرغ سوخاری",
     "ScriptPath": "foodscene/fried_chicken/FriedChicken.gd",
     "category": "سوخاری",
-    "version": 8,
+    "version": 10,
     "needToUpdate": false,
     "assets": {
       "materials": [
@@ -1975,9 +1975,9 @@
         "aaac5352020d39a274f847f70e7e63b2da486406cab646df533657128f28000c"
       ],
       "foodscene/shared/FryerMeals.gd": [
-        15724,
-        "63fd0c7e2109c26521773b302186d6d6fa8b056ec0e160cfd0ace0695d31274e",
-        "1f9c9e877bb374c0d7fc215f46002beec1ff8435792686448b8db00b6fec5b37"
+        18812,
+        "a3f280280a7ebedaf243bafaf7ab16f95a371f94687d174417660ab3dd0c194d",
+        "37d4c26931f90c5f35a3f0a470281f85239cb3ebc176e1791d090889a4d4da61"
       ],
       "foodscene/shared/RecipeFlow.gd": [
         30095,
@@ -2056,15 +2056,16 @@
     "Name": "هات داگ",
     "ScriptPath": "foodscene/hot_dog/HotDog.gd",
     "category": "ساندویج",
-    "version": 8,
+    "version": 11,
     "needToUpdate": false,
     "assets": {
       "materials": [
         "Baguette",
         "BeefFrank",
         "DillPickle",
-        "Potato",
-        "Salt",
+        "FrenchBottle",
+        "KetchupBottle",
+        "MustardBottle",
         "Tomatoes"
       ],
       "tools": [
@@ -2075,8 +2076,9 @@
         "TableKnife"
       ],
       "models": [
-        "foodmodels/Materials/Potato.glb",
-        "foodmodels/Materials/Salt.glb",
+        "foodmodels/Pizza/FrenchBottle.glb",
+        "foodmodels/Pizza/KetchupBottle.glb",
+        "foodmodels/Pizza/MustardBottle.glb",
         "foodmodels/Prepared/BoiledSpaghetti.glb",
         "foodmodels/Prepared/Makaroni.glb",
         "foodmodels/Prepared/MeatSauce.glb",
@@ -2085,8 +2087,9 @@
         "foodmodels/Tools/TableKnife.glb"
       ],
       "files": [
-        "foodmodels/Materials/Potato.glb",
-        "foodmodels/Materials/Salt.glb",
+        "foodmodels/Pizza/FrenchBottle.glb",
+        "foodmodels/Pizza/KetchupBottle.glb",
+        "foodmodels/Pizza/MustardBottle.glb",
         "foodmodels/Prepared/BoiledSpaghetti.glb",
         "foodmodels/Prepared/Makaroni.glb",
         "foodmodels/Prepared/MeatSauce.glb",
@@ -2096,7 +2099,20 @@
         "foodscene/chocolate_cake/PastryProps.gd",
         "foodscene/hot_dog/HotDog.gd",
         "foodscene/hot_dog/hot_dog-plan.txt",
+        "foodscene/hot_dog/sound/Baguette.wav",
+        "foodscene/hot_dog/sound/BeefFrank.wav",
+        "foodscene/hot_dog/sound/CuttingBoard.wav",
+        "foodscene/hot_dog/sound/DillPickle.wav",
+        "foodscene/hot_dog/sound/FrenchBottle.wav",
+        "foodscene/hot_dog/sound/FryerSkimmer.wav",
+        "foodscene/hot_dog/sound/FryerTongs.wav",
+        "foodscene/hot_dog/sound/KetchupBottle.wav",
+        "foodscene/hot_dog/sound/MustardBottle.wav",
+        "foodscene/hot_dog/sound/ServingTray.wav",
+        "foodscene/hot_dog/sound/TableKnife.wav",
+        "foodscene/hot_dog/sound/Tomatoes.wav",
         "foodscene/hot_dog/sound/order.mp3",
+        "foodscene/hot_dog/sound/welcome.wav",
         "foodscene/joojeh_kabab/KababProps.gd",
         "foodscene/makaroni/Makaroni.gd",
         "foodscene/shared/CounterFoodProps.gd",
@@ -2124,10 +2140,11 @@
         "BeefFrank",
         "CuttingBoard",
         "DillPickle",
+        "FrenchBottle",
         "FryerSkimmer",
         "FryerTongs",
-        "Potato",
-        "Salt",
+        "KetchupBottle",
+        "MustardBottle",
         "ServingTray",
         "TableKnife",
         "Tomatoes"
@@ -2137,13 +2154,17 @@
       "pay": "free"
     },
     "checksums": {
-      "foodmodels/Materials/Potato.glb": [
-        58888,
-        "d080bbe1a0d798d88dbadfed19e8c258236ec9a06fe81c53855f57b98564f894"
+      "foodmodels/Pizza/FrenchBottle.glb": [
+        265900,
+        "8f797f8c155640a8c1be03cbb124638c9f4b178b1b5cbfa24edf1924e83aea7f"
       ],
-      "foodmodels/Materials/Salt.glb": [
-        33272,
-        "ae9c76d0d6504ebc89a0eced2d7a0fdda8251c12e943507e8788077d9c2ebc64"
+      "foodmodels/Pizza/KetchupBottle.glb": [
+        265604,
+        "671d6548b224735e3d483c28da41479f7a162164a47789b59b6c21277001ae8d"
+      ],
+      "foodmodels/Pizza/MustardBottle.glb": [
+        268392,
+        "a533889f997e2367afd35bd8d8905c52972174bb52d49c43c86662b9b3662676"
       ],
       "foodmodels/Prepared/BoiledSpaghetti.glb": [
         501116,
@@ -2175,18 +2196,70 @@
         "fb953781b9bdab8f44b5041a8ac376028a76dd2c92e17add05304faa58927b6e"
       ],
       "foodscene/hot_dog/HotDog.gd": [
-        48,
-        "b76eee7f66ddcf3c2bdd90584d7e148d7478ba9ddbfcc41689e03386d439b8d0",
-        "ab651281d2dcd65d102d64f9d192bf0e9749b37a210fbe62994629651d722e49"
+        1955,
+        "fe1e29fc5cfa17ef61aeba1c9c7dda6c2e399c6149917813a1be96d2b25a975e",
+        "f5ad427d87510ab0a9d2b5f48518d4cc136ecefb1dbc134677c0ec1ae04dcab8"
       ],
       "foodscene/hot_dog/hot_dog-plan.txt": [
-        11379,
-        "50b5d2c9bc494ca8db47693da7763f6dd6a38cc01f41d698f1e54e7b1c415670",
-        "8779528300fefb533752ef43667fe2f85ecc467f20262f47627ffd34065b5e99"
+        10349,
+        "4a5bc96a06e0a75c9d1ec608d33e7c2c5a13b159b9e4ecd1bd07cbe892b2edd5",
+        "7158a48ef2eb801a46d073d5c9eedd87ae1e325c3bba973eff855647d5eba4d8"
+      ],
+      "foodscene/hot_dog/sound/Baguette.wav": [
+        70972,
+        "48bf596977e6279617ec114f48a78eb014c6ed9d230dabd229f71e61593ac8f7"
+      ],
+      "foodscene/hot_dog/sound/BeefFrank.wav": [
+        85362,
+        "138417bd0282ed4f484a2b069774a3024be5652562d14e6a5fd46725d62294a0"
+      ],
+      "foodscene/hot_dog/sound/CuttingBoard.wav": [
+        78728,
+        "5bf3e3769e9949da752e475b28041f9bc7dda527cbfd7574fb2a6958610f2acf"
+      ],
+      "foodscene/hot_dog/sound/DillPickle.wav": [
+        68200,
+        "540cc96aebe57ef39aa0c80f9001310fd7997862b498273a42751700c508d504"
+      ],
+      "foodscene/hot_dog/sound/FrenchBottle.wav": [
+        105318,
+        "4d3a0ee25b1d0d3bc8c8ad94c8734ac66983fede10c7419ec441452cab1cab29"
+      ],
+      "foodscene/hot_dog/sound/FryerSkimmer.wav": [
+        96766,
+        "0c10b5652b096415fa5bccd9b234ff55cc248140148eaa5b853f7f13feda7753"
+      ],
+      "foodscene/hot_dog/sound/FryerTongs.wav": [
+        54268,
+        "c5d4b47b8b9b5a025da4cbed848a64a7f11f5644725c6b53a52c638f69364096"
+      ],
+      "foodscene/hot_dog/sound/KetchupBottle.wav": [
+        93900,
+        "c671cf094eb5e51f5666da8282509ea497681d1b0500217f20dc14b60873bff5"
+      ],
+      "foodscene/hot_dog/sound/MustardBottle.wav": [
+        94066,
+        "cda99d3cad428a2acd32e6afefb55e8358d4fa831535f68806f209c808d905ff"
+      ],
+      "foodscene/hot_dog/sound/ServingTray.wav": [
+        68230,
+        "65ef82cc917e7895352e38e3d369046a93db89f568a70928051c3d698f4f24b4"
+      ],
+      "foodscene/hot_dog/sound/TableKnife.wav": [
+        56812,
+        "e90f8abdc32ef4e4d4e99e35f10b5de70a36e1fa03d22505b9a0b5b326a5253d"
+      ],
+      "foodscene/hot_dog/sound/Tomatoes.wav": [
+        77986,
+        "f76afb12267ac1667c44f485dfef00a833c366866c581b277c45c4098632ec1b"
       ],
       "foodscene/hot_dog/sound/order.mp3": [
         31248,
         "e37e1219034fa5dcf1918f82e9c1770a0386e244f06fd11f2a87aede6e061f01"
+      ],
+      "foodscene/hot_dog/sound/welcome.wav": [
+        197376,
+        "b1867894a8ab9a7ab87dc426c31e805eb11d659874f1a756d38330b260b48b9d"
       ],
       "foodscene/joojeh_kabab/KababProps.gd": [
         6272,
@@ -2204,9 +2277,9 @@
         "aaac5352020d39a274f847f70e7e63b2da486406cab646df533657128f28000c"
       ],
       "foodscene/shared/FryerMeals.gd": [
-        15724,
-        "63fd0c7e2109c26521773b302186d6d6fa8b056ec0e160cfd0ace0695d31274e",
-        "1f9c9e877bb374c0d7fc215f46002beec1ff8435792686448b8db00b6fec5b37"
+        18812,
+        "a3f280280a7ebedaf243bafaf7ab16f95a371f94687d174417660ab3dd0c194d",
+        "37d4c26931f90c5f35a3f0a470281f85239cb3ebc176e1791d090889a4d4da61"
       ],
       "foodscene/shared/RecipeFlow.gd": [
         30095,
@@ -2285,7 +2358,7 @@
     "Name": "مارگاریتا",
     "ScriptPath": "foodscene/margherita/Margherita.gd",
     "category": "پیتزا",
-    "version": 6,
+    "version": 7,
     "needToUpdate": false,
     "assets": {
       "materials": [
@@ -2450,9 +2523,9 @@
         "e6f2d46550cda4e2237b9a71c8488378a8677f9a76619e82044cfa18afd4ffb0"
       ],
       "foodscene/bake_bread/BakeBread.gd": [
-        5524,
-        "bef97532167d35ddb09246342aa879c8ea06d293797b57788e3c19763438d12b",
-        "50409993b8f0588dc637d9e670594e3b90a4d72c711846adfd21aac7865bf3b9"
+        6065,
+        "7164a71e5e8e1f2516071a40b756890b203d22c7b63c9b12ab1d9969b9b80b13",
+        "12060723fbff6384b7695111e5b5e090e39f86fb9de8727b7d0be26001284daa"
       ],
       "foodscene/bake_bread/BreadStation.gd": [
         1707,
@@ -2637,7 +2710,7 @@
     "Name": "پیتزای سبزیجات",
     "ScriptPath": "foodscene/vegetable_pizza/VegetablePizza.gd",
     "category": "پیتزا",
-    "version": 6,
+    "version": 7,
     "needToUpdate": false,
     "assets": {
       "materials": [
@@ -2840,9 +2913,9 @@
         "e6f2d46550cda4e2237b9a71c8488378a8677f9a76619e82044cfa18afd4ffb0"
       ],
       "foodscene/bake_bread/BakeBread.gd": [
-        5524,
-        "bef97532167d35ddb09246342aa879c8ea06d293797b57788e3c19763438d12b",
-        "50409993b8f0588dc637d9e670594e3b90a4d72c711846adfd21aac7865bf3b9"
+        6065,
+        "7164a71e5e8e1f2516071a40b756890b203d22c7b63c9b12ab1d9969b9b80b13",
+        "12060723fbff6384b7695111e5b5e090e39f86fb9de8727b7d0be26001284daa"
       ],
       "foodscene/bake_bread/BreadStation.gd": [
         1707,
@@ -3060,7 +3133,7 @@
     "Name": "پیتزای کالباس",
     "ScriptPath": "foodscene/mortadella_pizza/MortadellaPizza.gd",
     "category": "پیتزا",
-    "version": 6,
+    "version": 7,
     "needToUpdate": false,
     "assets": {
       "materials": [
@@ -3245,9 +3318,9 @@
         "4e570594114a2c1f985788ee51ea0b351164e0265b8fc130e0438d1e22518f24"
       ],
       "foodscene/bake_bread/BakeBread.gd": [
-        5524,
-        "bef97532167d35ddb09246342aa879c8ea06d293797b57788e3c19763438d12b",
-        "50409993b8f0588dc637d9e670594e3b90a4d72c711846adfd21aac7865bf3b9"
+        6065,
+        "7164a71e5e8e1f2516071a40b756890b203d22c7b63c9b12ab1d9969b9b80b13",
+        "12060723fbff6384b7695111e5b5e090e39f86fb9de8727b7d0be26001284daa"
       ],
       "foodscene/bake_bread/BreadStation.gd": [
         1707,
@@ -3457,7 +3530,7 @@
     "Name": "پیتزای سوسیس",
     "ScriptPath": "foodscene/sausage_pizza/SausagePizza.gd",
     "category": "پیتزا",
-    "version": 6,
+    "version": 7,
     "needToUpdate": false,
     "assets": {
       "materials": [
@@ -3642,9 +3715,9 @@
         "4e570594114a2c1f985788ee51ea0b351164e0265b8fc130e0438d1e22518f24"
       ],
       "foodscene/bake_bread/BakeBread.gd": [
-        5524,
-        "bef97532167d35ddb09246342aa879c8ea06d293797b57788e3c19763438d12b",
-        "50409993b8f0588dc637d9e670594e3b90a4d72c711846adfd21aac7865bf3b9"
+        6065,
+        "7164a71e5e8e1f2516071a40b756890b203d22c7b63c9b12ab1d9969b9b80b13",
+        "12060723fbff6384b7695111e5b5e090e39f86fb9de8727b7d0be26001284daa"
       ],
       "foodscene/bake_bread/BreadStation.gd": [
         1707,
@@ -3854,7 +3927,7 @@
     "Name": "پیتزای رست‌بیف",
     "ScriptPath": "foodscene/roastbeef_pizza/RoastbeefPizza.gd",
     "category": "پیتزا",
-    "version": 6,
+    "version": 7,
     "needToUpdate": false,
     "assets": {
       "materials": [
@@ -4030,9 +4103,9 @@
         "e6f2d46550cda4e2237b9a71c8488378a8677f9a76619e82044cfa18afd4ffb0"
       ],
       "foodscene/bake_bread/BakeBread.gd": [
-        5524,
-        "bef97532167d35ddb09246342aa879c8ea06d293797b57788e3c19763438d12b",
-        "50409993b8f0588dc637d9e670594e3b90a4d72c711846adfd21aac7865bf3b9"
+        6065,
+        "7164a71e5e8e1f2516071a40b756890b203d22c7b63c9b12ab1d9969b9b80b13",
+        "12060723fbff6384b7695111e5b5e090e39f86fb9de8727b7d0be26001284daa"
       ],
       "foodscene/bake_bread/BreadStation.gd": [
         1707,

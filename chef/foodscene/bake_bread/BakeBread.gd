@@ -6,9 +6,14 @@ var loaves: Array[Node3D] = []
 
 func interaction_point() -> Vector3:
 	match steps[step].Action:
-		"bake": return bench.stone.global_position+Vector3(0,.12,-1.2)
-		"box": return bench.box.global_position
-	return bench.to_global(Station.ROLLING_SPOT)
+		"bake": return handle_center(bench.loading_peel)
+		"box": return handle_center(bench.unloading_peel)
+		"flour", "roll": return bench.to_global(Station.ROLLING_SPOT)
+	return super.interaction_point()
+
+func handle_center(peel: Node3D) -> Vector3:
+	var handle := peel.find_child("Beech handle*",true,false) as MeshInstance3D
+	return handle.to_global(handle.get_aabb().get_center())
 
 func frame_work(point: Vector3) -> void:
 	await visit(point+Vector3(.32,.54,-.58),point,52.)
@@ -17,6 +22,16 @@ const AISLE_Z := 4.22
 var tool: Node3D
 var rack_pose: Transform3D
 var blade_center: Vector3
+var grip: Vector3
+var tracking_peel := false
+const FOLLOW_OFFSET := Vector3(.66,.88,-1.05)
+
+func _process(delta: float) -> void:
+	super._process(delta)
+	if tracking_peel:
+		var focus := tool.to_global(grip)
+		camera.global_position = focus + FOLLOW_OFFSET
+		camera.look_at(focus,Vector3.UP)
 
 func voice_for(cue: String) -> AudioStream:
 	if cue == "roll":
@@ -28,6 +43,11 @@ func pick_up_peel(peel: Node3D, blade_name: String) -> void:
 	rack_pose = tool.global_transform
 	var blade := tool.find_child(blade_name,true,false) as MeshInstance3D
 	blade_center = tool.to_local(blade.to_global(blade.get_aabb().get_center()))
+	# Both peels run from the handle butt at local Y=0 toward the blade.
+	grip = tool.to_local(handle_center(tool)) * .16
+	var focus := tool.to_global(grip)
+	await visit(focus + FOLLOW_OFFSET,focus,66.)
+	tracking_peel = true
 	var pickup := tool.global_position
 	await slide(tool,"global_position",Vector3(pickup.x,.28,AISLE_Z),.65)
 	# The original model points along local +Y. Lay its blade toward the oven.
@@ -47,6 +67,7 @@ func rack_peel() -> void:
 	await move_blade(Vector3(rack_pose.origin.x,1.30,AISLE_Z),.55)
 	await slide(tool,"global_rotation",rack_pose.basis.get_euler(),.45)
 	await slide(tool,"global_transform",rack_pose,.65)
+	tracking_peel = false
 
 func mouth_for(point: Vector3) -> Vector3:
 	return Vector3(point.x,point.y+.035,AISLE_Z)
@@ -86,12 +107,10 @@ func cook(action_id: String) -> void:
 				var ball := bench.rounds[i]
 				var stone_point := bench.stone.global_position+Vector3((i-.5)*.34,.009,0)
 				var mouth := mouth_for(stone_point)
-				await frame_work(ball.global_position)
 				await cross_aisle(ball.global_position)
 				ball.reparent(tool)
 				await slide(ball,"global_position",tool.to_global(blade_center)+Vector3.UP*.012,.16)
 				await cross_aisle(mouth)
-				await frame_work(mouth+Vector3.BACK*.58)
 				await move_blade(stone_point,.72)
 				ball.reparent(bench.stone)
 				await move_blade(mouth,.60)
@@ -111,7 +130,6 @@ func cook(action_id: String) -> void:
 			for loaf in loaves:
 				var mouth := mouth_for(loaf.global_position)
 				await cross_aisle(mouth)
-				await frame_work(mouth+Vector3.BACK*.58)
 				await move_blade(loaf.global_position,.65)
 				loaf.reparent(tool)
 				await slide(loaf,"global_position",tool.to_global(blade_center)+Vector3.UP*.008,.16)
@@ -119,8 +137,6 @@ func cook(action_id: String) -> void:
 				var landing := bench.box.to_global(Vector3.UP*height)
 				# Clear the oven front before passing its left side.
 				await move_blade(Vector3(landing.x,1.30,AISLE_Z),.65)
-				await visit(Vector3(landing.x-.62,1.64,AISLE_Z-.30),landing,55.)
-				await view_box()
 				await move_blade(landing+Vector3.UP*.12,.72)
 				loaf.reparent(bench.box)
 				await move_blade(landing+Vector3(0,.12,-.36),.35)
