@@ -131,7 +131,7 @@
         "Source": "New remake script"
       },
       "res://Audio/Margherita/PizzaSauce.wav": {
-        "Text": "[playful] مواد از یخچال رو بردار و بیار روی میز کار. 🙂",
+        "Text": "[playful] سس قرمز رو از یخچال بردار و بیار روی میز کار. 🙂",
         "Notes": "راوی؛ نام وسیله یا ماده را برجسته کن تا بازیکن فرصت پیدا کردنش را داشته باشد.",
         "Source": "New remake script"
       },
@@ -176,7 +176,7 @@
         "Source": "New remake script"
       },
       "res://Audio/Margherita/open.wav": {
-        "Text": "[guiding] دستگیره رو بگیر و در رو باز کن. ببین چی توشه! 👩‍🍳",
+        "Text": "[guiding] دستگیره رو بگیر و در رو باز کن! 👩‍🍳",
         "Notes": "راوی؛ فعل دستور را روشن بگو و بین دو حرکت مکث کن.",
         "Source": "New remake script"
       },

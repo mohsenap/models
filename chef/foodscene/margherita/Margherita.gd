@@ -17,6 +17,10 @@ const SAUCE_COLORS := [Color("#ac251b"),Color("#e58a4c"),Color("#e6bc34")]
 func start(food: Dictionary, chef: Camera3D, stockroom: Inventory) -> void:
 	meat_kind = food.get("Meat","")
 	voice_folder = food.get("VoiceFolder","Margherita")
+	if not meat_kind.is_empty():
+		for unit in stockroom.items.values():
+			if unit.kind == "Mozzarella":
+				fill_mozzarella_bowl(unit.node)
 	super.start(food,chef,stockroom)
 	for kind in ["Ketchup","French","Mustard"]:
 		var entry := inventory.take(kind+"Bottle")
@@ -64,6 +68,32 @@ func interaction_point() -> Vector3:
 		"get_box": return box_for_pickup().global_position
 	return bench.to_global(Station.ROLLING_SPOT)
 
+func fill_mozzarella_bowl(bowl: Node3D) -> void:
+	var originals := bowl.find_children("Portion*", "Node3D", true, false)
+	if originals.is_empty() or originals.size() >= 72:
+		return
+	var index := 0
+	var counts := [16, 16, 16, 13, 8, 3]
+	for layer in counts.size():
+		var count: int = counts[layer]
+		for slot in count:
+			var piece := originals[index % originals.size()] as Node3D
+			if index >= originals.size():
+				piece = piece.duplicate() as Node3D
+				piece.name = "PortionExtra%d" % index
+				bowl.add_child(piece)
+			var angle := index * 2.39996
+			var radius := .0165 * sqrt(slot + .5)
+			piece.position = Vector3(radius * cos(angle), .043 + layer * .011, radius * sin(angle))
+			piece.rotation.y = angle
+			if index < 32:
+				piece.scale = Vector3(.9,.85,.7)
+			else:
+				piece.scale = Vector3.ONE
+			index += 1
+	for tag in bowl.find_children("*","Label3D",true,false):
+		tag.position.y = .126
+
 func spread_bowl(kind: String, phase: float, height: float) -> void:
 	var entry: Dictionary = picked[kind]
 	var bowl: Node3D = entry.node
@@ -75,6 +105,11 @@ func spread_bowl(kind: String, phase: float, height: float) -> void:
 
 func scatter_portions(bowl: Node3D, phase: float, height: float) -> void:
 	var portions := bowl.find_children("Portion*","Node3D",true,false)
+	if bowl == picked.get("Mozzarella", {}).get("node") and not meat_kind.is_empty():
+		# Take the upper pieces first, leaving the bottom layers for the meat.
+		portions.reverse()
+		if portions.size() > 40:
+			portions.resize(40)
 	var flight := create_tween().set_parallel().set_trans(Tween.TRANS_SINE)
 	for i in portions.size():
 		var piece := portions[i] as Node3D
@@ -142,6 +177,7 @@ func cook(action_id: String) -> void:
 			else:
 				await frame_work((board.global_position+pizza.global_position)*.5)
 				await scatter_portions(picked[meat_kind].node,.7,.033)
+			await spread_bowl("Mozzarella",1.9,.041)
 		"vegetables":
 			await spread_bowl("Mushrooms",.7,.032)
 			await spread_bowl("Olives",2.4,.034)

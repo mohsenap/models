@@ -52,7 +52,7 @@
         "Source": "New remake script"
       },
       "res://Audio/Shared/Voice/open.mp3": {
-        "Text": "[guiding] دستگیره رو بگیر و در رو باز کن. ببین چی توشه! 👩‍🍳",
+        "Text": "[guiding] دستگیره رو بگیر و در رو باز کن! 👩‍🍳",
         "Notes": "راوی؛ فعل دستور را روشن بگو و بین دو حرکت مکث کن.",
         "Source": "New remake script"
       },

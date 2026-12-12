@@ -35,7 +35,7 @@ func collection_aisle() -> float:
 
 func present_pickup(unit: Dictionary) -> void:
 	var item: Node3D = unit.node
-	if unit.kind == "Baguette":
+	if unit.kind == "Baguette" and not (unit.opener and unit.opener.name == &"BreadCabinetDoor"):
 		await visit(item.global_position+Vector3(.06,.45,-.27),item.global_position,52.)
 	elif unit.kind == "DillPickle":
 		await visit(item.global_position+Vector3(.03,.24,.43),item.global_position,48.)

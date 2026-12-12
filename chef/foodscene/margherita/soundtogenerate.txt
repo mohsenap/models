@@ -49,7 +49,7 @@ FILE: res://Audio/Margherita/get_box.wav
 
 
 FILE: res://Audio/Margherita/open.wav
-دستگیره رو بگیر و در رو باز کن. ببین چی توشه! 👩‍🍳
+دستگیره رو بگیر و در رو باز کن! 👩‍🍳
 
 
 

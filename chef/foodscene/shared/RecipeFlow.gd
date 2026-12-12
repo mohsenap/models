@@ -620,7 +620,13 @@ func collect() -> void:
 	var wall_cabinet := current.opener != null and str(current.opener.name).begins_with("Wallcabinet")
 	var approach := focus + front * 1.15
 	approach.y = focus.y+.09 if wall_cabinet else 1.48
-	await visit(approach,focus)
+	var bread_cabinet: bool = current.opener != null and current.opener.name == &"BreadCabinetDoor"
+	if bread_cabinet:
+		var cabinet: Node3D = current.holder
+		var center := cabinet.to_global(Vector3(0,1.05,.12))
+		await visit(cabinet.to_global(Vector3(.35,1.26,2.1)),center,57.)
+	else:
+		await visit(approach,focus)
 	var opener: Node3D = current.opener
 	var property := "position:z" if current.drawer else "rotation:y"
 	var rest := 0.0
@@ -642,12 +648,18 @@ func collect() -> void:
 		var shelf_center := shelf.global_position + Vector3.UP*center_height
 		await visit(shelf_center + front*.82 + Vector3.UP*.11,shelf_center,49.)
 		await get_tree().create_timer(.65).timeout
-	if current.drawer and current.kind == "Teaspoon":
+	if current.drawer and current.kind == "PizzaRocker":
+		offset = Vector3(0,.61,.32)
+		await visit(focus + front * offset.z + Vector3.UP * offset.y, focus, 51.)
+	elif current.drawer and current.kind == "Teaspoon":
 		offset = Vector3(0,.52,.45)
 		await visit(focus+front*.45+Vector3.UP*.52,focus,57.)
 	elif current.kind in ["Saffron","LemonJuice"]:
 		focus = prop.to_global(Vector3(0,.055,.047))
 		await visit(focus+front*.39+Vector3.UP*.025,focus,47.)
+	elif bread_cabinet:
+		offset = Vector3(.14,.08,.75)
+		await visit(focus + current.holder.global_basis.orthonormalized() * offset,focus,50.)
 	elif wall_cabinet:
 		await visit(focus+front*.86+Vector3.UP*.06,focus,54.)
 	else:
