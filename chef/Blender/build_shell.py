@@ -157,9 +157,10 @@ for obj in scene.objects:
             uv[loop].uv = (p[axes[0]]/repeat,p[axes[1]]/repeat)
 
 
-# Rear-wall exhausts above the grill and range in PrepareKitchen.gd.
+# Rear-wall exhausts above the barbecue, griddle, range, and bread oven.
 slab = bpy.data.objects['Full ceiling slab']
-for x,y,radius in [(23.125,2.52,.232),(23.125,-.71,.232),(14,-6.50,.152)]:
+for x,y,radius in [(23.125,4.02,.232),(23.125,1.87,.232),
+                   (23.125,-.71,.232),(14,-6.50,.152)]:
     bpy.ops.mesh.primitive_cylinder_add(vertices=64, radius=radius, depth=1,
                                         location=(x,y,6.12))
     cutter = bpy.context.object
