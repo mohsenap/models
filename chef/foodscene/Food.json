@@ -1803,7 +1803,7 @@
     "Name": "مرغ سوخاری",
     "ScriptPath": "foodscene/fried_chicken/FriedChicken.gd",
     "category": "سوخاری",
-    "version": 20,
+    "version": 22,
     "needToUpdate": false,
     "assets": {
       "materials": [
@@ -1868,35 +1868,25 @@
         "foodscene/chocolate_cake/PastryProps.gd",
         "foodscene/fried_chicken/FriedChicken.gd",
         "foodscene/fried_chicken/fried_chicken-plan.txt",
-        "foodscene/fried_chicken/sound/BlackPepper.mp3",
-        "foodscene/fried_chicken/sound/Breadcrumbs.mp3",
         "foodscene/fried_chicken/sound/Chicken.mp3",
-        "foodscene/fried_chicken/sound/ChickenBox.mp3",
         "foodscene/fried_chicken/sound/CuttingBoard.mp3",
         "foodscene/fried_chicken/sound/Egg.mp3",
-        "foodscene/fried_chicken/sound/FrenchBottle.mp3",
-        "foodscene/fried_chicken/sound/FriesCarton.mp3",
         "foodscene/fried_chicken/sound/FryerSkimmer.mp3",
         "foodscene/fried_chicken/sound/FryingFlour.mp3",
         "foodscene/fried_chicken/sound/KetchupBottle.mp3",
         "foodscene/fried_chicken/sound/MarinadeBowl.mp3",
         "foodscene/fried_chicken/sound/MiniBun.mp3",
         "foodscene/fried_chicken/sound/MixBowl.mp3",
-        "foodscene/fried_chicken/sound/MustardBottle.mp3",
-        "foodscene/fried_chicken/sound/Paprika.mp3",
         "foodscene/fried_chicken/sound/Potato.mp3",
         "foodscene/fried_chicken/sound/Salt.mp3",
         "foodscene/fried_chicken/sound/ServingTray.mp3",
         "foodscene/fried_chicken/sound/Slaw.mp3",
         "foodscene/fried_chicken/sound/TableKnife.mp3",
-        "foodscene/fried_chicken/sound/Whisk.mp3",
-        "foodscene/fried_chicken/sound/blanch.mp3",
         "foodscene/fried_chicken/sound/bring_cart.mp3",
-        "foodscene/fried_chicken/sound/crisp.mp3",
-        "foodscene/fried_chicken/sound/cut_chicken.mp3",
         "foodscene/fried_chicken/sound/cut_fries.mp3",
         "foodscene/fried_chicken/sound/deliver.mp3",
         "foodscene/fried_chicken/sound/deliver_eggs.mp3",
+        "foodscene/fried_chicken/sound/deliver_group.mp3",
         "foodscene/fried_chicken/sound/deliver_table.mp3",
         "foodscene/fried_chicken/sound/drawer_open.mp3",
         "foodscene/fried_chicken/sound/dredge.mp3",
@@ -1906,6 +1896,8 @@
         "foodscene/fried_chicken/sound/load_cart.mp3",
         "foodscene/fried_chicken/sound/open.mp3",
         "foodscene/fried_chicken/sound/order.mp3",
+        "foodscene/fried_chicken/sound/pack_chicken.mp3",
+        "foodscene/fried_chicken/sound/pack_fries.mp3",
         "foodscene/fried_chicken/sound/plate.mp3",
         "foodscene/fried_chicken/sound/push_cart.mp3",
         "foodscene/fried_chicken/sound/serve_sauces.mp3",
@@ -2030,186 +2022,154 @@
         "fb953781b9bdab8f44b5041a8ac376028a76dd2c92e17add05304faa58927b6e"
       ],
       "foodscene/fried_chicken/FriedChicken.gd": [
-        4993,
-        "8dc956fc6b901079c18371002112d760625dd9cf01ffbc49e07ca9ab2ce658ba",
-        "3e31ba9f469b522d9ea2f8df5583b7d212f4d7fc4d684db4fbbc354f313d0ec0"
+        7107,
+        "f171dd87ae62582ddad6d350e0e4e1b0d263e9d285735e2c760bd72bad479d0c",
+        "83b502bc4ae17d006ddc045312743b35675262ffe03291e76bcc5992dc758b11"
       ],
       "foodscene/fried_chicken/fried_chicken-plan.txt": [
-        21075,
-        "af8caa8a2c2a223a5a17c2ee64a258ebf85bacb89d2a56b304796a0d87af4ea0",
-        "fa6e5ab626ffaeb11df164b42e5666608017e3f4fdb9c073e38277cfe2770a20"
-      ],
-      "foodscene/fried_chicken/sound/BlackPepper.mp3": [
-        14688,
-        "b48a15053ef4f6639c4fd83e792d230eac8336fc953c6f0ce099c1cb49cb8f05"
-      ],
-      "foodscene/fried_chicken/sound/Breadcrumbs.mp3": [
-        14544,
-        "edf96cb4225444c9e0b674c0fb741e78db9ad50c3eeba7ef1629c4c652a17090"
+        20985,
+        "3b8999036d55db7383ae308e607073ee0db428339fd4e8483095d14802e40158",
+        "074ddf9a5b2859e0236d9ebcca3cacfb3a939b605c63a456144b5f57cb40d726"
       ],
       "foodscene/fried_chicken/sound/Chicken.mp3": [
-        14400,
-        "32c44f22f4adf830e9a1165ab8aaabaf6d5dd2d35aa3072c3569911884502daf"
-      ],
-      "foodscene/fried_chicken/sound/ChickenBox.mp3": [
-        17136,
-        "6079c2a58fd61fd01b980caaf8a029dcafceb99a8c46fe3832bab3598b9d209b"
+        21744,
+        "4a3f001f4281cc7da51800583ad8d4a1e1fe1b642118e6fbb6b1f3ac2c89e807"
       ],
       "foodscene/fried_chicken/sound/CuttingBoard.mp3": [
-        13680,
-        "7205b6743941fb39a97d207405a6d9069e131ba6a1ae11ac80d84f8ddc92f4af"
+        14256,
+        "5cd015b82459222082e748608e97592158d62521958d1d73b47fb2094fd19fe6"
       ],
       "foodscene/fried_chicken/sound/Egg.mp3": [
-        14976,
-        "d6720b27b01ee88fc83d36c680123d57f905c868d01de28b5b143fa5090ffd19"
-      ],
-      "foodscene/fried_chicken/sound/FrenchBottle.mp3": [
-        15408,
-        "258b64a434125dc57b2a269e8787f855d39f37d1a369ebbcc7ad1d6974ad8f02"
-      ],
-      "foodscene/fried_chicken/sound/FriesCarton.mp3": [
-        15984,
-        "12048b5988dec153befbd6112423232b9824327e61927eb13bf516f7cddaa637"
+        18000,
+        "fad8999b31016d839eaf7301b6a492a98897f28cc618b67191c18aa7f0ca0d18"
       ],
       "foodscene/fried_chicken/sound/FryerSkimmer.mp3": [
         16416,
-        "50485c41dcb55901546c14b3046a44bc4db617c35314c84a6cd162fe901f8cc8"
+        "dc82901a094249f2638ae40a407982469a3887d301115e92d81c23a9d67aeaff"
       ],
       "foodscene/fried_chicken/sound/FryingFlour.mp3": [
-        14544,
-        "d1e7dcad4e6ec55c6a7b1e208098381f77b1fde1c4cf06b3adeab1889e497930"
+        24192,
+        "df4a9cf44dd76a8b8e1fd4e81e1c82efc8425294d520e15794e8eb03a436869a"
       ],
       "foodscene/fried_chicken/sound/KetchupBottle.mp3": [
-        13680,
-        "9993756598e25e4c1112b75450d51a4806736f096dceb8ffb5b6bd7ce6b885d5"
+        25200,
+        "0cada8aaccd45157feabc0fd6c7b364f829fa81c45a0d2493c8ce817f3011b41"
       ],
       "foodscene/fried_chicken/sound/MarinadeBowl.mp3": [
-        15696,
-        "4fc6a977bcffbd47413e85e4c2bf171151937865d665edb1a81f1d78cac6a3f3"
+        23328,
+        "906913c7ef099ae26b4ea057632414d32586fdb84abff46f7ee67d81858a94d9"
       ],
       "foodscene/fried_chicken/sound/MiniBun.mp3": [
-        18000,
-        "48eb64ff23c29841efdb805db932f4bf3ae9a48ad33fd9577c9895ef62b725c4"
+        17568,
+        "a57654d5eebeff506952f889fd3ce51217f34b7c356719630e867bce737e0c01"
       ],
       "foodscene/fried_chicken/sound/MixBowl.mp3": [
-        16992,
-        "ef7b2a7f63d6890c3549b5fa94d6384e0ce4696017e8f75e283f5e3730f64ba7"
-      ],
-      "foodscene/fried_chicken/sound/MustardBottle.mp3": [
-        14112,
-        "104f5c12e679301e44b321243734f4e55e6e024a9be3d99c1aaf2f3ca5fa6090"
-      ],
-      "foodscene/fried_chicken/sound/Paprika.mp3": [
-        13104,
-        "64d5a33fceb03d7a4ea3fdc74fea11eead4bc5fe106168e0a202b0cb561b9144"
+        24336,
+        "ef98bc419fbddfe621cd852574c31ac211a84bf2232ae2ba459aa6cfbc88405c"
       ],
       "foodscene/fried_chicken/sound/Potato.mp3": [
-        15120,
-        "b3da6e95eddf70c473a5a04d9620c348d3ce260031ac21825872a847a22e0115"
+        17136,
+        "3dcfb0a9f0b5e6d41cce4e137d657e0d39099416fa87cb5570c0efc9a655e289"
       ],
       "foodscene/fried_chicken/sound/Salt.mp3": [
-        12240,
-        "e696c6881f13089824c0b0ecbabddce2b3edd5bb48d4e0a9546bae6f08ce8188"
+        22464,
+        "7c8860c0dc15e277b12067cad4ca01429c3e95648a16734649671b8fa2496864"
       ],
       "foodscene/fried_chicken/sound/ServingTray.mp3": [
-        13824,
-        "083ec1c999d61ec398d31df66f37a5a63f0f16290967757a6d5c6620584b00ed"
+        34416,
+        "05ecf4c5742ea64442c707c02175cd2b4409a6f838e9828061751fe390f17a77"
       ],
       "foodscene/fried_chicken/sound/Slaw.mp3": [
-        16560,
-        "9fa10e2a9890ddaaebb4ea089aef0f1c6fca58a16dd3805a49f94101ba9457f7"
+        19440,
+        "07935bc595362c2f991bc195b2e9d98790258f12edf4abec8b4f2c565048d09c"
       ],
       "foodscene/fried_chicken/sound/TableKnife.mp3": [
-        16128,
-        "e38a7c8c1395790e997c3ce8566759413641427cd40719283b9cf15febf2245a"
-      ],
-      "foodscene/fried_chicken/sound/Whisk.mp3": [
-        14256,
-        "26365a49d9ea4fb0e2533f0da0ddd41ce8f3fd812da80fe600229254ac8462bf"
-      ],
-      "foodscene/fried_chicken/sound/blanch.mp3": [
-        31680,
-        "2331508b5db6f32c6625317b82c4a2e65fc6fe918c9059ee17bf341d57677e52"
+        18720,
+        "5902cc856f00d75dd02381094f32a82caaf2dc5b688402200144c5aa6f917a84"
       ],
       "foodscene/fried_chicken/sound/bring_cart.mp3": [
         17568,
-        "4a23ef85bea3ae19af8cdb9761d3cdb54786e5eaeba91c38dd962fe213fdaaf4"
-      ],
-      "foodscene/fried_chicken/sound/crisp.mp3": [
-        37728,
-        "b28345e72982f68c13eda58cd00771a86a6f04bdfb3ec93249f70d2f4f5202cb"
-      ],
-      "foodscene/fried_chicken/sound/cut_chicken.mp3": [
-        37584,
-        "04cbd1335b047235152b588496b50893e8a4ac0fc1ac8779fb1176ee13f13a25"
+        "40cc50e52efbd78672db4cb851db405aa95ae9f9aa2599ae3a663d50f76f6ae4"
       ],
       "foodscene/fried_chicken/sound/cut_fries.mp3": [
-        21456,
-        "729b2189bb66a6ff6f3ee4222a8330c0cb97a33fff31cc378be82a5b7986c139"
+        38736,
+        "91ecb4cdb8bf50c4701ae6de26dc125a6916d877f112b597b5c62d0e5a4a079c"
       ],
       "foodscene/fried_chicken/sound/deliver.mp3": [
-        16272,
-        "3548ccc361cc88079fab1cec955f6e054405e48cd843bf3fbe41241e31c5d8ea"
+        14544,
+        "e8b38a0416ea77d42e8ddc4853388008fef957848ee0527b424076f5056e9b8e"
       ],
       "foodscene/fried_chicken/sound/deliver_eggs.mp3": [
-        17568,
-        "492dc98e9775477974eabba49304ace08a8daededf530441421687e6451b5551"
+        20592,
+        "fd0ce131021932d3d3b0cda50a52c95eacd3394b2c5412d68d147db8f4f5dfba"
+      ],
+      "foodscene/fried_chicken/sound/deliver_group.mp3": [
+        19728,
+        "fa2c4b767a2b3e32bb651aae37bdb431f7b5583976c028a48b3de5769cd21789"
       ],
       "foodscene/fried_chicken/sound/deliver_table.mp3": [
-        21744,
-        "e231ec1a0fa8b221fd39b5d08da7307bf3767d96f9f7f306bfd363fdea7c48bd"
+        29952,
+        "179eea1282bc8a8f08e8adab68d317136db27cd223a273cd3cee9109a9ff4d4f"
       ],
       "foodscene/fried_chicken/sound/drawer_open.mp3": [
-        11376,
-        "94150b7deab2541fd40071920e3217ef1c8cda4036351a4b801cbefa8891d7fa"
+        15840,
+        "4e71bbb4e4384d40ce266f0bebe6d4e8b72842c6273c20ae09d81f523331cfbb"
       ],
       "foodscene/fried_chicken/sound/dredge.mp3": [
-        63216,
-        "ee06a07590c300e343d016b68c9caff6800f88658c4f517059f95d2075666b42"
+        66096,
+        "3f3083a74e604accb788148bfd82c1473ff376068934a64be1505ca0b971abe8"
       ],
       "foodscene/fried_chicken/sound/egg_wash.mp3": [
-        26496,
-        "8be53c138191201b50821ae9a6c4c62f6ff804e2d31dfd272a991e3b179e2583"
+        27216,
+        "fcef4dd501eac792d420e90e4d292295308c36ea14f690f2b2174d87140e3cd0"
       ],
       "foodscene/fried_chicken/sound/finished.mp3": [
-        25632,
-        "6ebc1f4b4f1f88734f284c63e9679e0077bb0ac579464173ba7ee7069d355ae5"
+        33120,
+        "5d4f5e223556357fef4b16950678d6f1f83ebbc5f60563550ef4019b528f348f"
       ],
       "foodscene/fried_chicken/sound/fry.mp3": [
-        51840,
-        "895a17578c0889460669fb7a1e9a0f58752545665606ed3fb3f877a57f2595f7"
+        38736,
+        "19d9f8430ec59e218a584595120f8ac6ef088edeb035b3186363e39b227e1e48"
       ],
       "foodscene/fried_chicken/sound/load_cart.mp3": [
-        16416,
-        "912c8615e792712bbcc72fd7a6c09fad8f70c4714fe9aed913bad4072627b2b3"
+        19584,
+        "1f704c2815834578d1184940fb1bb0c866e34df2ca83e3049c31dccdf88ca120"
       ],
       "foodscene/fried_chicken/sound/open.mp3": [
         11232,
-        "818d0cb51cef8c36a7b96909a4cac3cc8d2c7073d023dfb28e5ef454eb0bdfa4"
+        "03426a63770629a4a5a9ff4cdb4b396073a6b6793144db985a90d9eeba166203"
       ],
       "foodscene/fried_chicken/sound/order.mp3": [
         32112,
         "b8e60fd743de9802b516fd059dac62dc094029eed4341ec0734e9d38d386604c"
       ],
+      "foodscene/fried_chicken/sound/pack_chicken.mp3": [
+        47952,
+        "185b9ddf91fa17538936afa173b60d21e6e63913fd049a69151a104ea44abf16"
+      ],
+      "foodscene/fried_chicken/sound/pack_fries.mp3": [
+        30816,
+        "118a20e2d6b5cb87b048f402befbd8dee9f7fe086464a5fa6e024ef61b360a4b"
+      ],
       "foodscene/fried_chicken/sound/plate.mp3": [
-        31104,
-        "b4f63946d5e452d7121ad10ca02836320c1b26800c2e664a0a3c1257842f5cbe"
+        25488,
+        "fe001653318ad1919c72a654123858993f2899f562cb84f9c328773d4fd729d7"
       ],
       "foodscene/fried_chicken/sound/push_cart.mp3": [
-        17712,
-        "26277b94374dcd41d60e31b3665a43a71b2f2e181c0375e316ec78c2112da4ad"
+        18144,
+        "6f62aa4c515dbc59f5cd42e910aa1d1c940e0d4f90701e8d80743a3e5c4c2e10"
       ],
       "foodscene/fried_chicken/sound/serve_sauces.mp3": [
         17280,
-        "4c9e4ccd44405335d07a09256e1b26b886d73286984567a9c04f1f8f14d6b86f"
+        "1586bee5d6ad2b170ecfad9650f6304130d0a01a29879cce8f5bc1fb7e7ad0bf"
       ],
       "foodscene/fried_chicken/sound/soda.mp3": [
         28368,
-        "4b2927a45fffce07eeb5c658991d808e415320f7bda222785e5b44cea9f7e99a"
+        "e1d3dbf15f211237d8db8179d07a02c04609b2d5cf37d68b99e316fa931403a1"
       ],
       "foodscene/fried_chicken/sound/welcome.mp3": [
-        37872,
-        "ea812a145f4b6630213353c1c1ed8e16ab236aa8b3bc6361bc5dc8f0e880d0c4"
+        50256,
+        "096605663cffa6d9fdf26b2a1eed521368ed8b067875e078724622ea620493e0"
       ],
       "foodscene/joojeh_kabab/KababProps.gd": [
         6272,
@@ -2227,9 +2187,9 @@
         "aaac5352020d39a274f847f70e7e63b2da486406cab646df533657128f28000c"
       ],
       "foodscene/shared/FryerMeals.gd": [
-        17150,
-        "3447606399e34c5fc363befa7b4800cfb8b5bf17b0b00deffd3bcc7c7e77abde",
-        "0daa2cc62f159425fbf962fa2b63f5485cea0fb73f2697c8aad828dc19da2848"
+        15474,
+        "5c70ddb71363e54be18de31982fd68475f18e785734f7350fc4c378bd50fc049",
+        "f4cc91b7082236f2a521100f858f68c8a678686ea26dffa3c67b6440e00c0922"
       ],
       "foodscene/shared/FryerProps.gd": [
         7230,
@@ -2313,7 +2273,7 @@
     "Name": "هات داگ",
     "ScriptPath": "foodscene/hot_dog/HotDog.gd",
     "category": "ساندویج",
-    "version": 21,
+    "version": 25,
     "needToUpdate": false,
     "assets": {
       "materials": [
@@ -2323,21 +2283,16 @@
         "FrenchBottle",
         "KetchupBottle",
         "MustardBottle",
-        "Potato",
-        "Salt",
         "Tomatoes"
       ],
       "tools": [
         "CuttingBoard",
-        "FriesCarton",
         "FryerSkimmer",
         "FryerTongs",
         "ServingTray",
         "TableKnife"
       ],
       "models": [
-        "foodmodels/Materials/Potato.glb",
-        "foodmodels/Materials/Salt.glb",
         "foodmodels/Pizza/FrenchBottle.glb",
         "foodmodels/Pizza/KetchupBottle.glb",
         "foodmodels/Pizza/MustardBottle.glb",
@@ -2349,8 +2304,6 @@
         "foodmodels/Tools/TableKnife.glb"
       ],
       "files": [
-        "foodmodels/Materials/Potato.glb",
-        "foodmodels/Materials/Salt.glb",
         "foodmodels/Pizza/FrenchBottle.glb",
         "foodmodels/Pizza/KetchupBottle.glb",
         "foodmodels/Pizza/MustardBottle.glb",
@@ -2364,37 +2317,21 @@
         "foodscene/hot_dog/HotDog.gd",
         "foodscene/hot_dog/hot_dog-plan.txt",
         "foodscene/hot_dog/sound/Baguette.mp3",
-        "foodscene/hot_dog/sound/Baguette.wav",
         "foodscene/hot_dog/sound/BeefFrank.mp3",
-        "foodscene/hot_dog/sound/BeefFrank.wav",
         "foodscene/hot_dog/sound/CuttingBoard.mp3",
-        "foodscene/hot_dog/sound/CuttingBoard.wav",
         "foodscene/hot_dog/sound/DillPickle.mp3",
-        "foodscene/hot_dog/sound/DillPickle.wav",
         "foodscene/hot_dog/sound/FrenchBottle.mp3",
-        "foodscene/hot_dog/sound/FrenchBottle.wav",
-        "foodscene/hot_dog/sound/FriesCarton.mp3",
         "foodscene/hot_dog/sound/FryerSkimmer.mp3",
-        "foodscene/hot_dog/sound/FryerSkimmer.wav",
         "foodscene/hot_dog/sound/FryerTongs.mp3",
-        "foodscene/hot_dog/sound/FryerTongs.wav",
         "foodscene/hot_dog/sound/KetchupBottle.mp3",
-        "foodscene/hot_dog/sound/KetchupBottle.wav",
         "foodscene/hot_dog/sound/MustardBottle.mp3",
-        "foodscene/hot_dog/sound/MustardBottle.wav",
-        "foodscene/hot_dog/sound/Potato.mp3",
         "foodscene/hot_dog/sound/Salt.mp3",
         "foodscene/hot_dog/sound/ServingTray.mp3",
-        "foodscene/hot_dog/sound/ServingTray.wav",
         "foodscene/hot_dog/sound/TableKnife.mp3",
-        "foodscene/hot_dog/sound/TableKnife.wav",
         "foodscene/hot_dog/sound/Tomatoes.mp3",
-        "foodscene/hot_dog/sound/Tomatoes.wav",
-        "foodscene/hot_dog/sound/blanch.mp3",
         "foodscene/hot_dog/sound/bring_cart.mp3",
-        "foodscene/hot_dog/sound/crisp.mp3",
-        "foodscene/hot_dog/sound/cut_fries.mp3",
         "foodscene/hot_dog/sound/deliver.mp3",
+        "foodscene/hot_dog/sound/deliver_group.mp3",
         "foodscene/hot_dog/sound/deliver_table.mp3",
         "foodscene/hot_dog/sound/drawer_open.mp3",
         "foodscene/hot_dog/sound/finished.mp3",
@@ -2408,7 +2345,6 @@
         "foodscene/hot_dog/sound/serve_sauces.mp3",
         "foodscene/hot_dog/sound/soda.mp3",
         "foodscene/hot_dog/sound/welcome.mp3",
-        "foodscene/hot_dog/sound/welcome.wav",
         "foodscene/joojeh_kabab/KababProps.gd",
         "foodscene/makaroni/Makaroni.gd",
         "foodscene/shared/CounterFoodProps.gd",
@@ -2438,13 +2374,10 @@
         "CuttingBoard",
         "DillPickle",
         "FrenchBottle",
-        "FriesCarton",
         "FryerSkimmer",
         "FryerTongs",
         "KetchupBottle",
         "MustardBottle",
-        "Potato",
-        "Salt",
         "ServingTray",
         "TableKnife",
         "Tomatoes"
@@ -2454,14 +2387,6 @@
       "pay": "free"
     },
     "checksums": {
-      "foodmodels/Materials/Potato.glb": [
-        58888,
-        "d080bbe1a0d798d88dbadfed19e8c258236ec9a06fe81c53855f57b98564f894"
-      ],
-      "foodmodels/Materials/Salt.glb": [
-        33272,
-        "ae9c76d0d6504ebc89a0eced2d7a0fdda8251c12e943507e8788077d9c2ebc64"
-      ],
       "foodmodels/Pizza/FrenchBottle.glb": [
         265900,
         "8f797f8c155640a8c1be03cbb124638c9f4b178b1b5cbfa24edf1924e83aea7f"
@@ -2504,198 +2429,130 @@
         "fb953781b9bdab8f44b5041a8ac376028a76dd2c92e17add05304faa58927b6e"
       ],
       "foodscene/hot_dog/HotDog.gd": [
-        430,
-        "051cc945c79018069e99e9f8ba62ab78d5d1d57777a838a3c2e8c629642099d3",
-        "7973c1e24248900c3a7eb69b99688b314bad439fee099b846a3e2806a7c9daaa"
+        936,
+        "5f9467ddcc1d7a7b8ceacf0e38105dc1427b0f0887de42cc92416cb051bb37d4",
+        "87c36d908dc5a2be362323303dcc037e5c8d2cc91e8c81882ff87206ace62ed3"
       ],
       "foodscene/hot_dog/hot_dog-plan.txt": [
-        15821,
-        "a60819a5a7f25289e3b953e5aa02a66154f9c7cc6cae85763e94917c645718d5",
-        "30ce604f51c41d5d5a40ab456f37231fd21d60a7754f75dd4efd7f2f3e6f6643"
+        13639,
+        "b69763a9262230e07b999fc8cc94974dbda3a6c9c15821956873ca4a1697fbaa",
+        "69674576106c4358cf498de3e567aabf9185f7a6c432f987c96c21c6067c39d1"
       ],
       "foodscene/hot_dog/sound/Baguette.mp3": [
-        13680,
-        "fa9b08afd534268b99f58302c4651a01d74290a45bea0bc159f1e18390f30188"
-      ],
-      "foodscene/hot_dog/sound/Baguette.wav": [
-        70972,
-        "48bf596977e6279617ec114f48a78eb014c6ed9d230dabd229f71e61593ac8f7"
+        28435,
+        "f896ff8816659192500d24ed5ea6162f7a63b5064290f14ac48d488e26c302a2"
       ],
       "foodscene/hot_dog/sound/BeefFrank.mp3": [
-        15696,
-        "2934e74eb71f9e2bfa57165f448a797890bc2d59a6f02f7e307b6f21d421c9d9"
-      ],
-      "foodscene/hot_dog/sound/BeefFrank.wav": [
-        85362,
-        "138417bd0282ed4f484a2b069774a3024be5652562d14e6a5fd46725d62294a0"
+        29329,
+        "cb71620107d6644b9b648bed3b7e350e39436f1623d9b8d9890fb7535345091a"
       ],
       "foodscene/hot_dog/sound/CuttingBoard.mp3": [
-        13680,
-        "7205b6743941fb39a97d207405a6d9069e131ba6a1ae11ac80d84f8ddc92f4af"
-      ],
-      "foodscene/hot_dog/sound/CuttingBoard.wav": [
-        78728,
-        "5bf3e3769e9949da752e475b28041f9bc7dda527cbfd7574fb2a6958610f2acf"
+        29978,
+        "f4e8605ac7e98858ae5e6efef9241c0cf967145b0954818ef16741ada5b7f16b"
       ],
       "foodscene/hot_dog/sound/DillPickle.mp3": [
-        15120,
-        "25e4c7f97179d8b5a6b6aaee244b8c7545bdad7738a2fe547c555671b9f77bbb"
-      ],
-      "foodscene/hot_dog/sound/DillPickle.wav": [
-        68200,
-        "540cc96aebe57ef39aa0c80f9001310fd7997862b498273a42751700c508d504"
+        32639,
+        "49e773f1d028bfb5d8fb4a08b9ebc1d0240b9b53556802b007781cc61158f627"
       ],
       "foodscene/hot_dog/sound/FrenchBottle.mp3": [
-        15408,
-        "258b64a434125dc57b2a269e8787f855d39f37d1a369ebbcc7ad1d6974ad8f02"
-      ],
-      "foodscene/hot_dog/sound/FrenchBottle.wav": [
-        105318,
-        "4d3a0ee25b1d0d3bc8c8ad94c8734ac66983fede10c7419ec441452cab1cab29"
-      ],
-      "foodscene/hot_dog/sound/FriesCarton.mp3": [
-        15984,
-        "12048b5988dec153befbd6112423232b9824327e61927eb13bf516f7cddaa637"
+        33299,
+        "158d58969c156490b8acbed61076ecf9d83edd1e2611a620f680e02347cb9105"
       ],
       "foodscene/hot_dog/sound/FryerSkimmer.mp3": [
-        16416,
-        "50485c41dcb55901546c14b3046a44bc4db617c35314c84a6cd162fe901f8cc8"
-      ],
-      "foodscene/hot_dog/sound/FryerSkimmer.wav": [
-        96766,
-        "0c10b5652b096415fa5bccd9b234ff55cc248140148eaa5b853f7f13feda7753"
+        33554,
+        "2302fb565da17acc3c53315cb08d4b3e99346f36378b7a24a581d2af5e5bdc19"
       ],
       "foodscene/hot_dog/sound/FryerTongs.mp3": [
-        15120,
-        "b287bdbe20a9f626d3579031ab67b32521ec030910eb4194faf43989e83f7d3b"
-      ],
-      "foodscene/hot_dog/sound/FryerTongs.wav": [
-        54268,
-        "c5d4b47b8b9b5a025da4cbed848a64a7f11f5644725c6b53a52c638f69364096"
+        29642,
+        "b7d9dc06dc30d471c8eae7af70370a20dd825638af7392e02cdf8b743bd3243f"
       ],
       "foodscene/hot_dog/sound/KetchupBottle.mp3": [
-        13680,
-        "9993756598e25e4c1112b75450d51a4806736f096dceb8ffb5b6bd7ce6b885d5"
-      ],
-      "foodscene/hot_dog/sound/KetchupBottle.wav": [
-        93900,
-        "c671cf094eb5e51f5666da8282509ea497681d1b0500217f20dc14b60873bff5"
+        25885,
+        "e35a2648ba9a4018185361b7024d0dc8b3bba4187a63e6004df4e5eb9cb370dc"
       ],
       "foodscene/hot_dog/sound/MustardBottle.mp3": [
-        14112,
-        "104f5c12e679301e44b321243734f4e55e6e024a9be3d99c1aaf2f3ca5fa6090"
-      ],
-      "foodscene/hot_dog/sound/MustardBottle.wav": [
-        94066,
-        "cda99d3cad428a2acd32e6afefb55e8358d4fa831535f68806f209c808d905ff"
-      ],
-      "foodscene/hot_dog/sound/Potato.mp3": [
-        15120,
-        "b3da6e95eddf70c473a5a04d9620c348d3ce260031ac21825872a847a22e0115"
+        30635,
+        "13a64b70783becf72fc2387ec5743bd026b560243fdc2d93272200c12c993ebe"
       ],
       "foodscene/hot_dog/sound/Salt.mp3": [
-        12240,
-        "e696c6881f13089824c0b0ecbabddce2b3edd5bb48d4e0a9546bae6f08ce8188"
+        23069,
+        "89fa72b9298aab4b4b5fd378701cfe73430a79f4471a09fd29f3aeaf61a7b994"
       ],
       "foodscene/hot_dog/sound/ServingTray.mp3": [
-        13824,
-        "083ec1c999d61ec398d31df66f37a5a63f0f16290967757a6d5c6620584b00ed"
-      ],
-      "foodscene/hot_dog/sound/ServingTray.wav": [
-        68230,
-        "65ef82cc917e7895352e38e3d369046a93db89f568a70928051c3d698f4f24b4"
+        27173,
+        "0acf9ceecc7dc826e01f39b302858deb396485ff346a4a9dce7d13e3e0cfef91"
       ],
       "foodscene/hot_dog/sound/TableKnife.mp3": [
-        16128,
-        "e38a7c8c1395790e997c3ce8566759413641427cd40719283b9cf15febf2245a"
-      ],
-      "foodscene/hot_dog/sound/TableKnife.wav": [
-        56812,
-        "e90f8abdc32ef4e4d4e99e35f10b5de70a36e1fa03d22505b9a0b5b326a5253d"
+        30866,
+        "adfe30b19db9395a1a01ab7784ff8601e938c2542d1a185c827fe5c924f959c7"
       ],
       "foodscene/hot_dog/sound/Tomatoes.mp3": [
-        14544,
-        "9638063c089f67476327c4af6f192b597778276d00cd1bcdb1f46ed26900b335"
-      ],
-      "foodscene/hot_dog/sound/Tomatoes.wav": [
-        77986,
-        "f76afb12267ac1667c44f485dfef00a833c366866c581b277c45c4098632ec1b"
-      ],
-      "foodscene/hot_dog/sound/blanch.mp3": [
-        31680,
-        "2331508b5db6f32c6625317b82c4a2e65fc6fe918c9059ee17bf341d57677e52"
+        27948,
+        "e0df1ba69646feff4d36edc00180bad24f15bbf5452fd47abb274cdb04b8cfbb"
       ],
       "foodscene/hot_dog/sound/bring_cart.mp3": [
-        17568,
-        "4a23ef85bea3ae19af8cdb9761d3cdb54786e5eaeba91c38dd962fe213fdaaf4"
-      ],
-      "foodscene/hot_dog/sound/crisp.mp3": [
-        37728,
-        "b28345e72982f68c13eda58cd00771a86a6f04bdfb3ec93249f70d2f4f5202cb"
-      ],
-      "foodscene/hot_dog/sound/cut_fries.mp3": [
-        21456,
-        "729b2189bb66a6ff6f3ee4222a8330c0cb97a33fff31cc378be82a5b7986c139"
+        38980,
+        "dc00da76fdd78227474917d59824c75bd6a1cc8aefca6cd765d1e3a6052b9827"
       ],
       "foodscene/hot_dog/sound/deliver.mp3": [
-        16272,
-        "3548ccc361cc88079fab1cec955f6e054405e48cd843bf3fbe41241e31c5d8ea"
+        35498,
+        "de7ed9f70f7da52eafd601c8ffe8c6dbd61cdbbc5f943aea346a4a0ba086976f"
+      ],
+      "foodscene/hot_dog/sound/deliver_group.mp3": [
+        55807,
+        "d90893ec6073488bafb0419d6496ed1d722c1a6664bc0aee8eaaa36b7470924e"
       ],
       "foodscene/hot_dog/sound/deliver_table.mp3": [
-        21744,
-        "e231ec1a0fa8b221fd39b5d08da7307bf3767d96f9f7f306bfd363fdea7c48bd"
+        56587,
+        "ed8213c4857a1c4511c9fe01bb9efc56133fe6fbc24ed6b0273099f87616c411"
       ],
       "foodscene/hot_dog/sound/drawer_open.mp3": [
-        11376,
-        "94150b7deab2541fd40071920e3217ef1c8cda4036351a4b801cbefa8891d7fa"
+        19518,
+        "1870570ebfbd5a8a0ce429bc307f3ba3b0612127ef1e160cafca4fc140f7fb43"
       ],
       "foodscene/hot_dog/sound/finished.mp3": [
-        25632,
-        "6ebc1f4b4f1f88734f284c63e9679e0077bb0ac579464173ba7ee7069d355ae5"
+        44317,
+        "a256a611387542b4a06e8cb1687c3856af3b0489c17e5986a95e74fc27197cfa"
       ],
       "foodscene/hot_dog/sound/fry_frank.mp3": [
-        37728,
-        "78d6b9e1e2d15cfe5f476fd976d25585920be9992033cbcabbc48190b733ed33"
+        81049,
+        "3e82c62aaf272371605dc63b9535ae1a5a613fb73e8a0c72f7cdac239b3575d3"
       ],
       "foodscene/hot_dog/sound/garnish.mp3": [
-        51408,
-        "d02596f23c45e068902fb91cedb38a194ba87487112821b704d45b4b9f70e463"
+        131710,
+        "8674978c3f661b2855721ddae3d5a7f21b8cbd036fdb70b6d9d29e62030c1c0a"
       ],
       "foodscene/hot_dog/sound/load_cart.mp3": [
-        16416,
-        "912c8615e792712bbcc72fd7a6c09fad8f70c4714fe9aed913bad4072627b2b3"
+        35538,
+        "9b2f5d57c4e5fea95897d71e7811093e85d54057ad0d7f35d69b9f65d6b96841"
       ],
       "foodscene/hot_dog/sound/open.mp3": [
-        11232,
-        "818d0cb51cef8c36a7b96909a4cac3cc8d2c7073d023dfb28e5ef454eb0bdfa4"
+        18059,
+        "555c5ce271ddfcb7ce460058692384d8c32e3faada797b3ec6980a57b507b91e"
       ],
       "foodscene/hot_dog/sound/order.mp3": [
         31248,
         "e37e1219034fa5dcf1918f82e9c1770a0386e244f06fd11f2a87aede6e061f01"
       ],
       "foodscene/hot_dog/sound/plate.mp3": [
-        33264,
-        "b8c60878fbda86946568c9fb92dd72a15023377dc576853c08e1bb1ec8e1dce0"
+        72675,
+        "ccaca11a13c261c585f9e790b376846af4680da8ef3b814ceee565ff6ee8f1a1"
       ],
       "foodscene/hot_dog/sound/push_cart.mp3": [
-        17712,
-        "26277b94374dcd41d60e31b3665a43a71b2f2e181c0375e316ec78c2112da4ad"
+        35074,
+        "ef7f88ddb559b3b8e316d87b68bc4cc29208a8285350af2c0e8c3ec43d68b328"
       ],
       "foodscene/hot_dog/sound/serve_sauces.mp3": [
-        17280,
-        "4c9e4ccd44405335d07a09256e1b26b886d73286984567a9c04f1f8f14d6b86f"
+        39651,
+        "bc323b3a5555553148039c18085934ca7c093a5ca719e17bf6d064953339dedd"
       ],
       "foodscene/hot_dog/sound/soda.mp3": [
-        28368,
-        "4b2927a45fffce07eeb5c658991d808e415320f7bda222785e5b44cea9f7e99a"
+        68949,
+        "838da28a81ac26042df2b21e7734ca31f2c3431f167a2f3bbfec91e44e9a3b55"
       ],
       "foodscene/hot_dog/sound/welcome.mp3": [
-        35712,
-        "e5d13d0cd705b9b3efd0c09cf23c010ebeb8013838de12a3073f4c0783291af8"
-      ],
-      "foodscene/hot_dog/sound/welcome.wav": [
-        197376,
-        "b1867894a8ab9a7ab87dc426c31e805eb11d659874f1a756d38330b260b48b9d"
+        61870,
+        "fc43905b24c13f28acd407e6860ab015337ef5505a3d81ec38abb5481405ebd6"
       ],
       "foodscene/joojeh_kabab/KababProps.gd": [
         6272,
@@ -2713,9 +2570,9 @@
         "aaac5352020d39a274f847f70e7e63b2da486406cab646df533657128f28000c"
       ],
       "foodscene/shared/FryerMeals.gd": [
-        17150,
-        "3447606399e34c5fc363befa7b4800cfb8b5bf17b0b00deffd3bcc7c7e77abde",
-        "0daa2cc62f159425fbf962fa2b63f5485cea0fb73f2697c8aad828dc19da2848"
+        15474,
+        "5c70ddb71363e54be18de31982fd68475f18e785734f7350fc4c378bd50fc049",
+        "f4cc91b7082236f2a521100f858f68c8a678686ea26dffa3c67b6440e00c0922"
       ],
       "foodscene/shared/FryerProps.gd": [
         7230,
@@ -2799,7 +2656,7 @@
     "Name": "مارگاریتا",
     "ScriptPath": "foodscene/margherita/Margherita.gd",
     "category": "پیتزا",
-    "version": 18,
+    "version": 19,
     "needToUpdate": false,
     "assets": {
       "materials": [
@@ -3005,9 +2862,9 @@
         "2361055c9b3ab140540a846d275018c66a5ac95f7c8763fe85dfc1b4e124b3de"
       ],
       "foodscene/margherita/Margherita.gd": [
-        20053,
-        "8aa367f56d5b05ad14763a7e826afa52093fcd87692b032d5e264e60d8136583",
-        "5a07c31d36a187c0a58e5f8d239c783544883de96f8787b93c305e80ba283d4e"
+        20020,
+        "373e4d813ac2d8dad46ef5a3c8aff0cd64a4ee8b8bcf14c8505cd7ae2469a068",
+        "8d60ce7e862a014d4153cdc0f2f121a5985723f28f7c2e99f967856aa677615d"
       ],
       "foodscene/margherita/margherita-plan.txt": [
         13281,
@@ -3256,7 +3113,7 @@
     "Name": "پیتزای سبزیجات",
     "ScriptPath": "foodscene/vegetable_pizza/VegetablePizza.gd",
     "category": "پیتزا",
-    "version": 18,
+    "version": 19,
     "needToUpdate": false,
     "assets": {
       "materials": [
@@ -3487,9 +3344,9 @@
         "2361055c9b3ab140540a846d275018c66a5ac95f7c8763fe85dfc1b4e124b3de"
       ],
       "foodscene/margherita/Margherita.gd": [
-        20053,
-        "8aa367f56d5b05ad14763a7e826afa52093fcd87692b032d5e264e60d8136583",
-        "5a07c31d36a187c0a58e5f8d239c783544883de96f8787b93c305e80ba283d4e"
+        20020,
+        "373e4d813ac2d8dad46ef5a3c8aff0cd64a4ee8b8bcf14c8505cd7ae2469a068",
+        "8d60ce7e862a014d4153cdc0f2f121a5985723f28f7c2e99f967856aa677615d"
       ],
       "foodscene/margherita/sound/Mozzarella.wav": [
         232926,
@@ -3719,7 +3576,7 @@
     "Name": "پیتزای کالباس",
     "ScriptPath": "foodscene/mortadella_pizza/MortadellaPizza.gd",
     "category": "پیتزا",
-    "version": 19,
+    "version": 20,
     "needToUpdate": false,
     "assets": {
       "materials": [
@@ -3929,9 +3786,9 @@
         "2361055c9b3ab140540a846d275018c66a5ac95f7c8763fe85dfc1b4e124b3de"
       ],
       "foodscene/margherita/Margherita.gd": [
-        20053,
-        "8aa367f56d5b05ad14763a7e826afa52093fcd87692b032d5e264e60d8136583",
-        "5a07c31d36a187c0a58e5f8d239c783544883de96f8787b93c305e80ba283d4e"
+        20020,
+        "373e4d813ac2d8dad46ef5a3c8aff0cd64a4ee8b8bcf14c8505cd7ae2469a068",
+        "8d60ce7e862a014d4153cdc0f2f121a5985723f28f7c2e99f967856aa677615d"
       ],
       "foodscene/margherita/sound/Mozzarella.wav": [
         232926,
@@ -4141,7 +3998,7 @@
     "Name": "پیتزای سوسیس",
     "ScriptPath": "foodscene/sausage_pizza/SausagePizza.gd",
     "category": "پیتزا",
-    "version": 21,
+    "version": 22,
     "needToUpdate": false,
     "assets": {
       "materials": [
@@ -4367,9 +4224,9 @@
         "2361055c9b3ab140540a846d275018c66a5ac95f7c8763fe85dfc1b4e124b3de"
       ],
       "foodscene/margherita/Margherita.gd": [
-        20053,
-        "8aa367f56d5b05ad14763a7e826afa52093fcd87692b032d5e264e60d8136583",
-        "5a07c31d36a187c0a58e5f8d239c783544883de96f8787b93c305e80ba283d4e"
+        20020,
+        "373e4d813ac2d8dad46ef5a3c8aff0cd64a4ee8b8bcf14c8505cd7ae2469a068",
+        "8d60ce7e862a014d4153cdc0f2f121a5985723f28f7c2e99f967856aa677615d"
       ],
       "foodscene/margherita/sound/Mozzarella.wav": [
         232926,
@@ -4643,7 +4500,7 @@
     "Name": "پیتزای رست‌بیف",
     "ScriptPath": "foodscene/roastbeef_pizza/RoastbeefPizza.gd",
     "category": "پیتزا",
-    "version": 21,
+    "version": 22,
     "needToUpdate": false,
     "assets": {
       "materials": [
@@ -4856,9 +4713,9 @@
         "2361055c9b3ab140540a846d275018c66a5ac95f7c8763fe85dfc1b4e124b3de"
       ],
       "foodscene/margherita/Margherita.gd": [
-        20053,
-        "8aa367f56d5b05ad14763a7e826afa52093fcd87692b032d5e264e60d8136583",
-        "5a07c31d36a187c0a58e5f8d239c783544883de96f8787b93c305e80ba283d4e"
+        20020,
+        "373e4d813ac2d8dad46ef5a3c8aff0cd64a4ee8b8bcf14c8505cd7ae2469a068",
+        "8d60ce7e862a014d4153cdc0f2f121a5985723f28f7c2e99f967856aa677615d"
       ],
       "foodscene/margherita/sound/Mozzarella.wav": [
         232926,
@@ -5184,7 +5041,7 @@
     "Name": "کیک شکلاتی",
     "ScriptPath": "foodscene/chocolate_cake/ChocolateCake.gd",
     "category": "شیرینی",
-    "version": 21,
+    "version": 22,
     "needToUpdate": false,
     "assets": {
       "materials": [
@@ -5308,9 +5165,9 @@
         "b8ac008df939acaac072ac1fcecca3721cd1aed9f443bd25ce57283391f54377"
       ],
       "foodscene/chocolate_cake/ChocolateCake.gd": [
-        16815,
-        "3e7cf41898815b50b04951d5d2a5802a6c0a5301229b50c521c4229d32e37d61",
-        "11c39f5fcec459363cd9aeb6dc56d9f8c63b24fa29adb6c55da2980a16f78aee"
+        16835,
+        "9e1ee02cc026e675f5708217a7e52c52ae847f66631dbd80433c98060049f8e0",
+        "9f501f36e39a39000fe83da6a18acd08250427deafce9d6872983918b213532f"
       ],
       "foodscene/chocolate_cake/PastryProps.gd": [
         3135,

@@ -5,35 +5,27 @@
       "Action": "collect",
       "Item": "Potato",
       "Title": "برداشت سه تا سیب‌زمینی",
-      "Prompt": "سه تا سیب‌زمینی رو بردار.",
-      "Review": "سه تا سیب‌زمینی رو بردار."
+      "Prompt": "سه تا سیب‌زمینی از سبد بردار.",
+      "Review": "سه تا سیب‌زمینی از سبد بردار."
     },
     {
       "Step": 2,
       "Action": "collect",
-      "Item": "Salt",
-      "Title": "برداشت نمک",
-      "Prompt": "نمک رو بردار.",
-      "Review": "نمک رو بردار."
+      "Item": "CuttingBoard",
+      "Title": "برداشت تخته برش",
+      "Prompt": "تخته‌ی برش رو بردار.",
+      "Review": "تخته‌ی برش رو بردار."
     },
     {
       "Step": 3,
       "Action": "collect",
-      "Item": "CuttingBoard",
-      "Title": "برداشت تخته برش",
-      "Prompt": "تخته برش رو بردار.",
-      "Review": "تخته برش رو بردار."
+      "Item": "TableKnife",
+      "Title": "برداشت چاقوی آشپزخونه",
+      "Prompt": "چاقوی آشپزخونه رو از کشو بردار.",
+      "Review": "چاقوی آشپزخونه رو از کشو بردار."
     },
     {
       "Step": 4,
-      "Action": "collect",
-      "Item": "TableKnife",
-      "Title": "برداشت چاقوی آشپزخونه",
-      "Prompt": "چاقوی آشپزخونه رو بردار.",
-      "Review": "چاقوی آشپزخونه رو بردار."
-    },
-    {
-      "Step": 5,
       "Action": "collect",
       "Item": "FryerSkimmer",
       "Title": "برداشت کفگیر سوراخ‌دار",
@@ -41,15 +33,15 @@
       "Review": "کفگیر سوراخ‌دار رو بردار."
     },
     {
-      "Step": 6,
+      "Step": 5,
       "Action": "collect",
       "Item": "ServingTray",
       "Title": "برداشت سینی سرو",
-      "Prompt": "سینی سرو رو بردار.",
-      "Review": "سینی سرو رو بردار."
+      "Prompt": "سینی، پاکت سیب‌زمینی و جعبه‌ی مرغ سوخاری رو با هم از کابینت ظروف بردار.",
+      "Review": "سینی، پاکت سیب‌زمینی و جعبه‌ی مرغ سوخاری رو با هم از کابینت ظروف بردار."
     },
     {
-      "Step": 7,
+      "Step": 6,
       "Action": "collect",
       "Item": "FriesCarton",
       "Title": "برداشت پاکت سیب‌زمینی",
@@ -57,51 +49,45 @@
       "Review": "پاکت سیب‌زمینی رو بردار."
     },
     {
+      "Step": 7,
+      "Action": "collect",
+      "Item": "ChickenBox",
+      "Title": "برداشت جعبه مرغ سوخاری",
+      "Prompt": "جعبه مرغ سوخاری رو بردار.",
+      "Review": "جعبه مرغ سوخاری رو بردار."
+    },
+    {
       "Step": 8,
       "Action": "cut_fries",
       "Title": "خلال کردن سیب‌زمینی",
-      "Prompt": "سه تا سیب‌زمینی رو خلال کن، بشور و خشک کن."
+      "Prompt": "سیب‌زمینی‌ها رو خلال کن، بشور و روی دستمال خشک کن. فعلاً کنار بذارشون."
     },
     {
       "Step": 9,
-      "Action": "blanch",
-      "Title": "سرخ کردن اولیه",
-      "Prompt": "خلال‌ها رو توی سرخ‌کن بریز، بعد با کفگیر بیرون بیار و بذار خنک بشن."
+      "Action": "collect",
+      "Item": "Egg",
+      "Title": "برداشت دو تا تخم مرغ",
+      "Prompt": "دو تا تخم مرغ از یخچال بردار.",
+      "Review": "دو تا تخم مرغ از یخچال بردار."
     },
     {
       "Step": 10,
       "Action": "collect",
-      "Item": "Chicken",
-      "Title": "برداشت مرغ کامل",
-      "Prompt": "مرغ کامل رو بردار.",
-      "Review": "مرغ کامل رو بردار."
+      "Item": "MarinadeBowl",
+      "Title": "برداشت کاسه تخم مرغ",
+      "Prompt": "کاسه‌ی تخم مرغ رو از کابینت آشپزخونه بردار.",
+      "Review": "کاسه‌ی تخم مرغ رو از کابینت آشپزخونه بردار."
     },
     {
       "Step": 11,
       "Action": "collect",
-      "Item": "Egg",
-      "Title": "برداشت دو تا تخم مرغ",
-      "Prompt": "دو تا تخم مرغ رو بردار.",
-      "Review": "دو تا تخم مرغ رو بردار."
+      "Item": "MixBowl",
+      "Title": "برداشت کاسه پودر سوخاری",
+      "Prompt": "کاسه‌ی پودر سوخاری و همزن دستی رو با هم بردار.",
+      "Review": "کاسه‌ی پودر سوخاری و همزن دستی رو با هم بردار."
     },
     {
       "Step": 12,
-      "Action": "collect",
-      "Item": "MarinadeBowl",
-      "Title": "برداشت کاسه تخم مرغ",
-      "Prompt": "کاسه تخم مرغ رو بردار.",
-      "Review": "کاسه تخم مرغ رو بردار."
-    },
-    {
-      "Step": 13,
-      "Action": "collect",
-      "Item": "MixBowl",
-      "Title": "برداشت کاسه پودر سوخاری",
-      "Prompt": "کاسه پودر سوخاری رو بردار.",
-      "Review": "کاسه پودر سوخاری رو بردار."
-    },
-    {
-      "Step": 14,
       "Action": "collect",
       "Item": "Whisk",
       "Title": "برداشت همزن دستی",
@@ -109,12 +95,26 @@
       "Review": "همزن دستی رو بردار."
     },
     {
+      "Step": 13,
+      "Action": "egg_wash",
+      "Title": "آماده کردن تخم‌مرغ",
+      "Prompt": "هر دو تخم مرغ رو توی کاسه بشکن و با همزن خوب هم بزن."
+    },
+    {
+      "Step": 14,
+      "Action": "collect",
+      "Item": "Chicken",
+      "Title": "برداشت دو سینه و دو ران مرغ",
+      "Prompt": "دو تکه سینه و دو ران مرغ رو از یخچال بردار.",
+      "Review": "دو تکه سینه و دو ران مرغ رو از یخچال بردار."
+    },
+    {
       "Step": 15,
       "Action": "collect",
       "Item": "FryingFlour",
       "Title": "برداشت آرد گندم",
-      "Prompt": "آرد گندم رو بردار.",
-      "Review": "آرد گندم رو بردار."
+      "Prompt": "آرد گندم و پودر سوخاری رو از کابینت بردار.",
+      "Review": "آرد گندم و پودر سوخاری رو از کابینت بردار."
     },
     {
       "Step": 16,
@@ -127,13 +127,21 @@
     {
       "Step": 17,
       "Action": "collect",
+      "Item": "Salt",
+      "Title": "برداشت نمک",
+      "Prompt": "نمک، پاپریکا و فلفل سیاه رو با هم بردار.",
+      "Review": "نمک، پاپریکا و فلفل سیاه رو با هم بردار."
+    },
+    {
+      "Step": 18,
+      "Action": "collect",
       "Item": "Paprika",
       "Title": "برداشت پاپریکا",
       "Prompt": "پاپریکا رو بردار.",
       "Review": "پاپریکا رو بردار."
     },
     {
-      "Step": 18,
+      "Step": 19,
       "Action": "collect",
       "Item": "BlackPepper",
       "Title": "برداشت فلفل سیاه",
@@ -141,81 +149,67 @@
       "Review": "فلفل سیاه رو بردار."
     },
     {
-      "Step": 19,
-      "Action": "collect",
-      "Item": "ChickenBox",
-      "Title": "برداشت جعبه مرغ سوخاری",
-      "Prompt": "جعبه مرغ سوخاری رو بردار.",
-      "Review": "جعبه مرغ سوخاری رو بردار."
-    },
-    {
       "Step": 20,
-      "Action": "cut_chicken",
-      "Title": "برش مرغ",
-      "Prompt": "با چاقو دو ران و دو تکه سینه رو از مرغ جدا کن. بعد تخته و چاقو رو بشور."
+      "Action": "dredge",
+      "Title": "پوشاندن مرغ",
+      "Prompt": "پودر سوخاری و آرد رو با پاپریکا، فلفل سیاه و نمک مخلوط کن. هر چهار تکه‌ی مرغ رو اول توی تخم مرغ و بعد توی مخلوط پودر سوخاری بغلتون."
     },
     {
       "Step": 21,
-      "Action": "egg_wash",
-      "Title": "آماده کردن تخم‌مرغ",
-      "Prompt": "دو تا تخم مرغ رو توی کاسه بشکن و با همزن خوب هم بزن."
-    },
-    {
-      "Step": 22,
-      "Action": "dredge",
-      "Title": "پوشاندن مرغ",
-      "Prompt": "پودر سوخاری رو با کمی آرد گندم، پاپریکا، فلفل و نمک مخلوط کن. هر چهار تکه مرغ رو اول به تخم مرغ و بعد به پودر سوخاری آغشته کن."
-    },
-    {
-      "Step": 23,
       "Action": "fry",
-      "Title": "سرخ کردن مرغ",
-      "Prompt": "چهار تکه مرغ رو در سبد جدا سرخ کن. بعد از پخت، دمای داخل مرغ رو بررسی کن و تکه‌ها رو توی جعبه بچین."
+      "Title": "سرخ کردن هم‌زمان مرغ و سیب‌زمینی",
+      "Prompt": "مرغ‌ها رو توی سبد سمت راست و سیب‌زمینی‌ها رو توی سبد سمت چپ بذار تا با هم سرخ بشن."
+    },
+    {
+      "Action": "pack_chicken",
+      "Title": "بررسی دما و چیدن مرغ در جعبه",
+      "Step": 22,
+      "Prompt": "دمای مرغ رو بررسی کن. جعبه‌ی سوخاری رو روی سینی باز کن و هر چهار تکه رو یکی یکی داخلش بچین."
+    },
+    {
+      "Action": "pack_fries",
+      "Title": "نمک زدن و پر کردن پاکت سیب‌زمینی",
+      "Step": 23,
+      "Prompt": "سیب‌زمینی‌ها رو با کفگیر بیرون بیار، کمی نمک بزن و توی پاکت بریز."
     },
     {
       "Step": 24,
-      "Action": "crisp",
-      "Title": "ترد کردن سیب‌زمینی",
-      "Prompt": "خلال‌ها رو دوباره سرخ کن تا طلایی بشن. کمی نمک بزن و توی پاکت بریز."
+      "Action": "collect",
+      "Item": "MiniBun",
+      "Title": "برداشت نان همبرگری کوچیک",
+      "Prompt": "یه نون همبرگری کوچیک بردار.",
+      "Review": "یه نون همبرگری کوچیک بردار."
     },
     {
       "Step": 25,
       "Action": "collect",
-      "Item": "MiniBun",
-      "Title": "برداشت نان همبرگری کوچیک",
-      "Prompt": "نان همبرگری کوچیک رو بردار.",
-      "Review": "نان همبرگری کوچیک رو بردار."
+      "Item": "Slaw",
+      "Title": "برداشت ظرف سالاد کلم",
+      "Prompt": "ظرف سالاد کلم رو از یخچال بردار.",
+      "Review": "ظرف سالاد کلم رو از یخچال بردار."
     },
     {
       "Step": 26,
-      "Action": "collect",
-      "Item": "Slaw",
-      "Title": "برداشت ظرف سالاد کلم",
-      "Prompt": "ظرف سالاد کلم رو بردار.",
-      "Review": "ظرف سالاد کلم رو بردار."
+      "Action": "plate",
+      "Title": "چیدن سینی",
+      "Prompt": "نون و سالاد کلم رو کنار جعبه‌ی مرغ روی سینی بذار."
     },
     {
       "Step": 27,
-      "Action": "plate",
-      "Title": "چیدن سینی",
-      "Prompt": "نان کوچیک و سالاد کلم رو کنار جعبه مرغ و پاکت سیب‌زمینی بذار."
-    },
-    {
-      "Step": 28,
       "Action": "soda",
       "Title": "پر کردن لیوان",
       "Prompt": "لیوان رو زیر دستگاه بگیر، از نوشابه پر کن و روی سینی بذار."
     },
     {
-      "Step": 29,
+      "Step": 28,
       "Action": "collect",
       "Item": "KetchupBottle",
       "Title": "برداشت سس کچاپ",
-      "Prompt": "سس کچاپ رو بردار.",
-      "Review": "سس کچاپ رو بردار."
+      "Prompt": "هر سه بطری سس کچاپ، فرانسوی و خردل رو بردار.",
+      "Review": "هر سه بطری سس کچاپ، فرانسوی و خردل رو بردار."
     },
     {
-      "Step": 30,
+      "Step": 29,
       "Action": "collect",
       "Item": "FrenchBottle",
       "Title": "برداشت سس فرانسوی",
@@ -223,7 +217,7 @@
       "Review": "سس فرانسوی رو بردار."
     },
     {
-      "Step": 31,
+      "Step": 30,
       "Action": "collect",
       "Item": "MustardBottle",
       "Title": "برداشت سس خردل",
@@ -231,32 +225,32 @@
       "Review": "سس خردل رو بردار."
     },
     {
-      "Step": 32,
+      "Step": 31,
       "Action": "bring_cart",
       "Title": "آوردن چرخ",
       "Prompt": "چرخ سرو رو کنار میز کار بیار.",
-      "TableSeats": 4
+      "TableSeats": 2
+    },
+    {
+      "Step": 32,
+      "Action": "load_cart",
+      "Title": "بارگیری",
+      "Prompt": "سینی مرغ سوخاری رو روی چرخ بذار.",
+      "TableSeats": 2
     },
     {
       "Step": 33,
-      "Action": "load_cart",
-      "Title": "بارگیری",
-      "Prompt": "سینی رو روی چرخ سرو بذار.",
-      "TableSeats": 4
+      "Action": "push_cart",
+      "Title": "بردن چرخ تا میز دونفره",
+      "Prompt": "چرخ رو تا کنار میز دو نفره ببر.",
+      "TableSeats": 2
     },
     {
       "Step": 34,
-      "Action": "push_cart",
-      "Title": "رفتن به سالن",
-      "Prompt": "چرخ رو تا کنار میز مهمان ببر.",
-      "TableSeats": 4
-    },
-    {
-      "Step": 35,
       "Action": "deliver_table",
-      "Title": "تحویل سفارش",
-      "Prompt": "سینی غذا و نوشابه رو روی میز مهمان بذار.",
-      "TableSeats": 4
+      "Title": "تحویل سینی روی میز دونفره",
+      "Prompt": "سینی مرغ سوخاری رو از روی چرخ بردار و روی میز دو نفره بذار.",
+      "TableSeats": 2
     }
   ],
   "Materials": {
@@ -272,7 +266,7 @@
     },
     "Chicken": {
       "Units": 1,
-      "Amount": "یک مرغ کامل برای دو ران و دو سینه",
+      "Amount": "دو تکه سینه و دو ران",
       "Source": "یخچال"
     },
     "Egg": {
@@ -327,7 +321,7 @@
     }
   },
   "Voices": {
-    "Policy": "Play each item cue once at pickup focus and each action cue on step entry. Local MP3 filenames match cue names.",
+    "Policy": "Each shared pickup uses one clip naming all items in the group. Action clips match their action IDs.",
     "Recordings": {
       "res://Audio/OrderCall/answer.mp3": {
         "Text": "[warm] سلام، آشپزخونه‌ست. چی میل دارید؟ ☎️",
@@ -345,172 +339,140 @@
         "Source": "OrderCall.gd dialogue"
       },
       "user://foodscene/fried_chicken/sound/welcome.mp3": {
-        "Text": "سلام سرآشپز! امروز مرغ سوخاری با سیب‌زمینی و نوشابه آماده می‌کنیم.",
-        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
-      },
-      "user://foodscene/fried_chicken/sound/deliver.mp3": {
-        "Text": "وسایل رو روی میز کار بذار.",
-        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
-      },
-      "user://foodscene/fried_chicken/sound/deliver_eggs.mp3": {
-        "Text": "تخم مرغ‌ها رو روی میز کار بذار.",
-        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
-      },
-      "user://foodscene/fried_chicken/sound/serve_sauces.mp3": {
-        "Text": "سه بطری سس رو روی سینی بچین.",
-        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
-      },
-      "user://foodscene/fried_chicken/sound/finished.mp3": {
-        "Text": "آفرین سرآشپز! سفارش آماده شد.",
-        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
-      },
-      "user://foodscene/fried_chicken/sound/open.mp3": {
-        "Text": "در رو باز کن.",
-        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
-      },
-      "user://foodscene/fried_chicken/sound/drawer_open.mp3": {
-        "Text": "کشو رو باز کن.",
-        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
+        "Text": "سلام سرآشپز! امروز دو تکه سینه و دو ران مرغ سوخاری، با سیب‌زمینی، نون، سالاد کلم و نوشابه آماده می‌کنیم.",
+        "Source": "ElevenLabs Meisam - Multilingual Persian"
       },
       "user://foodscene/fried_chicken/sound/Potato.mp3": {
-        "Text": "سه تا سیب‌زمینی رو بردار.",
-        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
-      },
-      "user://foodscene/fried_chicken/sound/Salt.mp3": {
-        "Text": "نمک رو بردار.",
-        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
+        "Text": "سه تا سیب‌زمینی از سبد بردار.",
+        "Source": "ElevenLabs Meisam - Multilingual Persian"
       },
       "user://foodscene/fried_chicken/sound/CuttingBoard.mp3": {
-        "Text": "تخته برش رو بردار.",
-        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
+        "Text": "تخته‌ی برش رو بردار.",
+        "Source": "ElevenLabs Meisam - Multilingual Persian"
       },
       "user://foodscene/fried_chicken/sound/TableKnife.mp3": {
-        "Text": "چاقوی آشپزخونه رو بردار.",
-        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
+        "Text": "چاقوی آشپزخونه رو از کشو بردار.",
+        "Source": "ElevenLabs Meisam - Multilingual Persian"
       },
       "user://foodscene/fried_chicken/sound/FryerSkimmer.mp3": {
         "Text": "کفگیر سوراخ‌دار رو بردار.",
-        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
+        "Source": "ElevenLabs Meisam - Multilingual Persian"
       },
       "user://foodscene/fried_chicken/sound/ServingTray.mp3": {
-        "Text": "سینی سرو رو بردار.",
-        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
-      },
-      "user://foodscene/fried_chicken/sound/FriesCarton.mp3": {
-        "Text": "پاکت سیب‌زمینی رو بردار.",
-        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
+        "Text": "سینی، پاکت سیب‌زمینی و جعبه‌ی مرغ سوخاری رو با هم از کابینت ظروف بردار.",
+        "Source": "ElevenLabs Meisam - Multilingual Persian"
       },
       "user://foodscene/fried_chicken/sound/cut_fries.mp3": {
-        "Text": "سه تا سیب‌زمینی رو خلال کن، بشور و خشک کن.",
-        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
-      },
-      "user://foodscene/fried_chicken/sound/blanch.mp3": {
-        "Text": "خلال‌ها رو توی سرخ‌کن بریز، بعد با کفگیر بیرون بیار و بذار خنک بشن.",
-        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
-      },
-      "user://foodscene/fried_chicken/sound/Chicken.mp3": {
-        "Text": "مرغ کامل رو بردار.",
-        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
+        "Text": "سیب‌زمینی‌ها رو خلال کن، بشور و روی دستمال خشک کن. فعلاً کنار بذارشون.",
+        "Source": "ElevenLabs Meisam - Multilingual Persian"
       },
       "user://foodscene/fried_chicken/sound/Egg.mp3": {
-        "Text": "دو تا تخم مرغ رو بردار.",
-        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
+        "Text": "دو تا تخم مرغ از یخچال بردار.",
+        "Source": "ElevenLabs Meisam - Multilingual Persian"
       },
       "user://foodscene/fried_chicken/sound/MarinadeBowl.mp3": {
-        "Text": "کاسه تخم مرغ رو بردار.",
-        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
+        "Text": "کاسه‌ی تخم مرغ رو از کابینت آشپزخونه بردار.",
+        "Source": "ElevenLabs Meisam - Multilingual Persian"
       },
       "user://foodscene/fried_chicken/sound/MixBowl.mp3": {
-        "Text": "کاسه پودر سوخاری رو بردار.",
-        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
-      },
-      "user://foodscene/fried_chicken/sound/Whisk.mp3": {
-        "Text": "همزن دستی رو بردار.",
-        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
-      },
-      "user://foodscene/fried_chicken/sound/FryingFlour.mp3": {
-        "Text": "آرد گندم رو بردار.",
-        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
-      },
-      "user://foodscene/fried_chicken/sound/Breadcrumbs.mp3": {
-        "Text": "پودر سوخاری رو بردار.",
-        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
-      },
-      "user://foodscene/fried_chicken/sound/Paprika.mp3": {
-        "Text": "پاپریکا رو بردار.",
-        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
-      },
-      "user://foodscene/fried_chicken/sound/BlackPepper.mp3": {
-        "Text": "فلفل سیاه رو بردار.",
-        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
-      },
-      "user://foodscene/fried_chicken/sound/ChickenBox.mp3": {
-        "Text": "جعبه مرغ سوخاری رو بردار.",
-        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
-      },
-      "user://foodscene/fried_chicken/sound/cut_chicken.mp3": {
-        "Text": "با چاقو دو ران و دو تکه سینه رو از مرغ جدا کن. بعد تخته و چاقو رو بشور.",
-        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
+        "Text": "کاسه‌ی پودر سوخاری و همزن دستی رو با هم بردار.",
+        "Source": "ElevenLabs Meisam - Multilingual Persian"
       },
       "user://foodscene/fried_chicken/sound/egg_wash.mp3": {
-        "Text": "دو تا تخم مرغ رو توی کاسه بشکن و با همزن خوب هم بزن.",
-        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
+        "Text": "هر دو تخم مرغ رو توی کاسه بشکن و با همزن خوب هم بزن.",
+        "Source": "ElevenLabs Meisam - Multilingual Persian"
+      },
+      "user://foodscene/fried_chicken/sound/Chicken.mp3": {
+        "Text": "دو تکه سینه و دو ران مرغ رو از یخچال بردار.",
+        "Source": "ElevenLabs Meisam - Multilingual Persian"
+      },
+      "user://foodscene/fried_chicken/sound/FryingFlour.mp3": {
+        "Text": "آرد گندم و پودر سوخاری رو از کابینت بردار.",
+        "Source": "ElevenLabs Meisam - Multilingual Persian"
+      },
+      "user://foodscene/fried_chicken/sound/Salt.mp3": {
+        "Text": "نمک، پاپریکا و فلفل سیاه رو با هم بردار.",
+        "Source": "ElevenLabs Meisam - Multilingual Persian"
       },
       "user://foodscene/fried_chicken/sound/dredge.mp3": {
-        "Text": "پودر سوخاری رو با کمی آرد گندم، پاپریکا، فلفل و نمک مخلوط کن. هر چهار تکه مرغ رو اول به تخم مرغ و بعد به پودر سوخاری آغشته کن.",
-        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
+        "Text": "پودر سوخاری و آرد رو با پاپریکا، فلفل سیاه و نمک مخلوط کن. هر چهار تکه‌ی مرغ رو اول توی تخم مرغ و بعد توی مخلوط پودر سوخاری بغلتون.",
+        "Source": "ElevenLabs Meisam - Multilingual Persian"
       },
       "user://foodscene/fried_chicken/sound/fry.mp3": {
-        "Text": "چهار تکه مرغ رو در سبد جدا سرخ کن. بعد از پخت، دمای داخل مرغ رو بررسی کن و تکه‌ها رو توی جعبه بچین.",
-        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
+        "Text": "مرغ‌ها رو توی سبد سمت راست و سیب‌زمینی‌ها رو توی سبد سمت چپ بذار تا با هم سرخ بشن.",
+        "Source": "ElevenLabs Meisam - Multilingual Persian"
       },
-      "user://foodscene/fried_chicken/sound/crisp.mp3": {
-        "Text": "خلال‌ها رو دوباره سرخ کن تا طلایی بشن. کمی نمک بزن و توی پاکت بریز.",
-        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
+      "user://foodscene/fried_chicken/sound/pack_chicken.mp3": {
+        "Text": "دمای مرغ رو بررسی کن. جعبه‌ی سوخاری رو روی سینی باز کن و هر چهار تکه رو یکی یکی داخلش بچین.",
+        "Source": "ElevenLabs Meisam - Multilingual Persian"
+      },
+      "user://foodscene/fried_chicken/sound/pack_fries.mp3": {
+        "Text": "سیب‌زمینی‌ها رو با کفگیر بیرون بیار، کمی نمک بزن و توی پاکت بریز.",
+        "Source": "ElevenLabs Meisam - Multilingual Persian"
       },
       "user://foodscene/fried_chicken/sound/MiniBun.mp3": {
-        "Text": "نان همبرگری کوچیک رو بردار.",
-        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
+        "Text": "یه نون همبرگری کوچیک بردار.",
+        "Source": "ElevenLabs Meisam - Multilingual Persian"
       },
       "user://foodscene/fried_chicken/sound/Slaw.mp3": {
-        "Text": "ظرف سالاد کلم رو بردار.",
-        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
+        "Text": "ظرف سالاد کلم رو از یخچال بردار.",
+        "Source": "ElevenLabs Meisam - Multilingual Persian"
       },
       "user://foodscene/fried_chicken/sound/plate.mp3": {
-        "Text": "نان کوچیک و سالاد کلم رو کنار جعبه مرغ و پاکت سیب‌زمینی بذار.",
-        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
+        "Text": "نون و سالاد کلم رو کنار جعبه‌ی مرغ روی سینی بذار.",
+        "Source": "ElevenLabs Meisam - Multilingual Persian"
       },
       "user://foodscene/fried_chicken/sound/soda.mp3": {
         "Text": "لیوان رو زیر دستگاه بگیر، از نوشابه پر کن و روی سینی بذار.",
-        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
+        "Source": "ElevenLabs Meisam - Multilingual Persian"
       },
       "user://foodscene/fried_chicken/sound/KetchupBottle.mp3": {
-        "Text": "سس کچاپ رو بردار.",
-        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
+        "Text": "هر سه بطری سس کچاپ، فرانسوی و خردل رو بردار.",
+        "Source": "ElevenLabs Meisam - Multilingual Persian"
       },
-      "user://foodscene/fried_chicken/sound/FrenchBottle.mp3": {
-        "Text": "سس فرانسوی رو بردار.",
-        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
-      },
-      "user://foodscene/fried_chicken/sound/MustardBottle.mp3": {
-        "Text": "سس خردل رو بردار.",
-        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
+      "user://foodscene/fried_chicken/sound/serve_sauces.mp3": {
+        "Text": "سه بطری سس رو روی سینی بچین.",
+        "Source": "ElevenLabs Meisam - Multilingual Persian"
       },
       "user://foodscene/fried_chicken/sound/bring_cart.mp3": {
         "Text": "چرخ سرو رو کنار میز کار بیار.",
-        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
+        "Source": "ElevenLabs Meisam - Multilingual Persian"
       },
       "user://foodscene/fried_chicken/sound/load_cart.mp3": {
-        "Text": "سینی رو روی چرخ سرو بذار.",
-        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
+        "Text": "سینی مرغ سوخاری رو روی چرخ بذار.",
+        "Source": "ElevenLabs Meisam - Multilingual Persian"
       },
       "user://foodscene/fried_chicken/sound/push_cart.mp3": {
-        "Text": "چرخ رو تا کنار میز مهمان ببر.",
-        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
+        "Text": "چرخ رو تا کنار میز دو نفره ببر.",
+        "Source": "ElevenLabs Meisam - Multilingual Persian"
       },
       "user://foodscene/fried_chicken/sound/deliver_table.mp3": {
-        "Text": "سینی غذا و نوشابه رو روی میز مهمان بذار.",
-        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
+        "Text": "سینی مرغ سوخاری رو از روی چرخ بردار و روی میز دو نفره بذار.",
+        "Source": "ElevenLabs Meisam - Multilingual Persian"
+      },
+      "user://foodscene/fried_chicken/sound/finished.mp3": {
+        "Text": "آفرین سرآشپز! سفارش مرغ سوخاری به دست مهمون رسید.",
+        "Source": "ElevenLabs Meisam - Multilingual Persian"
+      },
+      "user://foodscene/fried_chicken/sound/deliver.mp3": {
+        "Text": "حالا بذارش روی میز کار.",
+        "Source": "ElevenLabs Meisam - Multilingual Persian"
+      },
+      "user://foodscene/fried_chicken/sound/deliver_group.mp3": {
+        "Text": "حالا همه رو کنار هم روی میز کار بذار.",
+        "Source": "ElevenLabs Meisam - Multilingual Persian"
+      },
+      "user://foodscene/fried_chicken/sound/deliver_eggs.mp3": {
+        "Text": "هر دو تخم مرغ رو آروم روی میز کار بذار.",
+        "Source": "ElevenLabs Meisam - Multilingual Persian"
+      },
+      "user://foodscene/fried_chicken/sound/open.mp3": {
+        "Text": "در رو باز کن.",
+        "Source": "ElevenLabs Meisam - Multilingual Persian"
+      },
+      "user://foodscene/fried_chicken/sound/drawer_open.mp3": {
+        "Text": "کشو رو به طرف خودت بکش.",
+        "Source": "ElevenLabs Meisam - Multilingual Persian"
       }
     },
     "SharedVoiceManifest": "res://Scripts/Foods/shared/Shared_Voices_Manifest.txt"

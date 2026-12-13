@@ -61,6 +61,7 @@ func finish_cue() -> void:
 		await narrator.finished
 
 func present_pickup(unit: Dictionary) -> void:
+	await finish_cue()
 	play_cue(unit.kind)
 	await finish_cue()
 	caption.hide()

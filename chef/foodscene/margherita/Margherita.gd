@@ -17,10 +17,9 @@ const SAUCE_COLORS := [Color("#ac251b"),Color("#e58a4c"),Color("#e6bc34")]
 func start(food: Dictionary, chef: Camera3D, stockroom: Inventory) -> void:
 	meat_kind = food.get("Meat","")
 	voice_folder = food.get("VoiceFolder","Margherita")
-	if not meat_kind.is_empty():
-		for unit in stockroom.items.values():
-			if unit.kind == "Mozzarella":
-				fill_mozzarella_bowl(unit.node)
+	for unit in stockroom.items.values():
+		if unit.kind == "Mozzarella":
+			fill_mozzarella_bowl(unit.node)
 	super.start(food,chef,stockroom)
 	for kind in ["Ketchup","French","Mustard"]:
 		var entry := inventory.take(kind+"Bottle")

@@ -19,7 +19,8 @@ func start(food: Dictionary, chef: Camera3D, stockroom: Inventory) -> void:
 	chicken_order = food.FoodId == "fried_chicken"
 	voice_folder = food.FoodId
 	food.PhasedCollection = true
-	MealProps.stock_meal(room.food_storage,stockroom,chicken_order)
+	if chicken_order:
+		MealProps.stock_meal(room.food_storage,stockroom,true)
 	for side in 2:
 		var basket := FoodProps.group(fryer,Vector3((side*2-1)*.302,.807,0))
 		for prefix in ["Removable basket weave","Basket rim and bail","Heat-proof grip"]:
@@ -107,10 +108,10 @@ func pack_fries() -> void:
 
 func interaction_point() -> Vector3:
 	match steps[step].Action:
-		"blanch","crisp": return baskets[0].global_position
-		"fry","fry_frank": return baskets[1].global_position
+		"pack_fries": return baskets[0].global_position
+		"fry","pack_chicken","fry_frank": return baskets[1].global_position
 		"soda": return fountain.global_position
-		"cut_fries","dredge","cut_chicken","egg_wash","garnish","plate": return PREP
+		"cut_fries","dredge","egg_wash","garnish","plate": return PREP
 	return super.interaction_point()
 
 func frame(point: Vector3) -> void:
@@ -119,7 +120,6 @@ func frame(point: Vector3) -> void:
 func cook(id: String) -> void:
 	match id:
 		"cut_fries": await cut_fries()
-		"blanch","crisp": await fry_batch(fries,0,id == "crisp")
 		"fry_frank": await fry_sausage()
 		"garnish": await garnish()
 		"plate": await plate()
@@ -137,9 +137,8 @@ func cut_fries() -> void:
 		await move_food(potato,board,Vector3.UP*.021,Vector3.ZERO,false)
 		var knife: Node3D = picked.TableKnife.node
 		for cut in 4:
-			var at := PREP+Vector3((cut-1.5)*.015,.035,0)
-			await slide(knife,"global_position",at+Vector3.UP*.095,.14)
-			await slide(knife,"global_position",at,.10)
+			var at := board.to_global(Vector3((cut-1.5)*.015,.022,0))
+			await cut_at(knife,at)
 		potato.hide()
 		for j in 10:
 			var stick := FoodProps.block(fries,Vector3(.080+(j%3)*.008,.009,.009),Vector3((i-1)*.096,.006+(j/5)*.011,(j%5-2)*.012),raw)
@@ -151,46 +150,6 @@ func cut_fries() -> void:
 	var towel := FoodProps.block(self,Vector3(.36,.006,.15),PREP+Vector3(0,.004,.30),FoodProps.finish(Color("#e1e2d9"),0,Vector2(12,12)))
 	await slide(fries,"global_position",towel.global_position+Vector3.UP*.008,.6)
 	await frame(fries.global_position)
-
-func fry_batch(food: Node3D, vat: int, finish_fry: bool) -> void:
-	var basket := baskets[vat]
-	await frame(basket.global_position)
-	await slide(basket,"position:y",.96,.32)
-	food.reparent(basket)
-	await slide(food,"position",Vector3.UP*.015,.55)
-	frying_active = true
-	await slide(basket,"position:y",.785,.4)
-	await get_tree().create_timer(.75).timeout
-	if finish_fry:
-		for piece in food.get_children():
-			if vat == 1: MealProps.fry_piece(piece)
-			else: piece.material_override = FoodProps.finish(Color("#e8ae49"))
-	var tray: Node3D = picked.ServingTray.node
-	var landing := tray.to_global(Vector3(.090,.035,-.032) if chicken_order else Vector3(0,.035,.008))
-	if vat == 1: landing = tray.to_global(Vector3(-.125,.074,0))
-	if vat == 0:
-		await skim_fries(food,landing)
-	else:
-		await slide(basket,"position:y",.97,.45)
-		frying_active = false
-		await get_tree().create_timer(.5).timeout
-		food.reparent(self)
-		await slide(food,"global_position",landing,.65)
-	await slide(basket,"position:y",.807,.28)
-	await frame(landing)
-	if vat == 1:
-		var thickest: Node3D = food.get_child(0)
-		var probe := FoodProps.group(self,thickest.global_position+Vector3.UP*.15)
-		FoodProps.ring(probe,.0018,.0018,.035,.07,FoodProps.finish(Color.SILVER,.85))
-		FoodProps.block(probe,Vector3(.054,.028,.012),Vector3.UP*.082,FoodProps.finish(Color("#244548")))
-		FoodProps.print_label(probe,"۷۴ °C",Vector3(0,.082,.007),.00031)
-		await slide(probe,"global_position",thickest.global_position+Vector3.UP*.023,.32)
-		await get_tree().create_timer(.7).timeout
-		await slide(probe,"position:y",probe.position.y+.10,.25)
-		probe.queue_free()
-	if vat == 0 and finish_fry:
-		await season("Salt",landing,1.9)
-		await pack_fries()
 
 func skim_fries(food: Node3D, landing: Vector3) -> void:
 	var skimmer: Node3D = picked.FryerSkimmer.node
@@ -206,8 +165,6 @@ func skim_fries(food: Node3D, landing: Vector3) -> void:
 		for i in range(start,mini(start+10,sticks.size())):
 			sticks[i].reparent(skimmer)
 		await slide(skimmer,"global_position",scoop+Vector3.UP*.14,.38)
-		if start + 10 >= sticks.size():
-			frying_active = false
 		await get_tree().create_timer(.26).timeout
 		var end := landing+food.global_basis*offset
 		await slide(skimmer,"global_position",end+Vector3.UP*.10,.48)
@@ -269,7 +226,7 @@ func fry_sausage() -> void:
 	await slide(tool,"global_position",tool.global_position+Vector3.UP*.19,.39)
 	await get_tree().create_timer(.45).timeout
 	await slide(basket,"position:y",.807,.25)
-	var place := bread.to_global(Vector3.UP*.034) + tool.global_position - main.global_position
+	var place := bread.to_global(Vector3(0,.026,-.006)) + tool.global_position - main.global_position
 	await slide(tool,"global_position",place+Vector3.UP*.11,.55)
 	await frame(place)
 	await slide(tool,"global_position",place,.25)
@@ -310,7 +267,8 @@ func garnish() -> void:
 	await return_item("TableKnife")
 
 func cut_at(knife: Node3D, point: Vector3, yaw := 0.0) -> void:
-	knife.global_rotation = Vector3(0,yaw,-PI/2)
+	# The tapered edge lies along local +X. Keep it facing the board for every cut.
+	knife.global_basis = Basis(Vector3.UP,yaw) * Basis(Vector3.BACK,-PI/2)
 	var edge: Vector3 = knife.global_basis * Vector3(knife.get_meta("cutting_edge"))
 	await slide(knife,"global_position",point-edge+Vector3.UP*.07,.23)
 	await slide(knife,"global_position",point-edge,.24)
@@ -331,15 +289,16 @@ func tomato_half(parent: Node3D, radius: float, thickness: float, color: Color) 
 func slice_vegetable(vegetable: Node3D, knife: Node3D, is_tomato: bool, index := 0) -> void:
 	var board: Node3D = picked.CuttingBoard.node
 	var center := board.to_global(Vector3(0,.028,.012))
+	var cutting_surface := board.to_global(Vector3(0,.023,.012))
 	await visit(center+Vector3(.12,.22,.21),center,49.)
 	vegetable.global_rotation = Vector3.ZERO
 	await slide(vegetable,"global_position",center+Vector3.UP*(.018 if is_tomato else 0.),.32)
 	if is_tomato:
-		await cut_at(knife,center,PI/2)
+		await cut_at(knife,cutting_surface,PI/2)
 	var skin := FoodProps.finish(Color("#53712e"))
 	var flesh := FoodProps.finish(Color("#b8c878"))
 	for i in 4:
-		var cut := center + (Vector3((1.5-i)*.014,0,0) if is_tomato else Vector3(0,0,(1.5-i)*.006))
+		var cut := cutting_surface + (Vector3((1.5-i)*.014,0,0) if is_tomato else Vector3(0,0,(1.5-i)*.006))
 		await cut_at(knife,cut,0.0 if is_tomato else PI/2)
 		var piece := FoodProps.group(toppings,Vector3.ZERO)
 		piece.global_position = cut
@@ -368,7 +327,7 @@ func prepare_frank(board: Node3D, knife: Node3D) -> void:
 	await move_food(frank,board,Vector3(0,.026,-.012))
 	var top := frank.to_global(Vector3(0,.035,.01))
 	await visit(top+Vector3(.10,.18,.22),top,48.)
-	await cut_at(knife,top+Vector3.RIGHT*.067,PI/2)
+	await cut_at(knife,frank.to_global(Vector3(.067,.035,.005)),PI/2)
 	var peel := create_tween().set_parallel()
 	peel.tween_property(sleeve,"position",sleeve.position+Vector3(-.14,.045,0),.85)
 	peel.tween_property(sleeve,"scale:x",.30,.85)
@@ -386,7 +345,7 @@ func prepare_frank(board: Node3D, knife: Node3D) -> void:
 
 func plate() -> void:
 	var tray: Node3D = picked.ServingTray.node
-	await move_food(toppings,bread,Vector3(0,.052,0))
+	await move_food(toppings,bread,Vector3(0,.048,0))
 	await move_food(bread,tray,Vector3(0,.032,-.085))
 
 func serving_vessel() -> Dictionary:
