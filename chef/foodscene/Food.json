@@ -3278,7 +3278,7 @@
     "Name": "پیتزای کالباس",
     "ScriptPath": "foodscene/mortadella_pizza/MortadellaPizza.gd",
     "category": "پیتزا",
-    "version": 16,
+    "version": 17,
     "needToUpdate": false,
     "assets": {
       "materials": [
@@ -3360,6 +3360,7 @@
         "foodscene/mortadella_pizza/sound/add_meat.wav.bak20261212_2106",
         "foodscene/mortadella_pizza/sound/cut_meat.wav",
         "foodscene/mortadella_pizza/sound/cut_meat.wav.bak20261212_2106",
+        "foodscene/mortadella_pizza/sound/finished.mp3",
         "foodscene/mortadella_pizza/sound/order.mp3",
         "foodscene/mortadella_pizza/sound/welcome.wav",
         "foodscene/mortadella_pizza/sound/welcome.wav.bak20261212_2106",
@@ -3564,14 +3565,14 @@
         "ec2a819a4895d11d5e46fabaad00ae180931f3f9b139a58d246427ca6d8a52f2"
       ],
       "foodscene/mortadella_pizza/MortadellaPizza.gd": [
-        52,
-        "66887b59c28ab87e17365b855254b1b7d97b32bbb40374ad4df947513c23b7e7",
-        "d51de9d90adfc65ed779482553d89a6f1d6b7e224646eacf4bc9d231182ccfa1"
+        288,
+        "fa40a38c71e21a3a622945ebcf2f21efc5f7db89c146639dcc444a01527c0200",
+        "7232a0829b81fddab4209b1c289b178b6a6b0ae419a56dc6b04f21877360eb13"
       ],
       "foodscene/mortadella_pizza/mortadella_pizza-plan.txt": [
-        9454,
-        "56c4d3d1db206eede2744a38b398d6452e73f7ec2cfff6aa837c4a2b2cf1d3f6",
-        "9f74275b287da2ce92f979cf20c98a55a6d1a3abd6b32ecb157022c2c2f86bdb"
+        9902,
+        "73444047a631d9c530ce2aa9c6c19b91ef36215a7ed2203e7ba59e32f46fa4e5",
+        "e322a0d1c737b56b610ea1704762587d7d71ad7128cbc45e39b9d2a85747e0a7"
       ],
       "foodscene/mortadella_pizza/sound/Mortadella.wav": [
         201174,
@@ -3596,6 +3597,10 @@
       "foodscene/mortadella_pizza/sound/cut_meat.wav.bak20261212_2106": [
         237390,
         "9cd8576e6058971beb77cf11b113b1065ad05522698e7b51552a5f36973b8dcb"
+      ],
+      "foodscene/mortadella_pizza/sound/finished.mp3": [
+        123934,
+        "10652793211cd747dd91dde0a8ebc97c16154a655508f7c9453f05c0e6dd4668"
       ],
       "foodscene/mortadella_pizza/sound/order.mp3": [
         34848,
@@ -3695,7 +3700,7 @@
     "Name": "پیتزای سوسیس",
     "ScriptPath": "foodscene/sausage_pizza/SausagePizza.gd",
     "category": "پیتزا",
-    "version": 16,
+    "version": 18,
     "needToUpdate": false,
     "assets": {
       "materials": [
@@ -3771,10 +3776,31 @@
         "foodscene/margherita/sound/welcome.wav",
         "foodscene/sausage_pizza/SausagePizza.gd",
         "foodscene/sausage_pizza/sausage_pizza-plan.txt",
+        "foodscene/sausage_pizza/sound/Mozzarella.mp3",
+        "foodscene/sausage_pizza/sound/PizzaSauce.mp3",
+        "foodscene/sausage_pizza/sound/Sausage.mp3",
         "foodscene/sausage_pizza/sound/Sausage.wav",
+        "foodscene/sausage_pizza/sound/TableKnife.mp3",
+        "foodscene/sausage_pizza/sound/add_meat.mp3",
         "foodscene/sausage_pizza/sound/add_meat.wav",
+        "foodscene/sausage_pizza/sound/bake.mp3",
+        "foodscene/sausage_pizza/sound/cheese.mp3",
+        "foodscene/sausage_pizza/sound/cut_meat.mp3",
         "foodscene/sausage_pizza/sound/cut_meat.wav",
+        "foodscene/sausage_pizza/sound/deliver.mp3",
+        "foodscene/sausage_pizza/sound/dispatch.mp3",
+        "foodscene/sausage_pizza/sound/drawer_open.mp3",
+        "foodscene/sausage_pizza/sound/finished.mp3",
+        "foodscene/sausage_pizza/sound/get_box.mp3",
+        "foodscene/sausage_pizza/sound/open.mp3",
+        "foodscene/sausage_pizza/sound/open_table.mp3",
         "foodscene/sausage_pizza/sound/order.mp3",
+        "foodscene/sausage_pizza/sound/pack.mp3",
+        "foodscene/sausage_pizza/sound/sauce.mp3",
+        "foodscene/sausage_pizza/sound/serve.mp3",
+        "foodscene/sausage_pizza/sound/shape.mp3",
+        "foodscene/sausage_pizza/sound/slice.mp3",
+        "foodscene/sausage_pizza/sound/welcome.mp3",
         "foodscene/sausage_pizza/sound/welcome.wav",
         "foodscene/shared/CounterFoodProps.gd",
         "foodscene/shared/RecipeFlow.gd",
@@ -3977,30 +4003,114 @@
         "ec2a819a4895d11d5e46fabaad00ae180931f3f9b139a58d246427ca6d8a52f2"
       ],
       "foodscene/sausage_pizza/SausagePizza.gd": [
-        52,
-        "66887b59c28ab87e17365b855254b1b7d97b32bbb40374ad4df947513c23b7e7",
-        "d51de9d90adfc65ed779482553d89a6f1d6b7e224646eacf4bc9d231182ccfa1"
+        379,
+        "c21e329e8f32665737192e57585fd7f1405be0f2dd6d7349992f76d64388b28c",
+        "7e9dd80b6233916729d370ab611fe9b8ebec08588305ed13b53653b591326079"
       ],
       "foodscene/sausage_pizza/sausage_pizza-plan.txt": [
-        9390,
-        "adf1ab534d586a277e94cf80e35817193e50dd3932e71cc2043cd7b778f977c8",
-        "021cb97a5643a519843083c6ac4424098595891f080745408117556421405b06"
+        15394,
+        "6121293cec43d41a4330a12fc7d4cf1119b362990661ceec83337f1ff3a6a22a",
+        "270f78c363e8b200768758b0692303e7caa9ecbc8aba5f924c3e3a70b76674c7"
+      ],
+      "foodscene/sausage_pizza/sound/Mozzarella.mp3": [
+        42224,
+        "71513d08e1ce33455e1d6e0ffb6d074e5bf1dcd02af490be11ec282f18d4e5e2"
+      ],
+      "foodscene/sausage_pizza/sound/PizzaSauce.mp3": [
+        47883,
+        "3c3dcd538a52ed07f1c648b02c81eb46dc6aec70dda01f827fb0bda3f4e3fae2"
+      ],
+      "foodscene/sausage_pizza/sound/Sausage.mp3": [
+        36798,
+        "a82c6813713d54a97d308868d7228176da848f8dc5c44bc6eef6d9ae382a7e92"
       ],
       "foodscene/sausage_pizza/sound/Sausage.wav": [
         268494,
         "acb4a56b75ba019495fda5f74f7b64a47fbcfe9ca6ce7e46908b2b7f4cfa053d"
       ],
+      "foodscene/sausage_pizza/sound/TableKnife.mp3": [
+        44726,
+        "9c75053dad80c38d243ac1fba4782dfb88b321ed605abb1ff6d3dcb94a779c50"
+      ],
+      "foodscene/sausage_pizza/sound/add_meat.mp3": [
+        37159,
+        "43a0101b92eb24517b0e9597ac0e54d757db3f49015bbd202faf106d024fe9f8"
+      ],
       "foodscene/sausage_pizza/sound/add_meat.wav": [
         221262,
         "f55416a74ed26dad418a0c967f7eb57bc1dd1bfad2cb67328bdd68e9ed71b03d"
+      ],
+      "foodscene/sausage_pizza/sound/bake.mp3": [
+        102759,
+        "b2d84354fddd686fdd82919d3f34a840a5fd3bb5c6cfdf8eb549ba8a05717e1d"
+      ],
+      "foodscene/sausage_pizza/sound/cheese.mp3": [
+        37736,
+        "22531a61b36fb9647b014f3e8e763ab2f627e8f3eb0380e22225beedda207c90"
+      ],
+      "foodscene/sausage_pizza/sound/cut_meat.mp3": [
+        74982,
+        "a95293189e2e99ef95b682bdf1576f847e7e122816b78117fee8d91d1bb05873"
       ],
       "foodscene/sausage_pizza/sound/cut_meat.wav": [
         232782,
         "3585a850a70419ac5270c56b96c9005634f2cb6de54cfac0c9985fd8f9a0ca15"
       ],
+      "foodscene/sausage_pizza/sound/deliver.mp3": [
+        45346,
+        "88cfdba61db1c905038598460deb17cdb23ed6457c78fc545bf321b62a8e8acc"
+      ],
+      "foodscene/sausage_pizza/sound/dispatch.mp3": [
+        96377,
+        "58d1aa66c13fca94d263e816e85aa24e4f84cfedb88584d2f77b8f93f9b50027"
+      ],
+      "foodscene/sausage_pizza/sound/drawer_open.mp3": [
+        50252,
+        "df4b355af1ba306f740e5cf23c90a5cbd601e5db392c8c17da7ddd8c23ca4939"
+      ],
+      "foodscene/sausage_pizza/sound/finished.mp3": [
+        131457,
+        "27149ee3a24cec4f4f4c00d2029460c91d5500f081a0ccc6d31f6fa356bc14c7"
+      ],
+      "foodscene/sausage_pizza/sound/get_box.mp3": [
+        100362,
+        "232111ee2d2b150cc3afc524f8f329ac0bd1b2803430df129c3b1c573e3cf122"
+      ],
+      "foodscene/sausage_pizza/sound/open.mp3": [
+        29879,
+        "1b29796b9d0b80cdaaaa3561d996d5c9e12ee75a50218358393af21070fd5da5"
+      ],
+      "foodscene/sausage_pizza/sound/open_table.mp3": [
+        53804,
+        "b38454260091dd3ed5eb9d57a6d1c7a34c8062b00a48ef1971ae0ade12300a17"
+      ],
       "foodscene/sausage_pizza/sound/order.mp3": [
         34128,
         "8a04ac48ce166b5f0ee77e0f2272c67e98ae5ef38701a31edaf66a8e8e109a54"
+      ],
+      "foodscene/sausage_pizza/sound/pack.mp3": [
+        83749,
+        "ec114ed66124d59e8e40509d6c7a65371414a23346de9858c03f17a7d5dd1954"
+      ],
+      "foodscene/sausage_pizza/sound/sauce.mp3": [
+        49056,
+        "3a7d26449f7a057cbbafc3929a39ae4e2e215679999aff3f8d8dc3fd8a6a03d4"
+      ],
+      "foodscene/sausage_pizza/sound/serve.mp3": [
+        61525,
+        "cf2adce32085483b1c1da8990e68d4c4cb4c3b2d6bc27faf09423a37d6269585"
+      ],
+      "foodscene/sausage_pizza/sound/shape.mp3": [
+        55945,
+        "a4109d7ce9681c908694d0cfc16e884c44a2de372af0ca81dde7587cf952c5ee"
+      ],
+      "foodscene/sausage_pizza/sound/slice.mp3": [
+        85964,
+        "f6892a263dae79b88d3e8dceaf35f01f0e45dd8c524687556a584227b5907577"
+      ],
+      "foodscene/sausage_pizza/sound/welcome.mp3": [
+        92345,
+        "9336a260896a727f6cbe03eb5d42acafbe7d5898aafd50b61832190fa1a36775"
       ],
       "foodscene/sausage_pizza/sound/welcome.wav": [
         368718,
@@ -4092,7 +4202,7 @@
     "Name": "پیتزای رست‌بیف",
     "ScriptPath": "foodscene/roastbeef_pizza/RoastbeefPizza.gd",
     "category": "پیتزا",
-    "version": 16,
+    "version": 19,
     "needToUpdate": false,
     "assets": {
       "materials": [
@@ -4165,9 +4275,26 @@
         "foodscene/margherita/sound/welcome.wav",
         "foodscene/roastbeef_pizza/RoastbeefPizza.gd",
         "foodscene/roastbeef_pizza/roastbeef_pizza-plan.txt",
+        "foodscene/roastbeef_pizza/sound/Mozzarella.mp3",
+        "foodscene/roastbeef_pizza/sound/PizzaSauce.mp3",
+        "foodscene/roastbeef_pizza/sound/RoastBeef.mp3",
         "foodscene/roastbeef_pizza/sound/RoastBeef.wav",
+        "foodscene/roastbeef_pizza/sound/TableKnife.mp3",
+        "foodscene/roastbeef_pizza/sound/add_meat.mp3",
         "foodscene/roastbeef_pizza/sound/add_meat.wav",
+        "foodscene/roastbeef_pizza/sound/bake.mp3",
+        "foodscene/roastbeef_pizza/sound/cheese.mp3",
+        "foodscene/roastbeef_pizza/sound/deliver.mp3",
+        "foodscene/roastbeef_pizza/sound/drawer_open.mp3",
+        "foodscene/roastbeef_pizza/sound/finished.mp3",
+        "foodscene/roastbeef_pizza/sound/open.mp3",
+        "foodscene/roastbeef_pizza/sound/open_table.mp3",
         "foodscene/roastbeef_pizza/sound/order.mp3",
+        "foodscene/roastbeef_pizza/sound/pack.mp3",
+        "foodscene/roastbeef_pizza/sound/sauce.mp3",
+        "foodscene/roastbeef_pizza/sound/serve.mp3",
+        "foodscene/roastbeef_pizza/sound/shape.mp3",
+        "foodscene/roastbeef_pizza/sound/welcome.mp3",
         "foodscene/roastbeef_pizza/sound/welcome.wav",
         "foodscene/shared/CounterFoodProps.gd",
         "foodscene/shared/RecipeFlow.gd",
@@ -4365,26 +4492,94 @@
         "ec2a819a4895d11d5e46fabaad00ae180931f3f9b139a58d246427ca6d8a52f2"
       ],
       "foodscene/roastbeef_pizza/RoastbeefPizza.gd": [
-        52,
-        "66887b59c28ab87e17365b855254b1b7d97b32bbb40374ad4df947513c23b7e7",
-        "d51de9d90adfc65ed779482553d89a6f1d6b7e224646eacf4bc9d231182ccfa1"
+        1117,
+        "ecb22c2a57f672ac1ba4c5b8a31743f070ef98b811e376aecae1e0174434790a",
+        "bb6dc805f9281f6d51e42614f26b95a6a44bf943847163f986dbaf65c8769374"
       ],
       "foodscene/roastbeef_pizza/roastbeef_pizza-plan.txt": [
-        8442,
-        "3817b8c31d44a043a1e94aba7fce11cd7fbf33a8085fa53a6259669d11d60330",
-        "a32bb595b21021b348999c7e7b04329aed9178b6657e915ddff6abf4a8ebaade"
+        13306,
+        "a4d0c1caf1f3fefce5036885f78f886ae185d8ad939fcfffb9ba78c7df37d1a5",
+        "57ece5511c4f1b4485d7b1b5f2ac423971bb7834b8abf7dbad3f2182f5a1d90b"
+      ],
+      "foodscene/roastbeef_pizza/sound/Mozzarella.mp3": [
+        39926,
+        "58db57df6d3a41cb2f5029ce4bed05f9adcb4a781d36e05126fefe9282b11001"
+      ],
+      "foodscene/roastbeef_pizza/sound/PizzaSauce.mp3": [
+        47804,
+        "c19bf9e85127aff9818ef004fd40e5470451ae6e29aee70d281a5df10e434f8d"
+      ],
+      "foodscene/roastbeef_pizza/sound/RoastBeef.mp3": [
+        33245,
+        "a1c380689209bffa34bd44a794ca53bd66a127986870a7b1c1ecb909b656fc2d"
       ],
       "foodscene/roastbeef_pizza/sound/RoastBeef.wav": [
         294990,
         "8c9e1454751b90dc7bb2daeb6258086aedadef583186e5ecaf89e55d6d8dfeaf"
       ],
+      "foodscene/roastbeef_pizza/sound/TableKnife.mp3": [
+        42931,
+        "e9647c789a4ee64a6976a950ffb46c80908371dcaf89cfabd852f8fc3bf26ac5"
+      ],
+      "foodscene/roastbeef_pizza/sound/add_meat.mp3": [
+        34970,
+        "588cc873de145e664646a7800372f777348f6be72f72939cf6141463c05f58e0"
+      ],
       "foodscene/roastbeef_pizza/sound/add_meat.wav": [
         217806,
         "42ee4a7c72ee4a724f6dfd7e26395c267b37c643a28d333953853fd9ac43560c"
       ],
+      "foodscene/roastbeef_pizza/sound/bake.mp3": [
+        91733,
+        "327c068a2df6ec5c27c25e970ac86f817c02258f473477cd0d65c8386ff57ddd"
+      ],
+      "foodscene/roastbeef_pizza/sound/cheese.mp3": [
+        33483,
+        "0e36682dedddfc3000b6c2661ccd090d7be5efec65479021669d0a136f16f57f"
+      ],
+      "foodscene/roastbeef_pizza/sound/deliver.mp3": [
+        43838,
+        "53956c210d49e0391a1cf0d26f0f9f97fe21179ce64fe30682df075ae3b5cb50"
+      ],
+      "foodscene/roastbeef_pizza/sound/drawer_open.mp3": [
+        46914,
+        "ea06535dbe34da319b322b6bb5e6ca5b341571d2fe1b0edf904a7719a8103597"
+      ],
+      "foodscene/roastbeef_pizza/sound/finished.mp3": [
+        90751,
+        "ae487b8533c1dcf808091193faf41bd2bb61e036e1fe7d10856c2f117cb838d5"
+      ],
+      "foodscene/roastbeef_pizza/sound/open.mp3": [
+        25737,
+        "bae2e19409e6def20b0c5f05dc06c0a053ef39bbc363afbefb4f8cc2b85ee5ab"
+      ],
+      "foodscene/roastbeef_pizza/sound/open_table.mp3": [
+        44911,
+        "e32f4ab43a8a72b5a8bc3c32bd3dfe81e698a348367416204e890672677dbfdb"
+      ],
       "foodscene/roastbeef_pizza/sound/order.mp3": [
         34704,
         "60b81bf1a3f1711429e9ab1f44c724cdc1ba98922af4e6b29fdf1d655f8c616e"
+      ],
+      "foodscene/roastbeef_pizza/sound/pack.mp3": [
+        78240,
+        "9c1af6824b6fac90621b82a27b25e43313759b0b346257ff9e6651e36fbe5c9f"
+      ],
+      "foodscene/roastbeef_pizza/sound/sauce.mp3": [
+        46135,
+        "2be689827d1dd59cdc7e5043bddbdc78f2591dc1480861c7f88917ef632d94da"
+      ],
+      "foodscene/roastbeef_pizza/sound/serve.mp3": [
+        52835,
+        "c8b76b64ee035d8d3b928272927de25f8ab5f4c612afd659bf43f71a31f76aa7"
+      ],
+      "foodscene/roastbeef_pizza/sound/shape.mp3": [
+        49190,
+        "84651ad6ac9409715810542062cef3aa83fc6da616f5a72cd3294e8f885d5158"
+      ],
+      "foodscene/roastbeef_pizza/sound/welcome.mp3": [
+        94716,
+        "ace04fde03bb3d97005361a123bcd3e2c5a4f9d3f8afa3accda98665d022e548"
       ],
       "foodscene/roastbeef_pizza/sound/welcome.wav": [
         379086,
