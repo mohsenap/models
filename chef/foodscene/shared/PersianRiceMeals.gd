@@ -100,6 +100,7 @@ func cook(action_id: String) -> void:
 			await time_card(spout,"دم کردن زعفران • ۱۰ دقیقه")
 			await return_item("RiceCup")
 		"braise","simmer":
+			frying_active = false
 			var tint := Color("#af4923") if chicken_meal else Color("#38532c")
 			broth = surface_disc(pan,Vector3.UP*.036,.095,.006,tint)
 			await stream_between(pan.global_position+Vector3.UP*.25,broth.global_position,Color("#b4d7db"),.6)
@@ -140,6 +141,7 @@ func cook(action_id: String) -> void:
 			await move_item("SautePan",BURNER,"اجاق")
 			await flame(true)
 			await sprinkle("Oil",small,Color("#d2ab49"))
+			frying_active = true
 			berries = prop("زرشک").get_node("Contents")
 			await tip("زرشک",small)
 			await time_card(small.global_position+Vector3.UP*.1,"تفت کوتاه زرشک • حرارت کم")

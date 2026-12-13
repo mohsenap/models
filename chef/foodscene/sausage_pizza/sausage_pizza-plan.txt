@@ -12,9 +12,9 @@
       "Step": 2,
       "Action": "collect",
       "Item": "Sausage",
-      "Title": "برداشت سوسیس",
-      "Prompt": "سوسیس را از یخچال بردار.",
-      "Review": "اقلام این برداشت (Sausage یک تکه سوسیس یخچال) را از جای خود بردار، به محل آماده‌سازی ببر و قرار گرفتن هر قلم روی سطح کار را بررسی کن."
+      "Title": "برداشت دو سوسیس",
+      "Prompt": "دو عدد سوسیس را از یخچال بردار.",
+      "Review": "اقلام این برداشت (Sausage دو عدد سوسیس یخچال) را از جای خود بردار، به محل آماده‌سازی ببر و قرار گرفتن هر قلم روی سطح کار را بررسی کن."
     },
     {
       "Step": 3,
@@ -62,13 +62,13 @@
       "Step": 9,
       "Action": "cut_meat",
       "Title": "برش سوسیس",
-      "Prompt": "سوسیس را با چاقوی آشپزخانه روی تختهٔ میز کنار تنور ورقه کن."
+      "Prompt": "هر دو سوسیس را با چاقوی آشپزخانه روی تختهٔ میز کنار تنور ورقه کن."
     },
     {
       "Step": 10,
       "Action": "add_meat",
       "Title": "چیدن سوسیس",
-      "Prompt": "تکه‌های سوسیس را روی پنیر پخش کن."
+      "Prompt": "تمام حلقه‌های هر دو سوسیس را روی پنیر پخش کن."
     },
     {
       "Step": 11,
@@ -136,9 +136,9 @@
       "Amount": "بطری سس کچاپ"
     },
     "Sausage": {
-      "Units": 1,
+      "Units": 2,
       "Source": "یخچال",
-      "Amount": "یک تکه سوسیس"
+      "Amount": "دو عدد سوسیس"
     }
   },
   "Voices": {
@@ -166,7 +166,7 @@
         "Source": "ElevenLabs_2026-12-13T03_36_48_Meisam - Multilingual Persian_pvc_s50_sim75_v4.mp3"
       },
       "res://Audio/Sausage/Sausage.mp3": {
-        "Text": "[playful] سوسیس رو بردار و بیار روی میز کار. 🙂",
+        "Text": "[playful] دو تا سوسیس رو بردار و بیار روی میز کار. 🙂",
         "Notes": "Split from the supplied combined ElevenLabs MP3.",
         "Source": "ElevenLabs_2026-12-13T03_36_48_Meisam - Multilingual Persian_pvc_s50_sim75_v4.mp3"
       },
@@ -201,12 +201,12 @@
         "Source": "ElevenLabs_2026-12-13T03_36_48_Meisam - Multilingual Persian_pvc_s50_sim75_v4.mp3"
       },
       "res://Audio/Sausage/cut_meat.mp3": {
-        "Text": "[focused] سوسیس را با چاقوی آشپزخانه روی تختهٔ میز کنار تنور ورقه کن. 👀",
+        "Text": "[focused] هر دو سوسیس را با چاقوی آشپزخانه روی تختهٔ میز کنار تنور ورقه کن. 👀",
         "Notes": "Split from the supplied combined ElevenLabs MP3.",
         "Source": "ElevenLabs_2026-12-13T03_36_48_Meisam - Multilingual Persian_pvc_s50_sim75_v4.mp3"
       },
       "res://Audio/Sausage/add_meat.mp3": {
-        "Text": "[focused] تکه‌های سوسیس را روی پنیر پخش کن. 👀",
+        "Text": "[focused] تمام حلقه‌های هر دو سوسیس را روی پنیر پخش کن. 👀",
         "Notes": "Split from the supplied combined ElevenLabs MP3.",
         "Source": "ElevenLabs_2026-12-13T03_36_48_Meisam - Multilingual Persian_pvc_s50_sim75_v4.mp3"
       },

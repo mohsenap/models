@@ -63,6 +63,7 @@ func season(kind: String, point: Vector3, tilt: float) -> void:
 		stream.global_basis = Basis(Quaternion(Vector3.UP,end.direction_to(mouth)))
 		var pool := surface_disc(vessel,bottom,.115 if pot_oil else .094,.0015,Color("#edc448"))
 		pool.scale = Vector3(.06,1,.06)
+		if not pot_oil: frying_active = service.burner.visible
 		await slide(pool,"scale",Vector3.ONE,.85)
 		stream.queue_free()
 	else:
@@ -136,6 +137,7 @@ func flame(on: bool) -> void:
 	game_audio.effect("burner" if on else "click")
 	await slide(service.dial,"rotation:z",1.15 if on else 0.,.35)
 	service.burner.visible = on
+	if not on: frying_active = false
 
 func cook(action_id: String) -> void:
 	var pan: Node3D = picked.FryingPan.node
@@ -173,13 +175,11 @@ func cook(action_id: String) -> void:
 			await move_item("FryingPan",BURNER-Vector3(.096,0,0),"اجاق")
 			await season("Oil",BURNER,-1.95)
 			await move_food(onion,pan,Vector3(-.096,.027,0))
-			game_audio.effect("sizzle")
 		"brown":
 			await move_item("GroundBeef",BURNER+Vector3.UP*.14,"بالای تابه")
 			await slide(picked.GroundBeef.node,"rotation:z",1.6,.4)
 			picked.GroundBeef.node.hide()
 			sauce = inventory.model("Prepared/MeatSauce",pan,Vector3(-.096,.031,0))
-			game_audio.effect("sizzle")
 			for i in 4:
 				await slide(pan,"rotation:x",.10 if i%2==0 else -.10,.18)
 			await slide(pan,"rotation:x",0.,.16)

@@ -398,6 +398,9 @@ func slice_meat() -> void:
 		await slide(knife,"global_position",bottom,.17)
 		await slide(knife,"global_position",bottom+Vector3.UP*(2.*radius+.024),.12)
 		var spot := Vector3((i%4-1.5)*.064,.006,(-1. if i<8 else 1.)*(.06+.05*(floori(i/4.)%2)))
+		if meat_kind == "Sausage":
+			var side := -1.0 if i < 12 else 1.0
+			spot = Vector3((i % 6 - 2.5) * .042, .006, .022 + side * (.063 + .041 * (floori(i / 6.0) % 2)))
 		var lay := create_tween().set_parallel().set_trans(Tween.TRANS_SINE)
 		lay.tween_property(piece,"position",spot,.18)
 		lay.tween_property(piece,"rotation:z",PI/2,.18)

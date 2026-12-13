@@ -3,6 +3,9 @@ extends Node3D
 const AudioDirector = preload("res://Scripts/GameAudio.gd")
 @onready var game_audio: AudioDirector = get_node("/root/GameAudio")
 
+var frying_active := false
+var frying_player: AudioStreamPlayer
+
 signal checkpoint(index: int)
 signal served
 
@@ -268,7 +271,32 @@ func can_interact() -> bool:
 	var point := interaction_point()
 	return camera.global_position.distance_to(point) <= REACH and camera.is_position_in_frustum(point)
 
+func update_frying_audio(delta: float) -> void:
+	if game_audio.replaying:
+		if frying_player:
+			frying_player.stop()
+		return
+	if frying_active and not frying_player:
+		# Keep the loop local to this recipe so leaving the kitchen stops it.
+		var sound := preload("res://Audio/Shared/Effects/sizzle.wav").duplicate() as AudioStreamWAV
+		sound.loop_end = roundi(sound.get_length() * sound.mix_rate)
+		sound.loop_mode = AudioStreamWAV.LOOP_FORWARD
+		frying_player = AudioStreamPlayer.new()
+		frying_player.stream = sound
+		add_child(frying_player)
+	if not frying_player:
+		return
+	if frying_active and not frying_player.playing:
+		frying_player.volume_db = -50.0
+		frying_player.play()
+	if frying_player.playing:
+		var level := -25.0 if game_audio.voice.playing else -17.0
+		frying_player.volume_db = move_toward(frying_player.volume_db, level if frying_active else -50.0, delta * 120.0)
+		if not frying_active and frying_player.volume_db <= -50.0:
+			frying_player.stop()
+
 func _process(delta: float) -> void:
+	update_frying_audio(delta)
 	var guiding: bool = not busy and not details.visible and step < steps.size() and steps[step].Action != "collect"
 	target_arrow.visible = guiding
 	edge_arrow.hide()

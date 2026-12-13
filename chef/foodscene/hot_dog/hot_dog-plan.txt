@@ -3,154 +3,205 @@
     {
       "Step": 1,
       "Action": "collect",
-      "Title": "برداشت نان باگت",
-      "Prompt": "نان باگت را برای آماده‌سازی بردار.",
-      "Item": "Baguette",
-      "Review": "اقلام این برداشت (Baguette یک عدد جعبه نان) را از جای خود بردار، به محل آماده‌سازی ببر و قرار گرفتن هر قلم روی سطح کار را بررسی کن."
+      "Item": "Potato",
+      "Title": "برداشت سه تا سیب‌زمینی",
+      "Prompt": "سه تا سیب‌زمینی رو بردار.",
+      "Review": "سه تا سیب‌زمینی رو بردار."
     },
     {
       "Step": 2,
       "Action": "collect",
-      "Title": "برداشت خیارشور",
-      "Prompt": "خیارشور را برای آماده‌سازی بردار.",
-      "Item": "DillPickle",
-      "Review": "اقلام این برداشت (DillPickle یک عدد یخچال) را از جای خود بردار، به محل آماده‌سازی ببر و قرار گرفتن هر قلم روی سطح کار را بررسی کن."
+      "Item": "Salt",
+      "Title": "برداشت نمک",
+      "Prompt": "نمک رو بردار.",
+      "Review": "نمک رو بردار."
     },
     {
       "Step": 3,
       "Action": "collect",
-      "Title": "برداشت گوجه",
-      "Prompt": "گوجه را برای آماده‌سازی بردار.",
-      "Item": "Tomatoes",
-      "Review": "اقلام این برداشت (Tomatoes یک عدد یخچال) را از جای خود بردار، به محل آماده‌سازی ببر و قرار گرفتن هر قلم روی سطح کار را بررسی کن."
+      "Item": "CuttingBoard",
+      "Title": "برداشت تخته برش",
+      "Prompt": "تخته برش رو بردار.",
+      "Review": "تخته برش رو بردار."
     },
     {
       "Step": 4,
       "Action": "collect",
-      "Title": "برداشت سوسیس هات داگ",
-      "Prompt": "سوسیس هات داگ را برای آماده‌سازی بردار.",
-      "Item": "BeefFrank",
-      "Review": "اقلام این برداشت (BeefFrank یک عدد یخچال) را از جای خود بردار، به محل آماده‌سازی ببر و قرار گرفتن هر قلم روی سطح کار را بررسی کن."
+      "Item": "TableKnife",
+      "Title": "برداشت چاقوی آشپزخونه",
+      "Prompt": "چاقوی آشپزخونه رو بردار.",
+      "Review": "چاقوی آشپزخونه رو بردار."
     },
     {
       "Step": 5,
       "Action": "collect",
-      "Title": "برداشت تخته برش",
-      "Prompt": "تخته برش را برای آماده‌سازی بردار.",
-      "Item": "CuttingBoard",
-      "Review": "اقلام این برداشت (CuttingBoard) را از جای خود بردار، به محل آماده‌سازی ببر و قرار گرفتن هر قلم روی سطح کار را بررسی کن."
+      "Item": "FryerSkimmer",
+      "Title": "برداشت کفگیر سوراخ‌دار",
+      "Prompt": "کفگیر سوراخ‌دار رو بردار.",
+      "Review": "کفگیر سوراخ‌دار رو بردار."
     },
     {
       "Step": 6,
       "Action": "collect",
-      "Title": "برداشت چاقو",
-      "Prompt": "چاقو را برای آماده‌سازی بردار.",
-      "Item": "TableKnife",
-      "Review": "اقلام این برداشت (TableKnife) را از جای خود بردار، به محل آماده‌سازی ببر و قرار گرفتن هر قلم روی سطح کار را بررسی کن."
+      "Item": "ServingTray",
+      "Title": "برداشت سینی سرو",
+      "Prompt": "سینی سرو رو بردار.",
+      "Review": "سینی سرو رو بردار."
     },
     {
       "Step": 7,
       "Action": "collect",
-      "Title": "برداشت کفگیر سوراخ‌دار",
-      "Prompt": "کفگیر سوراخ‌دار بزرگ را از کشوی کفگیرها بردار.",
-      "Item": "FryerSkimmer",
-      "Review": "اقلام این برداشت (FryerSkimmer) را از جای خود بردار، به محل آماده‌سازی ببر و قرار گرفتن هر قلم روی سطح کار را بررسی کن."
+      "Item": "FriesCarton",
+      "Title": "برداشت پاکت سیب‌زمینی",
+      "Prompt": "پاکت سیب‌زمینی رو بردار.",
+      "Review": "پاکت سیب‌زمینی رو بردار."
     },
     {
       "Step": 8,
-      "Action": "collect",
-      "Title": "برداشت سینی سرو",
-      "Prompt": "سینی سرو را برای آماده‌سازی بردار.",
-      "Item": "ServingTray",
-      "Review": "اقلام این برداشت (ServingTray) را از جای خود بردار، به محل آماده‌سازی ببر و قرار گرفتن هر قلم روی سطح کار را بررسی کن."
+      "Action": "cut_fries",
+      "Title": "خلال کردن سیب‌زمینی",
+      "Prompt": "سه تا سیب‌زمینی رو خلال کن، بشور و خشک کن."
     },
     {
       "Step": 9,
-      "Action": "collect",
-      "Title": "برداشت انبر هات داگ",
-      "Prompt": "انبر را از کشوی کفگیرها بردار.",
-      "Item": "FryerTongs",
-      "Review": "اقلام این برداشت (FryerTongs) را از جای خود بردار، به محل آماده‌سازی ببر و قرار گرفتن هر قلم روی سطح کار را بررسی کن."
+      "Action": "blanch",
+      "Title": "سرخ کردن اولیه",
+      "Prompt": "خلال‌ها رو توی سرخ‌کن بریز، بعد با کفگیر بیرون بیار و بذار خنک بشن."
     },
     {
       "Step": 10,
-      "Action": "garnish",
-      "Title": "برش مخلفات و آماده‌سازی سوسیس",
-      "Prompt": "گوجه و خیارشور را با چاقو ورقه کن. روکش سوسیس را باز کن و بیرون بکش. سپس روی سوسیس چند برش مورب و کم‌عمق بزن."
+      "Action": "collect",
+      "Item": "Baguette",
+      "Title": "برداشت نان باگت",
+      "Prompt": "نان باگت رو بردار.",
+      "Review": "نان باگت رو بردار."
     },
     {
       "Step": 11,
-      "Action": "fry_frank",
-      "Title": "سرخ کردن هات داگ",
-      "Prompt": "هات داگ پخته را با انبر در بخش مخصوص سرخ‌کن بگذار. وقتی مغز آن داغ و روکش آن برشته شد، با انبر بردار و بالای روغن نگه دار تا روغن اضافه بچکد. سپس با انبر سوسیس را داخل نان بگذار."
+      "Action": "collect",
+      "Item": "DillPickle",
+      "Title": "برداشت شیشه خیارشور",
+      "Prompt": "شیشه خیارشور رو بردار.",
+      "Review": "شیشه خیارشور رو بردار."
     },
     {
       "Step": 12,
-      "Action": "plate",
-      "Title": "چیدن سینی",
-      "Prompt": "گوجه و خیارشور را داخل ساندویچ بگذار و ساندویچ را روی سینی قرار بده."
+      "Action": "collect",
+      "Item": "Tomatoes",
+      "Title": "برداشت گوجه فرنگی",
+      "Prompt": "گوجه فرنگی رو بردار.",
+      "Review": "گوجه فرنگی رو بردار."
     },
     {
       "Step": 13,
-      "Action": "soda",
-      "Title": "پر کردن لیوان نوشابه",
-      "Prompt": "یک لیوان تمیز از کنار دستگاه بردار، زیر نازل بگذار و از نوشابه پر کن. لیوان را روی سینی قرار بده."
+      "Action": "collect",
+      "Item": "BeefFrank",
+      "Title": "برداشت سوسیس هات داگ",
+      "Prompt": "سوسیس هات داگ رو بردار.",
+      "Review": "سوسیس هات داگ رو بردار."
     },
     {
+      "Step": 14,
       "Action": "collect",
-      "Item": "KetchupBottle",
-      "Title": "برداشت سس کچاپ",
-      "Prompt": "بطری سس کچاپ را از کابینت بردار و روی سینی بگذار.",
-      "Step": 14
+      "Item": "FryerTongs",
+      "Title": "برداشت انبر سرخ‌کن",
+      "Prompt": "انبر سرخ‌کن رو بردار.",
+      "Review": "انبر سرخ‌کن رو بردار."
     },
     {
-      "Action": "collect",
-      "Item": "FrenchBottle",
-      "Title": "برداشت سس فرانسوی",
-      "Prompt": "بطری سس فرانسوی را از کابینت بردار و روی سینی بگذار.",
-      "Step": 15
+      "Step": 15,
+      "Action": "garnish",
+      "Title": "برش مخلفات",
+      "Prompt": "دو خیارشور رو از طول خلال کن و گوجه رو نیم‌دایره ببر. روکش سوسیس رو جدا کن و چند برش مورب روی سوسیس بزن."
     },
     {
-      "Action": "collect",
-      "Item": "MustardBottle",
-      "Title": "برداشت سس خردل",
-      "Prompt": "بطری سس خردل را از کابینت بردار و روی سینی بگذار.",
-      "Step": 16
+      "Step": 16,
+      "Action": "fry_frank",
+      "Title": "سرخ کردن سوسیس",
+      "Prompt": "سوسیس رو با انبر توی سرخ‌کن بذار. وقتی سرخ شد، بذارش لای نان باگت."
     },
     {
       "Step": 17,
-      "Action": "bring_cart",
-      "Title": "آوردن چرخ سرو",
-      "Prompt": "آوردن چرخ سرو برای مهمان.",
-      "TableSeats": 2,
-      "Review": "چرخ را از محل توقف بیاور و کنار میز کار متوقف کن. ظرفیت میز مهمان: ۲ نفر."
+      "Action": "crisp",
+      "Title": "ترد کردن سیب‌زمینی",
+      "Prompt": "خلال‌ها رو دوباره سرخ کن تا طلایی بشن. کمی نمک بزن و توی پاکت بریز."
     },
     {
       "Step": 18,
-      "Action": "load_cart",
-      "Title": "گذاشتن سینی روی چرخ",
-      "Prompt": "گذاشتن سینی روی چرخ برای مهمان.",
-      "TableSeats": 2,
-      "Review": "سفارش آماده را از میز کار به طبقهٔ چرخ منتقل کن. ظرفیت میز مهمان: ۲ نفر."
+      "Action": "plate",
+      "Title": "چیدن سینی",
+      "Prompt": "گوجه و خیارشور رو لای نان بذار و ساندویچ رو کنار پاکت سیب‌زمینی بگذار."
     },
     {
       "Step": 19,
-      "Action": "push_cart",
-      "Title": "بردن چرخ به سالن",
-      "Prompt": "بردن چرخ به سالن برای مهمان.",
-      "TableSeats": 2,
-      "Review": "چرخ حامل سفارش را از درگاه عبور بده و کنار میز مهمان متوقف کن. ظرفیت میز مهمان: ۲ نفر."
+      "Action": "soda",
+      "Title": "پر کردن لیوان",
+      "Prompt": "لیوان رو زیر دستگاه بگیر، از نوشابه پر کن و روی سینی بذار."
     },
     {
       "Step": 20,
+      "Action": "collect",
+      "Item": "KetchupBottle",
+      "Title": "برداشت سس کچاپ",
+      "Prompt": "سس کچاپ رو بردار.",
+      "Review": "سس کچاپ رو بردار."
+    },
+    {
+      "Step": 21,
+      "Action": "collect",
+      "Item": "FrenchBottle",
+      "Title": "برداشت سس فرانسوی",
+      "Prompt": "سس فرانسوی رو بردار.",
+      "Review": "سس فرانسوی رو بردار."
+    },
+    {
+      "Step": 22,
+      "Action": "collect",
+      "Item": "MustardBottle",
+      "Title": "برداشت سس خردل",
+      "Prompt": "سس خردل رو بردار.",
+      "Review": "سس خردل رو بردار."
+    },
+    {
+      "Step": 23,
+      "Action": "bring_cart",
+      "Title": "آوردن چرخ",
+      "Prompt": "چرخ سرو رو کنار میز کار بیار.",
+      "TableSeats": 2
+    },
+    {
+      "Step": 24,
+      "Action": "load_cart",
+      "Title": "بارگیری",
+      "Prompt": "سینی رو روی چرخ سرو بذار.",
+      "TableSeats": 2
+    },
+    {
+      "Step": 25,
+      "Action": "push_cart",
+      "Title": "رفتن به سالن",
+      "Prompt": "چرخ رو تا کنار میز مهمان ببر.",
+      "TableSeats": 2
+    },
+    {
+      "Step": 26,
       "Action": "deliver_table",
-      "Title": "تحویل غذا و نوشابه",
-      "Prompt": "تحویل غذا و نوشابه برای مهمان.",
-      "TableSeats": 2,
-      "Review": "سفارش را از روی چرخ بردار و روی میز مهمان قرار بده. ظرفیت میز مهمان: ۲ نفر."
+      "Title": "تحویل سفارش",
+      "Prompt": "سینی غذا و نوشابه رو روی میز مهمان بذار.",
+      "TableSeats": 2
     }
   ],
   "Materials": {
+    "Potato": {
+      "Units": 3,
+      "Amount": "سه عدد",
+      "Source": "سبد سبزیجات"
+    },
+    "Salt": {
+      "Units": 1,
+      "Amount": "کمی",
+      "Source": "کابینت ادویه"
+    },
     "Baguette": {
       "Units": 1,
       "Amount": "یک عدد",
@@ -158,7 +209,7 @@
     },
     "DillPickle": {
       "Units": 1,
-      "Amount": "یک عدد",
+      "Amount": "دو عدد از یک شیشه",
       "Source": "یخچال"
     },
     "Tomatoes": {
@@ -188,7 +239,7 @@
     }
   },
   "Voices": {
-    "Policy": "Play the Persian welcome and one local sound/<Item>.wav instruction for each item in a pickup, in collection order.",
+    "Policy": "Play each item cue once at pickup focus and each action cue on step entry. Local MP3 filenames match cue names.",
     "Recordings": {
       "res://Audio/OrderCall/answer.mp3": {
         "Text": "[warm] سلام، آشپزخونه‌ست. چی میل دارید؟ ☎️",
@@ -204,18 +255,147 @@
         "Text": "[warm] با کمال میل! همین حالا سفارشتون رو آماده می‌کنم. ☎️",
         "Notes": "سرآشپز پشت تلفن؛ گرم و کوتاه، با مکثی طبیعی در پایان جمله.",
         "Source": "OrderCall.gd dialogue"
+      },
+      "user://foodscene/hot_dog/sound/welcome.mp3": {
+        "Text": "سلام سرآشپز! امروز هات داگ با سیب‌زمینی و نوشابه آماده می‌کنیم.",
+        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
+      },
+      "user://foodscene/hot_dog/sound/deliver.mp3": {
+        "Text": "وسایل رو روی میز کار بذار.",
+        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
+      },
+      "user://foodscene/hot_dog/sound/serve_sauces.mp3": {
+        "Text": "سه بطری سس رو روی سینی بچین.",
+        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
+      },
+      "user://foodscene/hot_dog/sound/finished.mp3": {
+        "Text": "آفرین سرآشپز! سفارش آماده شد.",
+        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
+      },
+      "user://foodscene/hot_dog/sound/open.mp3": {
+        "Text": "در رو باز کن.",
+        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
+      },
+      "user://foodscene/hot_dog/sound/drawer_open.mp3": {
+        "Text": "کشو رو باز کن.",
+        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
+      },
+      "user://foodscene/hot_dog/sound/Potato.mp3": {
+        "Text": "سه تا سیب‌زمینی رو بردار.",
+        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
+      },
+      "user://foodscene/hot_dog/sound/Salt.mp3": {
+        "Text": "نمک رو بردار.",
+        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
+      },
+      "user://foodscene/hot_dog/sound/CuttingBoard.mp3": {
+        "Text": "تخته برش رو بردار.",
+        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
+      },
+      "user://foodscene/hot_dog/sound/TableKnife.mp3": {
+        "Text": "چاقوی آشپزخونه رو بردار.",
+        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
+      },
+      "user://foodscene/hot_dog/sound/FryerSkimmer.mp3": {
+        "Text": "کفگیر سوراخ‌دار رو بردار.",
+        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
+      },
+      "user://foodscene/hot_dog/sound/ServingTray.mp3": {
+        "Text": "سینی سرو رو بردار.",
+        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
+      },
+      "user://foodscene/hot_dog/sound/FriesCarton.mp3": {
+        "Text": "پاکت سیب‌زمینی رو بردار.",
+        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
+      },
+      "user://foodscene/hot_dog/sound/cut_fries.mp3": {
+        "Text": "سه تا سیب‌زمینی رو خلال کن، بشور و خشک کن.",
+        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
+      },
+      "user://foodscene/hot_dog/sound/blanch.mp3": {
+        "Text": "خلال‌ها رو توی سرخ‌کن بریز، بعد با کفگیر بیرون بیار و بذار خنک بشن.",
+        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
+      },
+      "user://foodscene/hot_dog/sound/Baguette.mp3": {
+        "Text": "نان باگت رو بردار.",
+        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
+      },
+      "user://foodscene/hot_dog/sound/DillPickle.mp3": {
+        "Text": "شیشه خیارشور رو بردار.",
+        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
+      },
+      "user://foodscene/hot_dog/sound/Tomatoes.mp3": {
+        "Text": "گوجه فرنگی رو بردار.",
+        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
+      },
+      "user://foodscene/hot_dog/sound/BeefFrank.mp3": {
+        "Text": "سوسیس هات داگ رو بردار.",
+        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
+      },
+      "user://foodscene/hot_dog/sound/FryerTongs.mp3": {
+        "Text": "انبر سرخ‌کن رو بردار.",
+        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
+      },
+      "user://foodscene/hot_dog/sound/garnish.mp3": {
+        "Text": "دو خیارشور رو از طول خلال کن و گوجه رو نیم‌دایره ببر. روکش سوسیس رو جدا کن و چند برش مورب روی سوسیس بزن.",
+        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
+      },
+      "user://foodscene/hot_dog/sound/fry_frank.mp3": {
+        "Text": "سوسیس رو با انبر توی سرخ‌کن بذار. وقتی سرخ شد، بذارش لای نان باگت.",
+        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
+      },
+      "user://foodscene/hot_dog/sound/crisp.mp3": {
+        "Text": "خلال‌ها رو دوباره سرخ کن تا طلایی بشن. کمی نمک بزن و توی پاکت بریز.",
+        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
+      },
+      "user://foodscene/hot_dog/sound/plate.mp3": {
+        "Text": "گوجه و خیارشور رو لای نان بذار و ساندویچ رو کنار پاکت سیب‌زمینی بگذار.",
+        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
+      },
+      "user://foodscene/hot_dog/sound/soda.mp3": {
+        "Text": "لیوان رو زیر دستگاه بگیر، از نوشابه پر کن و روی سینی بذار.",
+        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
+      },
+      "user://foodscene/hot_dog/sound/KetchupBottle.mp3": {
+        "Text": "سس کچاپ رو بردار.",
+        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
+      },
+      "user://foodscene/hot_dog/sound/FrenchBottle.mp3": {
+        "Text": "سس فرانسوی رو بردار.",
+        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
+      },
+      "user://foodscene/hot_dog/sound/MustardBottle.mp3": {
+        "Text": "سس خردل رو بردار.",
+        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
+      },
+      "user://foodscene/hot_dog/sound/bring_cart.mp3": {
+        "Text": "چرخ سرو رو کنار میز کار بیار.",
+        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
+      },
+      "user://foodscene/hot_dog/sound/load_cart.mp3": {
+        "Text": "سینی رو روی چرخ سرو بذار.",
+        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
+      },
+      "user://foodscene/hot_dog/sound/push_cart.mp3": {
+        "Text": "چرخ رو تا کنار میز مهمان ببر.",
+        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
+      },
+      "user://foodscene/hot_dog/sound/deliver_table.mp3": {
+        "Text": "سینی غذا و نوشابه رو روی میز مهمان بذار.",
+        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
       }
     },
     "SharedVoiceManifest": "res://Scripts/Foods/shared/Shared_Voices_Manifest.txt"
   },
   "Description": {
     "RequiredPay": "free",
-    "Description": "هات داگ با نان باگت، خیارشور و گوجه، همراه سه بطری سس و نوشابه برای میز دونفره.",
+    "Description": "هات داگ با خیارشور خلالی و گوجهٔ نیم‌دایره، سیب‌زمینی، سه سس و نوشابه",
     "Tools": [
       "CuttingBoard",
       "TableKnife",
       "FryerSkimmer",
       "ServingTray",
+      "FriesCarton",
       "FryerTongs"
     ],
     "ReviewPolicy": "هر مرحله را به ترتیب فهرست بررسی کن. هنگام برداشت، واحد واقعی را از محل نگهداری تا سطح کار دنبال کن. پس از پایان حرکت و قرار گرفتن شیء در مقصد، مرحله را کامل کن. در زمان اجرای حرکت، ورودی تکراری نباید مرحله را جلو ببرد."

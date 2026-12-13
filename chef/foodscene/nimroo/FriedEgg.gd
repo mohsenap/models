@@ -87,6 +87,7 @@ func cook(action: String) -> void:
 			game_audio.effect("burner" if action == "ignite" else "click")
 			await slide(service.dial,"rotation:z",1.15 if action == "ignite" else 0.,.45)
 			service.burner.visible = action == "ignite"
+			if action == "extinguish": frying_active = false
 			await visit(BURNER + Vector3(-.32,.28,.18),BURNER,48.)
 			await get_tree().create_timer(.75).timeout
 		"heat_oil":
@@ -129,6 +130,7 @@ func cook(action: String) -> void:
 			add_child(stream)
 			stream.global_position = (spout + landing)*.5
 			game_audio.effect("pour")
+			frying_active = service.burner.visible
 			await slide(film,"scale",Vector3.ONE,1.2)
 			stream.queue_free()
 			await slide(bottle,"rotation:z",0.,.4)
@@ -165,7 +167,6 @@ func cook(action: String) -> void:
 			await slide(picked.Salt.node,"rotation:z",0.,.2)
 			await transfer(picked.Salt,picked.Salt.desk,"میز کار")
 		"fry":
-			game_audio.effect("sizzle")
 			var setting := create_tween().set_parallel().set_trans(Tween.TRANS_SINE).set_ease(Tween.EASE_OUT)
 			for egg in fried:
 				setting.tween_property(egg.node,"scale",Vector3.ONE,2.4)

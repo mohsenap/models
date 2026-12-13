@@ -3,266 +3,292 @@
     {
       "Step": 1,
       "Action": "collect",
-      "Title": "برداشت سیب‌زمینی",
-      "Prompt": "سیب‌زمینی را برای آماده‌سازی بردار.",
       "Item": "Potato",
-      "Review": "اقلام این برداشت (Potato سه عدد کوچک سبد سبزیجات) را از جای خود بردار، به محل آماده‌سازی ببر و قرار گرفتن هر قلم روی سطح کار را بررسی کن."
+      "Title": "برداشت سه تا سیب‌زمینی",
+      "Prompt": "سه تا سیب‌زمینی رو بردار.",
+      "Review": "سه تا سیب‌زمینی رو بردار."
     },
     {
       "Step": 2,
       "Action": "collect",
-      "Title": "برداشت نان باگت",
-      "Prompt": "نان باگت را برای آماده‌سازی بردار.",
-      "Item": "Baguette",
-      "Review": "اقلام این برداشت (Baguette یک عدد جعبه نان) را از جای خود بردار، به محل آماده‌سازی ببر و قرار گرفتن هر قلم روی سطح کار را بررسی کن."
+      "Item": "Salt",
+      "Title": "برداشت نمک",
+      "Prompt": "نمک رو بردار.",
+      "Review": "نمک رو بردار."
     },
     {
       "Step": 3,
       "Action": "collect",
-      "Title": "برداشت خیارشور",
-      "Prompt": "خیارشور را برای آماده‌سازی بردار.",
-      "Item": "DillPickle",
-      "Review": "اقلام این برداشت (DillPickle یک عدد یخچال) را از جای خود بردار، به محل آماده‌سازی ببر و قرار گرفتن هر قلم روی سطح کار را بررسی کن."
+      "Item": "CuttingBoard",
+      "Title": "برداشت تخته برش",
+      "Prompt": "تخته برش رو بردار.",
+      "Review": "تخته برش رو بردار."
     },
     {
       "Step": 4,
       "Action": "collect",
-      "Title": "برداشت گوجه",
-      "Prompt": "گوجه را برای آماده‌سازی بردار.",
-      "Item": "Tomatoes",
-      "Review": "اقلام این برداشت (Tomatoes یک عدد یخچال) را از جای خود بردار، به محل آماده‌سازی ببر و قرار گرفتن هر قلم روی سطح کار را بررسی کن."
+      "Item": "TableKnife",
+      "Title": "برداشت چاقوی آشپزخونه",
+      "Prompt": "چاقوی آشپزخونه رو بردار.",
+      "Review": "چاقوی آشپزخونه رو بردار."
     },
     {
       "Step": 5,
       "Action": "collect",
-      "Title": "برداشت نمک",
-      "Prompt": "نمک را برای آماده‌سازی بردار.",
-      "Item": "Salt",
-      "Review": "اقلام این برداشت (Salt به میزان لازم کابینت ادویه) را از جای خود بردار، به محل آماده‌سازی ببر و قرار گرفتن هر قلم روی سطح کار را بررسی کن."
+      "Item": "FryerSkimmer",
+      "Title": "برداشت کفگیر سوراخ‌دار",
+      "Prompt": "کفگیر سوراخ‌دار رو بردار.",
+      "Review": "کفگیر سوراخ‌دار رو بردار."
     },
     {
       "Step": 6,
       "Action": "collect",
-      "Title": "برداشت مرغ",
-      "Prompt": "مرغ را برای آماده‌سازی بردار.",
-      "Item": "Chicken",
-      "Review": "اقلام این برداشت (Chicken دو تکه ران یخچال) را از جای خود بردار، به محل آماده‌سازی ببر و قرار گرفتن هر قلم روی سطح کار را بررسی کن."
+      "Item": "ServingTray",
+      "Title": "برداشت سینی سرو",
+      "Prompt": "سینی سرو رو بردار.",
+      "Review": "سینی سرو رو بردار."
     },
     {
       "Step": 7,
       "Action": "collect",
-      "Title": "برداشت ماست",
-      "Prompt": "ماست را برای آماده‌سازی بردار.",
-      "Item": "Yogurt",
-      "Review": "اقلام این برداشت (Yogurt نصف پیمانه یخچال) را از جای خود بردار، به محل آماده‌سازی ببر و قرار گرفتن هر قلم روی سطح کار را بررسی کن."
+      "Item": "FriesCarton",
+      "Title": "برداشت پاکت سیب‌زمینی",
+      "Prompt": "پاکت سیب‌زمینی رو بردار.",
+      "Review": "پاکت سیب‌زمینی رو بردار."
     },
     {
       "Step": 8,
-      "Action": "collect",
-      "Title": "برداشت آرد",
-      "Prompt": "آرد را برای آماده‌سازی بردار.",
-      "Item": "CakeFlour",
-      "Review": "اقلام این برداشت (CakeFlour نصف پیمانه کابینت قنادی) را از جای خود بردار، به محل آماده‌سازی ببر و قرار گرفتن هر قلم روی سطح کار را بررسی کن."
+      "Action": "cut_fries",
+      "Title": "خلال کردن سیب‌زمینی",
+      "Prompt": "سه تا سیب‌زمینی رو خلال کن، بشور و خشک کن."
     },
     {
       "Step": 9,
-      "Action": "collect",
-      "Title": "برداشت پاپریکا",
-      "Prompt": "پاپریکا را برای آماده‌سازی بردار.",
-      "Item": "Paprika",
-      "Review": "اقلام این برداشت (Paprika یک قاشق چای‌خوری کابینت ادویه) را از جای خود بردار، به محل آماده‌سازی ببر و قرار گرفتن هر قلم روی سطح کار را بررسی کن."
+      "Action": "blanch",
+      "Title": "سرخ کردن اولیه",
+      "Prompt": "خلال‌ها رو توی سرخ‌کن بریز، بعد با کفگیر بیرون بیار و بذار خنک بشن."
     },
     {
       "Step": 10,
       "Action": "collect",
-      "Title": "برداشت فلفل سیاه",
-      "Prompt": "فلفل سیاه را برای آماده‌سازی بردار.",
-      "Item": "BlackPepper",
-      "Review": "اقلام این برداشت (BlackPepper نصف قاشق چای‌خوری کابینت ادویه) را از جای خود بردار، به محل آماده‌سازی ببر و قرار گرفتن هر قلم روی سطح کار را بررسی کن."
+      "Item": "Chicken",
+      "Title": "برداشت مرغ کامل",
+      "Prompt": "مرغ کامل رو بردار.",
+      "Review": "مرغ کامل رو بردار."
     },
     {
       "Step": 11,
       "Action": "collect",
-      "Title": "برداشت تخته برش",
-      "Prompt": "تخته برش را برای آماده‌سازی بردار.",
-      "Item": "CuttingBoard",
-      "Review": "اقلام این برداشت (CuttingBoard) را از جای خود بردار، به محل آماده‌سازی ببر و قرار گرفتن هر قلم روی سطح کار را بررسی کن."
+      "Item": "Egg",
+      "Title": "برداشت دو تا تخم مرغ",
+      "Prompt": "دو تا تخم مرغ رو بردار.",
+      "Review": "دو تا تخم مرغ رو بردار."
     },
     {
       "Step": 12,
       "Action": "collect",
-      "Title": "برداشت چاقو",
-      "Prompt": "چاقو را برای آماده‌سازی بردار.",
-      "Item": "TableKnife",
-      "Review": "اقلام این برداشت (TableKnife) را از جای خود بردار، به محل آماده‌سازی ببر و قرار گرفتن هر قلم روی سطح کار را بررسی کن."
+      "Item": "MarinadeBowl",
+      "Title": "برداشت کاسه تخم مرغ",
+      "Prompt": "کاسه تخم مرغ رو بردار.",
+      "Review": "کاسه تخم مرغ رو بردار."
     },
     {
       "Step": 13,
       "Action": "collect",
-      "Title": "برداشت کفگیر سوراخ‌دار",
-      "Prompt": "کفگیر سوراخ‌دار بزرگ را از کشوی کفگیرها بردار.",
-      "Item": "FryerSkimmer",
-      "Review": "اقلام این برداشت (FryerSkimmer) را از جای خود بردار، به محل آماده‌سازی ببر و قرار گرفتن هر قلم روی سطح کار را بررسی کن."
+      "Item": "MixBowl",
+      "Title": "برداشت کاسه پودر سوخاری",
+      "Prompt": "کاسه پودر سوخاری رو بردار.",
+      "Review": "کاسه پودر سوخاری رو بردار."
     },
     {
       "Step": 14,
       "Action": "collect",
-      "Title": "برداشت سینی سرو",
-      "Prompt": "سینی سرو را برای آماده‌سازی بردار.",
-      "Item": "ServingTray",
-      "Review": "اقلام این برداشت (ServingTray) را از جای خود بردار، به محل آماده‌سازی ببر و قرار گرفتن هر قلم روی سطح کار را بررسی کن."
+      "Item": "Whisk",
+      "Title": "برداشت همزن دستی",
+      "Prompt": "همزن دستی رو بردار.",
+      "Review": "همزن دستی رو بردار."
     },
     {
       "Step": 15,
       "Action": "collect",
-      "Title": "برداشت کاسه مرینت",
-      "Prompt": "کاسه مرینت را برای آماده‌سازی بردار.",
-      "Item": "MarinadeBowl",
-      "Review": "اقلام این برداشت (MarinadeBowl) را از جای خود بردار، به محل آماده‌سازی ببر و قرار گرفتن هر قلم روی سطح کار را بررسی کن."
+      "Item": "FryingFlour",
+      "Title": "برداشت آرد گندم",
+      "Prompt": "آرد گندم رو بردار.",
+      "Review": "آرد گندم رو بردار."
     },
     {
       "Step": 16,
       "Action": "collect",
-      "Title": "برداشت کاسه پودر سوخاری",
-      "Prompt": "کاسه پودر سوخاری را برای آماده‌سازی بردار.",
-      "Item": "MixBowl",
-      "Review": "اقلام این برداشت (MixBowl) را از جای خود بردار، به محل آماده‌سازی ببر و قرار گرفتن هر قلم روی سطح کار را بررسی کن."
+      "Item": "Breadcrumbs",
+      "Title": "برداشت پودر سوخاری",
+      "Prompt": "پودر سوخاری رو بردار.",
+      "Review": "پودر سوخاری رو بردار."
     },
     {
       "Step": 17,
       "Action": "collect",
-      "Title": "برداشت همزن",
-      "Prompt": "همزن را برای مخلوط کردن پودر سوخاری بردار.",
-      "Item": "Whisk",
-      "Review": "اقلام این برداشت (Whisk) را از جای خود بردار، به محل آماده‌سازی ببر و قرار گرفتن هر قلم روی سطح کار را بررسی کن."
+      "Item": "Paprika",
+      "Title": "برداشت پاپریکا",
+      "Prompt": "پاپریکا رو بردار.",
+      "Review": "پاپریکا رو بردار."
     },
     {
       "Step": 18,
-      "Action": "marinate",
-      "Title": "خواباندن مرغ در ماست",
-      "Prompt": "دو تکه ران را در ماست بغلتان و در یخچال استراحت بده. برای سبزیجات از تخته و چاقوی تمیز استفاده کن."
+      "Action": "collect",
+      "Item": "BlackPepper",
+      "Title": "برداشت فلفل سیاه",
+      "Prompt": "فلفل سیاه رو بردار.",
+      "Review": "فلفل سیاه رو بردار."
     },
     {
       "Step": 19,
-      "Action": "cut_fries",
-      "Title": "خلال کردن سه سیب‌زمینی",
-      "Prompt": "سه سیب‌زمینی را یکدست خلال کن، نشاسته سطحی را آبکشی کن و پیش از سرخ کردن کاملاً خشک کن."
+      "Action": "collect",
+      "Item": "ChickenBox",
+      "Title": "برداشت جعبه مرغ سوخاری",
+      "Prompt": "جعبه مرغ سوخاری رو بردار.",
+      "Review": "جعبه مرغ سوخاری رو بردار."
     },
     {
       "Step": 20,
-      "Action": "blanch",
-      "Title": "پخت اول خلال‌ها",
-      "Prompt": "سبد سیب‌زمینی را در روغن ۱۶۵ درجه پایین ببر تا خلال‌ها نرم و کم‌رنگ شوند. خلال‌ها را با کفگیر سوراخ‌دار بردار، بالای روغن نگه دار و روی سینی پهن کن تا خنک شوند."
+      "Action": "cut_chicken",
+      "Title": "برش مرغ",
+      "Prompt": "با چاقو دو ران و دو تکه سینه رو از مرغ جدا کن. بعد تخته و چاقو رو بشور."
     },
     {
       "Step": 21,
-      "Action": "dredge",
-      "Title": "آماده کردن پودر سوخاری",
-      "Prompt": "نان خشک را رنده کن. خرده‌نان، آرد، پاپریکا، فلفل و نمک را ترکیب کن. ماست اضافی را بچکان و پوشش را روی تمام سطح مرغ فشار بده."
+      "Action": "egg_wash",
+      "Title": "آماده کردن تخم‌مرغ",
+      "Prompt": "دو تا تخم مرغ رو توی کاسه بشکن و با همزن خوب هم بزن."
     },
     {
       "Step": 22,
-      "Action": "fry",
-      "Title": "سرخ کردن مرغ",
-      "Prompt": "مرغ را در سبد جداگانه با روغن حدود ۱۷۵ درجه سرخ کن. دمای مرکز ضخیم‌ترین قسمت باید به ۷۴ درجه برسد. سبد را بالا بیاور و پس از گرفتن روغن، مرغ را روی سینی بگذار."
+      "Action": "dredge",
+      "Title": "پوشاندن مرغ",
+      "Prompt": "پودر سوخاری رو با کمی آرد گندم، پاپریکا، فلفل و نمک مخلوط کن. هر چهار تکه مرغ رو اول به تخم مرغ و بعد به پودر سوخاری آغشته کن."
     },
     {
       "Step": 23,
-      "Action": "crisp",
-      "Title": "سرخ کردن نهایی خلال‌ها",
-      "Prompt": "خلال‌های خنک را در روغن ۱۸۵ درجه ترد و طلایی کن. با کفگیر سوراخ‌دار از روغن بردار، روغن اضافی را بگیر و تا داغ هستند نمک بزن."
+      "Action": "fry",
+      "Title": "سرخ کردن مرغ",
+      "Prompt": "چهار تکه مرغ رو در سبد جدا سرخ کن. بعد از پخت، دمای داخل مرغ رو بررسی کن و تکه‌ها رو توی جعبه بچین."
     },
     {
       "Step": 24,
-      "Action": "garnish",
-      "Title": "آماده کردن باگت و مخلفات",
-      "Prompt": "نان باگت را از کنار باز کن. خیارشور را طولی و گوجه را نازک برش بزن."
+      "Action": "crisp",
+      "Title": "ترد کردن سیب‌زمینی",
+      "Prompt": "خلال‌ها رو دوباره سرخ کن تا طلایی بشن. کمی نمک بزن و توی پاکت بریز."
     },
     {
       "Step": 25,
-      "Action": "plate",
-      "Title": "چیدن سینی",
-      "Prompt": "مرغ طلایی را کنار باگت، خلال‌های ترد و مخلفات بچین."
+      "Action": "collect",
+      "Item": "MiniBun",
+      "Title": "برداشت نان همبرگری کوچیک",
+      "Prompt": "نان همبرگری کوچیک رو بردار.",
+      "Review": "نان همبرگری کوچیک رو بردار."
     },
     {
       "Step": 26,
-      "Action": "soda",
-      "Title": "پر کردن لیوان نوشابه",
-      "Prompt": "یک لیوان تمیز از کنار دستگاه بردار، زیر نازل بگذار و از نوشابه پر کن. لیوان را روی سینی قرار بده."
+      "Action": "collect",
+      "Item": "Slaw",
+      "Title": "برداشت ظرف سالاد کلم",
+      "Prompt": "ظرف سالاد کلم رو بردار.",
+      "Review": "ظرف سالاد کلم رو بردار."
     },
     {
       "Step": 27,
-      "Action": "bring_cart",
-      "Title": "آوردن چرخ سرو",
-      "Prompt": "آوردن چرخ سرو برای مهمان.",
-      "TableSeats": 4,
-      "Review": "چرخ را از محل توقف بیاور و کنار میز کار متوقف کن. ظرفیت میز مهمان: 4 نفر."
+      "Action": "plate",
+      "Title": "چیدن سینی",
+      "Prompt": "نان کوچیک و سالاد کلم رو کنار جعبه مرغ و پاکت سیب‌زمینی بذار."
     },
     {
       "Step": 28,
-      "Action": "load_cart",
-      "Title": "گذاشتن سینی روی چرخ",
-      "Prompt": "گذاشتن سینی روی چرخ برای مهمان.",
-      "TableSeats": 4,
-      "Review": "سفارش آماده را از میز کار به طبقهٔ چرخ منتقل کن. ظرفیت میز مهمان: 4 نفر."
+      "Action": "soda",
+      "Title": "پر کردن لیوان",
+      "Prompt": "لیوان رو زیر دستگاه بگیر، از نوشابه پر کن و روی سینی بذار."
     },
     {
       "Step": 29,
-      "Action": "push_cart",
-      "Title": "بردن چرخ به سالن",
-      "Prompt": "بردن چرخ به سالن برای مهمان.",
-      "TableSeats": 4,
-      "Review": "چرخ حامل سفارش را از درگاه عبور بده و کنار میز مهمان متوقف کن. ظرفیت میز مهمان: 4 نفر."
+      "Action": "collect",
+      "Item": "KetchupBottle",
+      "Title": "برداشت سس کچاپ",
+      "Prompt": "سس کچاپ رو بردار.",
+      "Review": "سس کچاپ رو بردار."
     },
     {
       "Step": 30,
+      "Action": "collect",
+      "Item": "FrenchBottle",
+      "Title": "برداشت سس فرانسوی",
+      "Prompt": "سس فرانسوی رو بردار.",
+      "Review": "سس فرانسوی رو بردار."
+    },
+    {
+      "Step": 31,
+      "Action": "collect",
+      "Item": "MustardBottle",
+      "Title": "برداشت سس خردل",
+      "Prompt": "سس خردل رو بردار.",
+      "Review": "سس خردل رو بردار."
+    },
+    {
+      "Step": 32,
+      "Action": "bring_cart",
+      "Title": "آوردن چرخ",
+      "Prompt": "چرخ سرو رو کنار میز کار بیار.",
+      "TableSeats": 4
+    },
+    {
+      "Step": 33,
+      "Action": "load_cart",
+      "Title": "بارگیری",
+      "Prompt": "سینی رو روی چرخ سرو بذار.",
+      "TableSeats": 4
+    },
+    {
+      "Step": 34,
+      "Action": "push_cart",
+      "Title": "رفتن به سالن",
+      "Prompt": "چرخ رو تا کنار میز مهمان ببر.",
+      "TableSeats": 4
+    },
+    {
+      "Step": 35,
       "Action": "deliver_table",
-      "Title": "تحویل غذا و نوشابه",
-      "Prompt": "تحویل غذا و نوشابه برای مهمان.",
-      "TableSeats": 4,
-      "Review": "سفارش را از روی چرخ بردار و روی میز مهمان قرار بده. ظرفیت میز مهمان: 4 نفر."
+      "Title": "تحویل سفارش",
+      "Prompt": "سینی غذا و نوشابه رو روی میز مهمان بذار.",
+      "TableSeats": 4
     }
   ],
   "Materials": {
     "Potato": {
       "Units": 3,
-      "Amount": "سه عدد کوچک",
+      "Amount": "سه عدد",
       "Source": "سبد سبزیجات"
-    },
-    "Baguette": {
-      "Units": 1,
-      "Amount": "یک عدد",
-      "Source": "جعبه نان"
-    },
-    "DillPickle": {
-      "Units": 1,
-      "Amount": "یک عدد",
-      "Source": "یخچال"
-    },
-    "Tomatoes": {
-      "Units": 1,
-      "Amount": "یک عدد",
-      "Source": "یخچال"
     },
     "Salt": {
       "Units": 1,
-      "Amount": "به میزان لازم",
+      "Amount": "کمی",
       "Source": "کابینت ادویه"
     },
     "Chicken": {
       "Units": 1,
-      "Amount": "دو تکه ران",
+      "Amount": "یک مرغ کامل برای دو ران و دو سینه",
       "Source": "یخچال"
     },
-    "Yogurt": {
-      "Units": 1,
-      "Amount": "نصف پیمانه",
-      "Source": "یخچال"
+    "Egg": {
+      "Units": 2,
+      "Amount": "دو عدد",
+      "Source": "شانهٔ تخم‌مرغ"
     },
-    "CakeFlour": {
+    "FryingFlour": {
       "Units": 1,
-      "Amount": "نصف پیمانه",
-      "Source": "کابینت قنادی"
+      "Amount": "دو قاشق",
+      "Source": "کابینت مواد غذایی"
+    },
+    "Breadcrumbs": {
+      "Units": 1,
+      "Amount": "یک پیمانه",
+      "Source": "کابینت مواد غذایی"
     },
     "Paprika": {
       "Units": 1,
@@ -273,10 +299,35 @@
       "Units": 1,
       "Amount": "نصف قاشق چای‌خوری",
       "Source": "کابینت ادویه"
+    },
+    "MiniBun": {
+      "Units": 1,
+      "Amount": "یک عدد",
+      "Source": "کمد نان"
+    },
+    "Slaw": {
+      "Units": 1,
+      "Amount": "یک عدد",
+      "Source": "یخچال"
+    },
+    "KetchupBottle": {
+      "Units": 1,
+      "Amount": "یک بطری",
+      "Source": "کابینت سس‌ها"
+    },
+    "FrenchBottle": {
+      "Units": 1,
+      "Amount": "یک بطری",
+      "Source": "کابینت سس‌ها"
+    },
+    "MustardBottle": {
+      "Units": 1,
+      "Amount": "یک بطری",
+      "Source": "کابینت سس‌ها"
     }
   },
   "Voices": {
-    "Policy": "voice_for returns null for recipe cues. Order-call audio is handled separately.",
+    "Policy": "Play each item cue once at pickup focus and each action cue on step entry. Local MP3 filenames match cue names.",
     "Recordings": {
       "res://Audio/OrderCall/answer.mp3": {
         "Text": "[warm] سلام، آشپزخونه‌ست. چی میل دارید؟ ☎️",
@@ -292,21 +343,191 @@
         "Text": "[warm] با کمال میل! همین حالا سفارشتون رو آماده می‌کنم. ☎️",
         "Notes": "سرآشپز پشت تلفن؛ گرم و کوتاه، با مکثی طبیعی در پایان جمله.",
         "Source": "OrderCall.gd dialogue"
+      },
+      "user://foodscene/fried_chicken/sound/welcome.mp3": {
+        "Text": "سلام سرآشپز! امروز مرغ سوخاری با سیب‌زمینی و نوشابه آماده می‌کنیم.",
+        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
+      },
+      "user://foodscene/fried_chicken/sound/deliver.mp3": {
+        "Text": "وسایل رو روی میز کار بذار.",
+        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
+      },
+      "user://foodscene/fried_chicken/sound/deliver_eggs.mp3": {
+        "Text": "تخم مرغ‌ها رو روی میز کار بذار.",
+        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
+      },
+      "user://foodscene/fried_chicken/sound/serve_sauces.mp3": {
+        "Text": "سه بطری سس رو روی سینی بچین.",
+        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
+      },
+      "user://foodscene/fried_chicken/sound/finished.mp3": {
+        "Text": "آفرین سرآشپز! سفارش آماده شد.",
+        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
+      },
+      "user://foodscene/fried_chicken/sound/open.mp3": {
+        "Text": "در رو باز کن.",
+        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
+      },
+      "user://foodscene/fried_chicken/sound/drawer_open.mp3": {
+        "Text": "کشو رو باز کن.",
+        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
+      },
+      "user://foodscene/fried_chicken/sound/Potato.mp3": {
+        "Text": "سه تا سیب‌زمینی رو بردار.",
+        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
+      },
+      "user://foodscene/fried_chicken/sound/Salt.mp3": {
+        "Text": "نمک رو بردار.",
+        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
+      },
+      "user://foodscene/fried_chicken/sound/CuttingBoard.mp3": {
+        "Text": "تخته برش رو بردار.",
+        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
+      },
+      "user://foodscene/fried_chicken/sound/TableKnife.mp3": {
+        "Text": "چاقوی آشپزخونه رو بردار.",
+        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
+      },
+      "user://foodscene/fried_chicken/sound/FryerSkimmer.mp3": {
+        "Text": "کفگیر سوراخ‌دار رو بردار.",
+        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
+      },
+      "user://foodscene/fried_chicken/sound/ServingTray.mp3": {
+        "Text": "سینی سرو رو بردار.",
+        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
+      },
+      "user://foodscene/fried_chicken/sound/FriesCarton.mp3": {
+        "Text": "پاکت سیب‌زمینی رو بردار.",
+        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
+      },
+      "user://foodscene/fried_chicken/sound/cut_fries.mp3": {
+        "Text": "سه تا سیب‌زمینی رو خلال کن، بشور و خشک کن.",
+        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
+      },
+      "user://foodscene/fried_chicken/sound/blanch.mp3": {
+        "Text": "خلال‌ها رو توی سرخ‌کن بریز، بعد با کفگیر بیرون بیار و بذار خنک بشن.",
+        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
+      },
+      "user://foodscene/fried_chicken/sound/Chicken.mp3": {
+        "Text": "مرغ کامل رو بردار.",
+        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
+      },
+      "user://foodscene/fried_chicken/sound/Egg.mp3": {
+        "Text": "دو تا تخم مرغ رو بردار.",
+        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
+      },
+      "user://foodscene/fried_chicken/sound/MarinadeBowl.mp3": {
+        "Text": "کاسه تخم مرغ رو بردار.",
+        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
+      },
+      "user://foodscene/fried_chicken/sound/MixBowl.mp3": {
+        "Text": "کاسه پودر سوخاری رو بردار.",
+        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
+      },
+      "user://foodscene/fried_chicken/sound/Whisk.mp3": {
+        "Text": "همزن دستی رو بردار.",
+        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
+      },
+      "user://foodscene/fried_chicken/sound/FryingFlour.mp3": {
+        "Text": "آرد گندم رو بردار.",
+        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
+      },
+      "user://foodscene/fried_chicken/sound/Breadcrumbs.mp3": {
+        "Text": "پودر سوخاری رو بردار.",
+        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
+      },
+      "user://foodscene/fried_chicken/sound/Paprika.mp3": {
+        "Text": "پاپریکا رو بردار.",
+        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
+      },
+      "user://foodscene/fried_chicken/sound/BlackPepper.mp3": {
+        "Text": "فلفل سیاه رو بردار.",
+        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
+      },
+      "user://foodscene/fried_chicken/sound/ChickenBox.mp3": {
+        "Text": "جعبه مرغ سوخاری رو بردار.",
+        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
+      },
+      "user://foodscene/fried_chicken/sound/cut_chicken.mp3": {
+        "Text": "با چاقو دو ران و دو تکه سینه رو از مرغ جدا کن. بعد تخته و چاقو رو بشور.",
+        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
+      },
+      "user://foodscene/fried_chicken/sound/egg_wash.mp3": {
+        "Text": "دو تا تخم مرغ رو توی کاسه بشکن و با همزن خوب هم بزن.",
+        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
+      },
+      "user://foodscene/fried_chicken/sound/dredge.mp3": {
+        "Text": "پودر سوخاری رو با کمی آرد گندم، پاپریکا، فلفل و نمک مخلوط کن. هر چهار تکه مرغ رو اول به تخم مرغ و بعد به پودر سوخاری آغشته کن.",
+        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
+      },
+      "user://foodscene/fried_chicken/sound/fry.mp3": {
+        "Text": "چهار تکه مرغ رو در سبد جدا سرخ کن. بعد از پخت، دمای داخل مرغ رو بررسی کن و تکه‌ها رو توی جعبه بچین.",
+        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
+      },
+      "user://foodscene/fried_chicken/sound/crisp.mp3": {
+        "Text": "خلال‌ها رو دوباره سرخ کن تا طلایی بشن. کمی نمک بزن و توی پاکت بریز.",
+        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
+      },
+      "user://foodscene/fried_chicken/sound/MiniBun.mp3": {
+        "Text": "نان همبرگری کوچیک رو بردار.",
+        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
+      },
+      "user://foodscene/fried_chicken/sound/Slaw.mp3": {
+        "Text": "ظرف سالاد کلم رو بردار.",
+        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
+      },
+      "user://foodscene/fried_chicken/sound/plate.mp3": {
+        "Text": "نان کوچیک و سالاد کلم رو کنار جعبه مرغ و پاکت سیب‌زمینی بذار.",
+        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
+      },
+      "user://foodscene/fried_chicken/sound/soda.mp3": {
+        "Text": "لیوان رو زیر دستگاه بگیر، از نوشابه پر کن و روی سینی بذار.",
+        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
+      },
+      "user://foodscene/fried_chicken/sound/KetchupBottle.mp3": {
+        "Text": "سس کچاپ رو بردار.",
+        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
+      },
+      "user://foodscene/fried_chicken/sound/FrenchBottle.mp3": {
+        "Text": "سس فرانسوی رو بردار.",
+        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
+      },
+      "user://foodscene/fried_chicken/sound/MustardBottle.mp3": {
+        "Text": "سس خردل رو بردار.",
+        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
+      },
+      "user://foodscene/fried_chicken/sound/bring_cart.mp3": {
+        "Text": "چرخ سرو رو کنار میز کار بیار.",
+        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
+      },
+      "user://foodscene/fried_chicken/sound/load_cart.mp3": {
+        "Text": "سینی رو روی چرخ سرو بذار.",
+        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
+      },
+      "user://foodscene/fried_chicken/sound/push_cart.mp3": {
+        "Text": "چرخ رو تا کنار میز مهمان ببر.",
+        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
+      },
+      "user://foodscene/fried_chicken/sound/deliver_table.mp3": {
+        "Text": "سینی غذا و نوشابه رو روی میز مهمان بذار.",
+        "Source": "Microsoft Edge TTS fa-IR-DilaraNeural"
       }
     },
     "SharedVoiceManifest": "res://Scripts/Foods/shared/Shared_Voices_Manifest.txt"
   },
   "Description": {
     "RequiredPay": "free",
-    "Description": "مرغ سوخاری با باگت، سیب‌زمینی دوبار سرخ‌شده، خیارشور، گوجه و نوشابه. زمان پخت در بازی کوتاه شده است.",
+    "Description": "دو ران و دو سینهٔ سوخاری با نان همبرگری کوچک و سالاد کلم، سیب‌زمینی، سه سس و نوشابه",
     "Tools": [
       "CuttingBoard",
       "TableKnife",
       "FryerSkimmer",
       "ServingTray",
+      "FriesCarton",
       "MarinadeBowl",
       "MixBowl",
-      "Whisk"
+      "Whisk",
+      "ChickenBox"
     ],
     "ReviewPolicy": "هر مرحله را به ترتیب فهرست بررسی کن. هنگام برداشت، واحد واقعی را از محل نگهداری تا سطح کار دنبال کن. پس از پایان حرکت و قرار گرفتن شیء در مقصد، مرحله را کامل کن. در زمان اجرای حرکت، ورودی تکراری نباید مرحله را جلو ببرد."
   }
