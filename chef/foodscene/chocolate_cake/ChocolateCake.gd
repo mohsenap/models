@@ -12,6 +12,7 @@ var mixture: MeshInstance3D
 var sponge: Node3D
 var door := Node3D.new()
 var display_hinge: Node3D
+var guest_table: Node3D
 
 func start(food: Dictionary, chef: Camera3D, stockroom: Inventory) -> void:
 	var oven := get_parent().get_node("PrepareKitchen/PastryDeckOven") as Node3D
@@ -23,6 +24,12 @@ func start(food: Dictionary, chef: Camera3D, stockroom: Inventory) -> void:
 			panel.reparent(door)
 	super.start(food,chef,stockroom)
 	build_tools()
+	guest_table = service.find_child("DiningTable2SeatCafe1",true,false) as Node3D
+	for setting in guest_table.get_children():
+		if setting.is_in_group("dining_place_settings"):
+			setting.hide()
+	guest_table.get_node("TableSalt").position = Vector3(.27,.761,.30)
+	guest_table.get_node("TissueBox").position = Vector3(-.25,.761,.30)
 	status.get_parent().get_parent().add_child(caption)
 	caption.set_anchors_and_offsets_preset(Control.PRESET_BOTTOM_WIDE)
 	caption.anchor_left = .15
@@ -255,11 +262,15 @@ func cook(operation: String) -> void:
 			var tray: Node3D = picked.CakeTray.node
 			var stop := tray.global_position + Vector3.BACK*1.4
 			stop.y = service.cart.global_position.y
+			# Pass the oils cabinet on its left before lining up with the display.
+			await service.drive(Vector3(9.20,stop.y,-6.10),camera)
+			await service.drive(Vector3(9.20,stop.y,-8.70),camera)
 			await service.drive(stop,camera)
 		"push_cart":
 			await push_cake_cart_to_guest()
 		"deliver_table":
-			await super.cook(operation)
+			await transfer(serving_vessel(),guest_table.to_global(Vector3(0,.761,0)),"میز مهمان",guest_table)
+			await visit(guest_table.global_position+Vector3(.80,1.40,.65),picked.CakeTray.node.global_position,55.)
 	await finish_cue()
 	caption.hide()
 
@@ -284,7 +295,7 @@ func refrigerate() -> void:
 	await slide(display_hinge,"rotation:y",0.,.45)
 
 func push_cake_cart_to_guest() -> void:
-	var table: Node3D = service.tables[int(steps[step].TableSeats)]
+	var table := guest_table
 	var portal: Dictionary = service.portals[1]
 	var doorway: Vector3 = portal.world
 	var approach := doorway + Vector3(1.7,0,0)
