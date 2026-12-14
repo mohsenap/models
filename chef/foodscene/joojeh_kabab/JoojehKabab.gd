@@ -180,9 +180,11 @@ func cook(action_id: String) -> void:
 			await move_food(onion,bowl,Vector3.UP*.025,Vector3.ONE)
 			var cup := prop("RiceCup")
 			await add_to_bowl("Saffron",Color("#b65619"),true,"RiceCup")
-			var kettle := get_parent().get_node("PrepareKitchen/CafeTeaMaker") as Node3D
-			var spout := kettle.to_global(Vector3(-.155,.25,0))
-			await move_item("RiceCup",spout+Vector3(-.025,-.13,0),"کنار کتری کافی‌شاپ")
+			var kettle := get_parent().get_node("PrepareKitchen/ElectricWaterBoiler") as Node3D
+			var tap := kettle.find_child("Dispensing spout",true,false) as MeshInstance3D
+			var bounds := tap.get_aabb()
+			var spout := tap.to_global(Vector3(bounds.get_center().x,bounds.position.y,bounds.end.z))
+			await move_item("RiceCup",spout-Vector3.UP*.13,"کنار کتری کافی‌شاپ")
 			var cup_top := cup.to_global(Vector3.UP*.067)
 			await close_up(cup_top)
 			await stream_between(spout,cup_top,Color("#d3e2e5"),.42)

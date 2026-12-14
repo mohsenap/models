@@ -542,7 +542,7 @@
     "Name": "جوجه کباب با پلو",
     "ScriptPath": "foodscene/joojeh_kabab/JoojehKabab.gd",
     "category": "غذای اصلی",
-    "version": 18,
+    "version": 19,
     "needToUpdate": false,
     "assets": {
       "materials": [
@@ -766,9 +766,9 @@
         "fb953781b9bdab8f44b5041a8ac376028a76dd2c92e17add05304faa58927b6e"
       ],
       "foodscene/joojeh_kabab/JoojehKabab.gd": [
-        20139,
-        "2e0859e3269118469471b92de0c918376eabc4cf5f7e01b5bcdcde5fe04b8e66",
-        "0d1c07bd1edf0f33038a84cf6640e5ffcb3d582a728b4310da62dbb3535a5c8f"
+        20290,
+        "65a1dfbfbb7d76dbc0a5a1ed454c312c9cb7b6d3e35067a3a0b019640cfc0fce",
+        "ccd20613c471c7ccc25c15574a0f6032e3b1ba85fe14d48976ce614498832bf0"
       ],
       "foodscene/joojeh_kabab/KababProps.gd": [
         6272,
@@ -1505,7 +1505,7 @@
   {
     "Name": "زرشک‌پلو با مرغ",
     "category": "غذای اصلی",
-    "version": 20,
+    "version": 24,
     "needToUpdate": false,
     "RequiredPay": "free",
     "Id": "zereshk_polo",
@@ -1744,9 +1744,9 @@
         "fb953781b9bdab8f44b5041a8ac376028a76dd2c92e17add05304faa58927b6e"
       ],
       "foodscene/joojeh_kabab/JoojehKabab.gd": [
-        20139,
-        "2e0859e3269118469471b92de0c918376eabc4cf5f7e01b5bcdcde5fe04b8e66",
-        "0d1c07bd1edf0f33038a84cf6640e5ffcb3d582a728b4310da62dbb3535a5c8f"
+        20290,
+        "65a1dfbfbb7d76dbc0a5a1ed454c312c9cb7b6d3e35067a3a0b019640cfc0fce",
+        "ccd20613c471c7ccc25c15574a0f6032e3b1ba85fe14d48976ce614498832bf0"
       ],
       "foodscene/joojeh_kabab/KababProps.gd": [
         6272,
@@ -1833,198 +1833,198 @@
         "2c8c308c971821a70d72d6b48c217a13cf731d6bc72ad6ce082d1b8e25cc3d37"
       ],
       "foodscene/zereshk_polo/ZereshkPolo.gd": [
-        21256,
-        "26e2f0cf0129a511eba18f3b96f69b1645d2a2d046ee8235dd3e6f97da3b8b91",
-        "1826a88cb5a902f29bfdcd1e0d0aa0244b69dfa58b221cecc935aa639be675f5"
+        25044,
+        "8feb10b33ecc6cb82795cb84ce6b2c3c6d0d4dd2274214b911924cb9c6e5061f",
+        "868c58ef75de774226142a418f77796d857a62b581ea4b34626e1fa098b793e1"
       ],
       "foodscene/zereshk_polo/sound/Barberries.mp3": [
-        17136,
-        "b4f572f30a35f04e60ce0eab01550a7660502d7512dab402f4279e938e8bc69b"
+        39332,
+        "bc9504f7bfcb3d5631f22c20795ddba6d4de8b4edcbc943376c6a9b35ecf2ae6"
       ],
       "foodscene/zereshk_polo/sound/BerryPan.mp3": [
-        18576,
-        "4fc45a61692ed74cbcb28de340dc6b0c0b26bf8199724947cfcc62487b53db3c"
+        41839,
+        "2f730ac566f7ff6ac2fc57137a1df6035f43f6ebf406929e941f4255be800d98"
       ],
       "foodscene/zereshk_polo/sound/BlackPepper.mp3": [
-        14688,
-        "3626317fe0415ef62f2719b213b503c7922041e023aa21c2c68ede3e6361af5f"
+        30973,
+        "c4a0182f9438706caaaa56fcb8f9a178390a9f7aecd70e8bfffafd9e1a7b0b4a"
       ],
       "foodscene/zereshk_polo/sound/Chicken.mp3": [
-        14544,
-        "0a81baa5e56026ac42c779f82b2717430eee838db52ccd54a8f2700f1de8e464"
+        31391,
+        "5cd1b0cf6b408af1f472ec30986d8666b48d0cf655b1c0e4fb251c1515176e09"
       ],
       "foodscene/zereshk_polo/sound/ChickenPan.mp3": [
-        29520,
-        "399ff21f1fade1177e2b24b35cd6c47f8a1830ce64719a256ef8b6385acefc12"
+        77366,
+        "be71cbaa32a5e33ff283fadc464f0f4f5b2fe979375a03830743f0d75bd6b992"
       ],
       "foodscene/zereshk_polo/sound/ChickenPlatter.mp3": [
-        17568,
-        "c436c273049ee87178630bacae059dd0c743ae55d3881f528118442625e808c0"
+        36824,
+        "9c44cb260866deca4a6d99d7f8aa3ab1535705657886e66b9b5a27d407edbcf1"
       ],
       "foodscene/zereshk_polo/sound/Colander.mp3": [
-        12528,
-        "aceffa902e96d0682cd0132613f48cf278c0b8ec7bb5f359c8faf91a01957569"
+        23867,
+        "c6e7c076eeeb15f0101ce08de81b2a4afe12062c527e74c4949802aa2d6ef4c9"
       ],
       "foodscene/zereshk_polo/sound/CuttingBoard.mp3": [
-        13536,
-        "9252069dfa2c7c72c73f09ac1d8489c237110665827e2181f27b5e9f0cfacca2"
+        29301,
+        "c3da0b2e4fd71981cc81b92c9bf2d7e81bac67f5abb7e90a8b36f7cda00294c1"
       ],
       "foodscene/zereshk_polo/sound/Oil.mp3": [
-        14112,
-        "6944afa87a9c682a7415dce383cea419aa9b589273d2466da52ff7a7322ebef9"
+        32226,
+        "edd87d14d99c127e6a24f57a737311f495e6c58d702a583725602997907f5aba"
       ],
       "foodscene/zereshk_polo/sound/Onion.mp3": [
-        11952,
-        "4aae5fd693515e727e32ea7776dfda698ae5fbdbb8a0ab538a3d902fe45e4e83"
+        25539,
+        "b28e84cadfda89e34dd793fc09720dc67ae98e3ab91b196d037c8c8762d39601"
       ],
       "foodscene/zereshk_polo/sound/Platter.mp3": [
-        15120,
-        "7017936f15117b900afbae9455a409b500d784f3e058358315cbcb338b6ee824"
+        33062,
+        "c42a75882757e707de3e8f52e61dc3c159f490e562b2779516bd01fb26748218"
       ],
       "foodscene/zereshk_polo/sound/PotLid.mp3": [
-        13824,
-        "ddfaa95e5d8963d7c6d519366e462088e45a5fc5aebe8ab5fea75a22aa6f9c6c"
+        28465,
+        "0011f0dbd12d1568fc54dc5a54e693472fb005b69655f2a13bdb3c28ec8699d9"
       ],
       "foodscene/zereshk_polo/sound/Potato.mp3": [
-        13680,
-        "0042d326d0e3a38b38137db01e7cd7476b9b16003e156a925f782b40ae66571c"
+        30137,
+        "47585d346792b5c32f31fa097f03206b6960cfbb8a89c1084eb472cdcce940c4"
       ],
       "foodscene/zereshk_polo/sound/RiceBag.mp3": [
-        13968,
-        "7836bdfda6d1fbee7b4965be416084d0b5421c54dcabad82133f2e217a83505d"
+        30137,
+        "3ba16b647291129c61b5334c7078b2a76349c7ef689477794ee90f983d9a7c6c"
       ],
       "foodscene/zereshk_polo/sound/RiceCup.mp3": [
-        12528,
-        "1dc3a5b0651c52b510d85f297cbd2d7fdcae22ceb2ef560b5c6612b6a10b3891"
+        26375,
+        "9a4f0d0d91c04af9b8fb474178c80da049de11b52f6df0db51bf07e58669a930"
       ],
       "foodscene/zereshk_polo/sound/Saffron.mp3": [
-        17568,
-        "9ab3de3c26293f3448edb8baed3e5e01bb50beb66f3b3f6d80f19a4657e75f8d"
+        40586,
+        "8cf183f92bf14703b94305879641ff0dcb33b3df0447386208df167c74d0dfb4"
       ],
       "foodscene/zereshk_polo/sound/Salt.mp3": [
-        11952,
-        "ec313076b92b356e6b2adabdddd5186e25a945a44cc48ff05249ced68aa7d9e7"
+        26793,
+        "9de25e916821e7097d0c0bca6df98a065acb76b42c04a790714e7c22248c19b4"
       ],
       "foodscene/zereshk_polo/sound/SautePan.mp3": [
-        19584,
-        "ec917f6fcdcf2d8d0ea77efbe9685f1e9a437433a6aa4d5a0f6b96a1818513ab"
+        46437,
+        "6d04de13aaac68224b11def2b571a8994cee4aa371165ce9a9fd5be5f88bc3b7"
       ],
       "foodscene/zereshk_polo/sound/StockPot.mp3": [
-        14688,
-        "3383e2e4c7dc05a0e8ea760d1f7eeb90dba4eda5e3ac5468a00841e1d678d633"
+        30973,
+        "e8018733e6b3db4c4af9d0c9ab600bab1c6a42dde0955d8db07d94efd9d6d049"
       ],
       "foodscene/zereshk_polo/sound/TableKnife.mp3": [
-        16272,
-        "6b80997c3a647d6d7ff61c8b7b874681dff5b802496e6e63309da25c39a36af4"
+        31808,
+        "2f2c140cb89970e02e828fe435101aa4de51e0bed11c3d548b96d1f9761a1213"
       ],
       "foodscene/zereshk_polo/sound/Teaspoon.mp3": [
-        12528,
-        "9c99d6857d19c97d999d64bd9262c53fd80415f8ceea610197de519669426cba"
+        22613,
+        "1451167abb51879c4a414d68185a74452e0c0e1ae51f0d537362b441ece170d4"
       ],
       "foodscene/zereshk_polo/sound/TomatoPaste.mp3": [
-        16416,
-        "99fa4178a68625bcf80d626fe92c1f66a3eb1e27ddebfee0caec27051b017cad"
+        35570,
+        "2ff8358bcc6649925957a5c42759f4de8106974555153d83b64cd816ad799821"
       ],
       "foodscene/zereshk_polo/sound/Turmeric.mp3": [
-        13104,
-        "7f95c5a4ea9b2a93753fac0f85de9cb77ceaf17930510c44681aa91cbda590f0"
+        29301,
+        "3cb0328002ce6700745ef868c01f7a3ce720f675d0bd49d59b1e49c3c53af894"
       ],
       "foodscene/zereshk_polo/sound/base.mp3": [
-        58464,
-        "08c84f278bcde7fb05160b698f4b8e8fca7f28841888367aa4964da2fa08a401"
+        144239,
+        "78d3fa46118bd3985f274e47dc4be58d0bcd1f94ccc914abe9bbd79bcbcec6c9"
       ],
       "foodscene/zereshk_polo/sound/berries.mp3": [
-        49392,
-        "423f32bf3d3d3d4212138b8ae1a416d1b6cb6ccb3053a9a617e90b174bddc8b9"
+        133791,
+        "9501d3df72b871794eacdbdd223b88f7481a6dc2a87ee07451d44db855b07911"
       ],
       "foodscene/zereshk_polo/sound/bloom.mp3": [
-        41616,
-        "7765f862e710e934bb68455b324dc6c30e160583fd504757af446e91553d2a9e"
+        101190,
+        "298e5fbccf1f27e3f0f91bc42e9a8ae3ad11c6faebda077bb5a368d6c049e803"
       ],
       "foodscene/zereshk_polo/sound/boil.mp3": [
-        60912,
-        "a9bbed8c97a86dfa066b1cc4a1ab968cb54564542f593bf9174b54dbf4d3f6a2"
+        140896,
+        "4ab565bcf4d1bc31c22dff70d1973fb7f98c0ec9110d95830c17037601ba5f1b"
       ],
       "foodscene/zereshk_polo/sound/braise.mp3": [
-        60480,
-        "0574cfc568d5b298f5c20d15f002ea787dc9691453f0740424a99cb8af77ab4a"
+        174333,
+        "69dfc899d43ccab24f641bb190b8db7702ff118cf66e5f8c2d949fe9f229bc1c"
       ],
       "foodscene/zereshk_polo/sound/bring_cart.mp3": [
-        30096,
-        "5054916dc15a7f00d6ed092d59b659e06a7af242015e897ad10bb4114f67d2be"
+        66917,
+        "1f254fe4d48f3c37ff5be329627643177b63f067803041870354ce79beeb3710"
       ],
       "foodscene/zereshk_polo/sound/brown_chicken.mp3": [
-        59472,
-        "bcaa4c3948ed4e35d5d386d0071f99119c568a614c5d254b0083f86f05b758ef"
+        159286,
+        "93e81cfa7e6d6b83551660372517ef3333af68acf24aec9a8909dee1b121b322"
       ],
       "foodscene/zereshk_polo/sound/deliver.mp3": [
-        15408,
-        "768f18309a374c172301ff565e0384f481f804e84cd53c48f1ed783a11ecd8c5"
+        40586,
+        "8925f2a83ee568c210a89d3721268359bf422fee9767eb6ab2046d9d6c795588"
       ],
       "foodscene/zereshk_polo/sound/deliver_one.mp3": [
-        14832,
-        "2caee1da9fdff778d3c28d0c03557d38a011b93228ef8b6ddeffbaff55a4dff2"
+        35570,
+        "841f3a442b96978c1e19601a710a3a43ab985b54856c7effda90c7dc2bc84c8a"
       ],
       "foodscene/zereshk_polo/sound/deliver_table.mp3": [
-        31824,
-        "ba1b7ceb7fc4491fdc8fff6b47a5233fec798c7ed1e14e01e2eff36d8db686b5"
+        85725,
+        "b97a98ce34df8bb361e98beea7cdb2f80d26bb6ed12ac0cf05c7fc321d72cc2b"
       ],
       "foodscene/zereshk_polo/sound/drain.mp3": [
-        41040,
-        "f20f61183e039bf531ea8762480347fa2c7c436aba8fc9af6741b603ba297512"
+        89905,
+        "8afcc5589f2ae8c261d74e42a6f63a92de9f58d0316ddc97eccc3834eb2da296"
       ],
       "foodscene/zereshk_polo/sound/drawer_open.mp3": [
-        11232,
-        "da8b5c563b7e24eade3311f693e70f694a2b97b183358a068552910ecb4fadd8"
+        24285,
+        "9e6efe5391bff19c27762f8406957f0122892c209af7d9449e408b7a8bd73e6a"
       ],
       "foodscene/zereshk_polo/sound/finished.mp3": [
-        48672,
-        "8995b8b6440922e778b8c2a1e1b291d3ab0dc23106785edb4ba9b8a84cd0d878"
+        117908,
+        "d74d565298326a6728c6bbec2e74b481a3e64112f0e6e057ac6c63aa7c512414"
       ],
       "foodscene/zereshk_polo/sound/load_cart.mp3": [
-        23616,
-        "b020380459dcad3ac957c176aa5abcb4ee15639d638cb4051dc8af74a2b6468d"
+        66081,
+        "78b771f2a27c1b1e2ae3e416b288a12ed751f19a4548c2f0708bfab0256abb9b"
       ],
       "foodscene/zereshk_polo/sound/measure.mp3": [
-        32688,
-        "b3fb54ea9dba93675dd53ff6461a9c0fc7cfc45bf6c904b986b33b76eb7e871b"
+        71515,
+        "91a117b6b0bd48bc5f9e1c15c125ce3177e1807c3c847ef28c46a0385f953d12"
       ],
       "foodscene/zereshk_polo/sound/open.mp3": [
-        11232,
-        "291479f188c24c282cbaf69bdc635f822871f566e8403fca82791a24fb394973"
+        25121,
+        "d83109989ce430f8dc3055c8a508737df3f599ac2ce297410c089c4d7b0b589a"
       ],
       "foodscene/zereshk_polo/sound/order.mp3": [
-        37728,
-        "c2526ea3a73fd2c547744842ab31bc7a59544b56d118a90d9d92c81cbc150d44"
+        81128,
+        "041d79d2beb61cdba6ef1cfd7b73e5232a2d3b5cb7c83c42b879b47c58a0a301"
       ],
       "foodscene/zereshk_polo/sound/plate_meal.mp3": [
-        68976,
-        "8eb823d03e2312b6e3af38ff4a6c11b20f604b271cea9c21a2eff6cccde77087"
+        173915,
+        "1e45a1de7035917a1b3dfa2293c9b42d5a3d78367e5a765bf62bee9704eced50"
       ],
       "foodscene/zereshk_polo/sound/push_cart.mp3": [
-        21168,
-        "495a4e8fed5562ce5d944ed701325df16bef2e264b3993b4950c17c987065070"
+        58558,
+        "bcb53490cd72e35fea2a41c2135d2a81d5a7f4795406cb6fcf26d5708684e34b"
       ],
       "foodscene/zereshk_polo/sound/steam.mp3": [
-        69696,
-        "7a2bfffa4b04afdc47f747dc83f14777745e99c938fc3a67ee418864f3cb7635"
+        168899,
+        "595ea0f8cc6be1dc59e7d45811d96bcb3fdc8a47d821b6c4308b4a9018e6569f"
       ],
       "foodscene/zereshk_polo/sound/tahdig.mp3": [
-        61200,
-        "2821ec5dc6eaef6d2f961f4758374ee6687c4f30a2e42fb43b11cc44bc86a790"
+        142568,
+        "992bd81ab9a7984de588c49e5aa60315472be4c58d31c4d24ff6453d702b5a01"
       ],
       "foodscene/zereshk_polo/sound/wash.mp3": [
-        45216,
-        "72df5f92b4b291c39216e2e45b25f8004f97ccc48b9546a237eb0746af5e68ca"
+        113311,
+        "7f07276a1e778f189cc3009b980b1e6bded8a3173670fd3811ab2f0f937de2be"
       ],
       "foodscene/zereshk_polo/sound/welcome.mp3": [
-        52560,
-        "a6be818b8b59e70b03115c7d0cc86c2d1637012ea9f29f286c83b95fe16c46d5"
+        128775,
+        "c6bbf842e43deb7186c5c70a755e2140bcdb34d70d30d1807368e22606106261"
       ],
       "foodscene/zereshk_polo/zereshk_polo-plan.txt": [
-        32929,
-        "82607352f9b64758ad23efd69cb1584f49dd755b0d7ade7672181c788c79fb95",
-        "f4857bb9b439c82166943537c2e3e89c846ac383bf5b99f284f2b6fd87600621"
+        33665,
+        "452771a9a7e171181e0f9793a4ca0175f5e5be99d89e795143d3605d486e4c7b",
+        "c97cd7a2d70d162ed3ea057e653dba1d0d19d7bdc8ec22cae87b8f82f58a6505"
       ]
     }
   },

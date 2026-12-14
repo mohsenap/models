@@ -8,6 +8,12 @@ var cuts: Array[Node3D] = []
 var berries: Node3D
 var sauce_pool: MeshInstance3D
 var saffron_water: MeshInstance3D
+var chicken_heat: Node3D
+var berry_heat: Node3D
+var chicken_dial: Node3D
+var berry_dial: Node3D
+var chicken_spot: Vector3
+var berry_spot: Vector3
 
 func start(food: Dictionary, chef: Camera3D, stockroom: Inventory) -> void:
 	var room: Dictionary = get_parent().get_node("PrepareKitchen").food_storage
@@ -37,6 +43,45 @@ func start(food: Dictionary, chef: Camera3D, stockroom: Inventory) -> void:
 			unit.second_door = room.dishes.find_child("BasecabinetRightHinge",true,false)
 	dishes[-2].kind = "ChickenPlatter"
 	super.start(food,chef,stockroom)
+	chicken_heat = side_burner("_003",1.0)
+	berry_heat = side_burner("",.58)
+	chicken_spot = chicken_heat.global_position + Vector3.UP*.032
+	berry_spot = berry_heat.global_position + Vector3.UP*.032
+	chicken_dial = side_dial("_003")
+	berry_dial = side_dial("")
+
+func side_burner(suffix: String, size: float) -> Node3D:
+	var stove := service.burner.get_parent_node_3d() as Node3D
+	var cap := stove.find_child("Burner cap"+suffix,true,false) as Node3D
+	var heat := service.burner.duplicate() as Node3D
+	stove.add_child(heat)
+	heat.global_position = cap.global_position
+	heat.global_position.y = service.burner.global_position.y
+	heat.scale = Vector3(size,1,size)
+	heat.hide()
+	return heat
+
+func side_dial(suffix: String) -> Node3D:
+	var stove := service.burner.get_parent_node_3d() as Node3D
+	var knob := stove.find_child("Control dial"+suffix,true,false) as Node3D
+	var mark := stove.find_child("Dial index"+suffix,true,false) as Node3D
+	var pivot := Node3D.new()
+	stove.add_child(pivot)
+	pivot.global_position = knob.global_position
+	knob.reparent(pivot)
+	mark.reparent(pivot)
+	return pivot
+
+func set_heat(heat: Node3D, dial: Node3D, setting: float) -> void:
+	if setting > 0:
+		await visit(heat.global_position+Vector3(-.72,.49,.15),heat.global_position,55.)
+	game_audio.effect("burner" if setting > 0 else "click")
+	await slide(dial,"rotation:z",setting,.35)
+	heat.visible = setting > 0
+	if heat.visible:
+		await get_tree().create_timer(.35).timeout
+	else:
+		frying_active = false
 
 func register_cabinet(stockroom: Inventory, cabinet: Node3D, prefix: String, kind: String, item: Node3D) -> void:
 	var unit := stockroom.register(kind,item,item.get_parent(),"کابینت",cabinet.find_child(prefix+"LeftHinge",true,false))
@@ -76,9 +121,28 @@ func speak_step() -> void:
 func serving_vessel() -> Dictionary:
 	return picked.get("Platter",{})
 
+func flame(on: bool) -> void:
+	if service.burner.visible == on:
+		return
+	await super.flame(on)
+
+func move_item(kind: String, point: Vector3, location: String, holder: Node3D = self) -> void:
+	# Both inherited rice steps bring the pot from the sink to the stove.
+	if kind == "StockPot" and point == BURNER:
+		await light_burner()
+	await super.move_item(kind,point,location,holder)
+
+func light_burner() -> void:
+	await visit(BURNER+Vector3(-.64,.36,.25),BURNER,52.)
+	await flame(true)
+	await get_tree().create_timer(.35).timeout
+
 func cook(action_id: String) -> void:
 	if action_id in ["measure","wash","boil","drain","bring_cart","push_cart"]:
 		await super.cook(action_id)
+		if action_id == "boil":
+			steam.emitting = false
+			await flame(false)
 		return
 	narrate(voice_for(action_id))
 	match action_id:
@@ -198,17 +262,13 @@ func steam_rice() -> void:
 		await slide(spoon,"global_position",above,.28)
 	await slide(spoon,"global_rotation",rest,.32)
 	await return_item("Teaspoon")
-	await flame(true)
 	await move_item("PotLid",pot.to_global(Vector3.UP*.163),"در قابلمه",pot)
 	show_steam(pot,.19)
 	await slide(service.dial,"rotation:z",.45,.3)
 	await time_card(BURNER+Vector3.UP*.20,"دم کشیدن برنج • ۴۰ دقیقه")
 	for potato in slices: potato.material_override = Props.finish(Color("#d89135"))
 	vents.queue_free()
-	await flame(false)
-	steam.emitting = false
-	await return_item("PotLid")
-	await return_item("StockPot")
+	service.burner.scale = Vector3(.72,.7,.72)
 
 func bloom_saffron() -> void:
 	await add_to_bowl("Saffron",Color("#c46e21"),true,"RiceCup")
@@ -218,7 +278,12 @@ func bloom_saffron() -> void:
 	var bounds := nozzle.get_aabb()
 	var spout := nozzle.to_global(Vector3(bounds.get_center().x,bounds.position.y,bounds.end.z))
 	await move_item("RiceCup",spout-Vector3.UP*.13,"زیر شیر کتری")
+	var lever := boiler.find_child("Tap lever",true,false) as Node3D
+	var closed := lever.rotation.y
+	await visit(spout+Vector3(.16,.11,.41),spout,42.)
+	await slide(lever,"rotation:y",closed-PI/2,.38)
 	await stream_between(spout,cup.global_position+Vector3.UP*.06,Color("#dadcce"),.6)
+	await slide(lever,"rotation:y",closed,.38)
 	saffron_water = surface_disc(cup,Vector3.UP*.064,.032,.003,Color("#eba51d"))
 	await time_card(spout,"دم کردن زعفران • ۱۰ دقیقه")
 	await return_item("RiceCup")
@@ -243,26 +308,35 @@ func pan_oil(pan: Node3D, center: Vector3, radius: float) -> void:
 	await return_item("Oil")
 
 func fry_onion() -> void:
-	await cut("Onion",5)
+	await cut("Onion",12)
+	# Spread four batches of crescents across the board and keep them in one pan group.
+	var strands := onion.get_children()
+	for layer in range(1,4):
+		var angle := layer * TAU / 3.
+		for strand in strands:
+			var extra := strand.duplicate() as MeshInstance3D
+			onion.add_child(extra)
+			extra.rotate_y(angle+.41)
+			extra.position += Vector3(.036*cos(angle),layer*.005,.036*sin(angle))
 	var pan := prop("ChickenPan")
-	await move_item("ChickenPan",BURNER,"اجاق")
-	await flame(true)
-	await close_up(BURNER)
+	await set_heat(chicken_heat,chicken_dial,1.15)
+	await move_item("ChickenPan",chicken_spot,"اجاق")
+	await close_up(chicken_spot)
 	await set_lid(false)
 	await pan_oil(pan,Vector3.ZERO,.130)
-	await close_up(BURNER)
+	await close_up(chicken_spot)
 	await move_food(onion,pan,Vector3.UP*.013,Vector3.ONE,false)
 	var spoon := prop("Teaspoon")
-	await slide(spoon,"global_position",BURNER+Vector3.UP*.16,.42)
+	await slide(spoon,"global_position",chicken_spot+Vector3.UP*.16,.42)
 	await slide(spoon,"rotation:x",.76,.24)
 	for i in 24:
 		var angle := i*TAU/12.
-		await slide(spoon,"global_position",BURNER+Vector3(.043*cos(angle),.025,.043*sin(angle)),.095)
+		await slide(spoon,"global_position",chicken_spot+Vector3(.043*cos(angle),.025,.043*sin(angle)),.095)
 		onion.rotation.y -= .19
 		onion.position = Vector3(.019*cos(angle),.013,.019*sin(angle))
 	await slide(spoon,"rotation:x",0.,.2)
 	await return_item("Teaspoon")
-	await time_card(BURNER+Vector3.UP*.12,"تفت پیاز • تا طلایی شدن")
+	await time_card(chicken_spot+Vector3.UP*.12,"تفت پیاز • تا طلایی شدن")
 	var gold := Props.finish(Color("#dfaa57"))
 	for strand in onion.get_children(): strand.material_override = gold
 
@@ -332,7 +406,7 @@ func brown_chicken() -> void:
 		await slide(knife,"global_position",bottom+Vector3.UP*.115,.2)
 		await slide(piece,"position:x",piece.position.x+side*.052,.22)
 	await slide(knife,"global_rotation",Vector3.ZERO,.23)
-	await close_up(BURNER)
+	await close_up(chicken_spot)
 	for i in cuts.size():
 		var piece := cuts[i]
 		var angle: float = (i%2)*PI+(2. if i >= 6 else floori(i/2.))*PI/3.
@@ -340,13 +414,13 @@ func brown_chicken() -> void:
 		if i in [4,5]: at = Vector3((i-4.5)*.071,.046,0)
 		await move_food(piece,pan,at,Vector3.ZERO,false)
 		piece.rotation.y = -angle
-	await time_card(BURNER+Vector3.UP*.15,"طلایی شدن روی اول مرغ")
+	await time_card(chicken_spot+Vector3.UP*.15,"طلایی شدن روی اول مرغ")
 	var browned := Props.finish(Color("#c77935"),0,Vector2(5,5))
 	for piece in cuts:
 		await slide(piece,"rotation:z",PI,.28)
 		for surface in piece.get_children():
 			if surface.name != &"Bone": surface.material_override = browned
-	await time_card(BURNER+Vector3.UP*.15,"سرخ شدن طرف دوم مرغ")
+	await time_card(chicken_spot+Vector3.UP*.15,"سرخ شدن طرف دوم مرغ")
 	await wash_tools()
 
 func braise_chicken() -> void:
@@ -357,11 +431,11 @@ func braise_chicken() -> void:
 	Props.vessel(water_jug,[Vector2(.001,.002),Vector2(.042,.002),Vector2(.048,.118),Vector2(.045,.118),Vector2(.039,.008),Vector2(.001,.008)],Props.finish(Color("#bdd9dc"),.35))
 	await close_up(SINK)
 	await stream_between(SINK+Vector3.UP*.24,SINK+Vector3.UP*.075,Color("#c1e3ee"),.7)
-	await slide(water_jug,"global_position",BURNER+Vector3(.13,.21,0),.55)
-	await close_up(BURNER)
+	await slide(water_jug,"global_position",chicken_spot+Vector3(.13,.21,0),.55)
+	await close_up(chicken_spot)
 	await slide(water_jug,"rotation:z",1.94,.28)
 	frying_active = false
-	await stream_between(water_jug.to_global(Vector3.UP*.12),BURNER+Vector3.UP*.028,Color("#bfdce5"),.78)
+	await stream_between(water_jug.to_global(Vector3.UP*.12),chicken_spot+Vector3.UP*.028,Color("#bfdce5"),.78)
 	water_jug.queue_free()
 	sauce_pool = surface_disc(pan,Vector3.UP*.036,.134,.005,Color("#dbab61"))
 	await pan_season("TomatoPaste",Color("#ae361f"))
@@ -369,17 +443,19 @@ func braise_chicken() -> void:
 	await pan_season("Turmeric",Color("#efb237"))
 	await pan_season("BlackPepper",Color("#493e35"))
 	await pan_season("Salt",Color.WHITE)
-	await move_item("RiceCup",BURNER+Vector3(.085,.18,0),"بالای تابه")
+	await move_item("RiceCup",chicken_spot+Vector3(.085,.18,0),"بالای تابه")
 	await slide(cup,"rotation:z",1.88,.28)
 	await stream_between(cup.to_global(Vector3.UP*.07),sauce_pool.global_position,Color.GOLD,.48)
 	saffron_water.position.y = .030
 	await slide(cup,"rotation:z",0.,.26)
 	await return_item("RiceCup")
 	await set_lid(true)
-	await slide(service.dial,"rotation:z",.45,.32)
-	await time_card(BURNER+Vector3.UP*.18,"پخت آرام مرغ در سس • ۴۵ تا ۶۰ دقیقه")
+	await slide(chicken_dial,"rotation:z",.45,.32)
+	await time_card(chicken_spot+Vector3.UP*.18,"پخت آرام مرغ در سس • ۴۵ تا ۶۰ دقیقه")
+	await set_heat(chicken_heat,chicken_dial,0.)
 	await flame(false)
-	await return_item("ChickenPan")
+	service.burner.scale = Vector3.ONE
+	steam.emitting = false
 
 func pan_season(kind: String, tint: Color) -> void:
 	var jar := prop(kind)
@@ -394,26 +470,43 @@ func pan_season(kind: String, tint: Color) -> void:
 func toast_berries() -> void:
 	var small := prop("BerryPan")
 	var bowl := prop("زرشک")
-	await move_item("BerryPan",BURNER,"روی شعله کوچک")
-	service.burner.scale = Vector3(.58,.8,.58)
-	await flame(true)
-	await slide(service.dial,"rotation:z",.39,.25)
+	await set_heat(berry_heat,berry_dial,.39)
+	await move_item("BerryPan",berry_spot,"روی شعله کوچک")
 	await pan_oil(small,Vector3.ZERO,.064)
-	await move_item("زرشک",BURNER+Vector3(.061,.144,0),"بالای تابه")
-	await close_up(BURNER)
+	await move_item("زرشک",berry_spot+Vector3(.061,.144,0),"بالای تابه")
+	await close_up(berry_spot)
 	await slide(bowl,"rotation:z",1.96,.28)
 	await move_food(berries,small,Vector3.UP*.012,Vector3.ONE,false)
 	await slide(bowl,"rotation:z",0.,.25)
 	await return_item("زرشک")
-	await close_up(BURNER)
+	await close_up(berry_spot)
 	for angle in [.12,-.12,.09,0.]:
 		await slide(small,"rotation:x",angle,.18)
-	await time_card(BURNER+Vector3.UP*.1,"تفت کوتاه زرشک • حرارت کم")
-	await flame(false)
-	service.burner.scale = Vector3.ONE
+	await time_card(berry_spot+Vector3.UP*.1,"تفت کوتاه زرشک • حرارت کم")
+	await set_heat(berry_heat,berry_dial,0.)
 	await return_item("BerryPan")
 
+func lift_both() -> void:
+	var center := (BURNER + chicken_spot)*.5
+	await visit(center+Vector3(-.92,.76,.14),center,56.)
+	var end := (Vector3(picked.StockPot.desk)+Vector3(picked.ChickenPan.desk))*.5
+	for phase in 3:
+		var motion := create_tween().set_parallel().set_trans(Tween.TRANS_SINE)
+		for kind in ["StockPot","ChickenPan"]:
+			var vessel := prop(kind)
+			var desk: Vector3 = picked[kind].desk
+			var lift := Vector3.UP*(.60 if kind == "StockPot" else .23)
+			var target := [vessel.global_position+lift,desk+lift,desk]
+			motion.tween_property(vessel,"global_position",target[phase],1.45 if phase == 1 else .42)
+		if phase == 1:
+			motion.tween_property(camera,"global_position",end+Vector3(-1.04,1.24,.15),1.45)
+		await motion.finished
+	for kind in ["StockPot","ChickenPan"]:
+		inventory.move(picked[kind],self,"میز کار")
+
 func plate_both() -> void:
+	await lift_both()
+	await return_item("PotLid")
 	await close_up(prop("ChickenPan").global_position)
 	await set_lid(false)
 	var rice_platter := prop("Platter")
