@@ -1,29 +1,29 @@
 سرآشپز    menu/sound/cafe_greeting.mp3
-[warmly] سلام، به کافه خوش اومدین!
+[excitedly] سلام به کافی‌شاپ خوش آمدید!
 
 سرآشپز    service/sound/welcome.mp3
-[naturally] خوش اومدین!
+[warmly] خوش اومدین، در خدمتتون هستم.
 
 سرآشپز    service/sound/ticket.mp3
-[naturally] سفارش میز یک رسید.
+[naturally] سفارشتون ثبت شد.
 
 سرآشپز    service/sound/answer.mp3
-[warmly] سلام، کافه‌ست. بفرمایین.
+[warmly] سلام، کافی‌شاپ، بفرمایید.
 
 مشتری    service/sound/customer_request.mp3
-[warmly] سلام، این سفارش برای میز یکه، لطفاً.
+[warmly] سلام سرآشپز، لطفاً سفارش من را آماده می‌کنید؟
 
 سرآشپز    service/sound/chef_thinks.mp3
-[naturally] سفارش رو دیدم.
+[thoughtfully] سفارشتون رو دیدم.
 
 سرآشپز    service/sound/accept.mp3
-[warmly] حتماً، الان آماده‌ش می‌کنم.
+[warmly] حتماً، با کمال میل. همین الان آماده‌ش می‌کنم.
 
 سرآشپز    service/sound/begin.mp3
-[naturally] شروع می‌کنم.
+[confidently] خب، شروع می‌کنم.
 
 سرآشپز    service/sound/pair.mp3
-[naturally] چای و شیرینی برای میز یک.
+[pleased] چای تازه‌دم و شیرینی؛ چه انتخاب دل‌چسبی.
 
 سرآشپز    service/sound/tray.mp3
 [naturally] یه سینی برمی‌دارم.
@@ -57,6 +57,9 @@
 
 سرآشپز    service/sound/tap.mp3
 [naturally] از سماور آب جوش می‌گیرم.
+
+سرآشپز    service/sound/collect_bowls.mp3
+[naturally] کاسه‌های لازم رو از کابینت برمی‌دارم و روی سینی‌ها می‌چینم.
 
 سرآشپز    service/sound/collect_plates.mp3
 [naturally] پیش‌دستی‌ها رو می‌چینم.
@@ -311,7 +314,7 @@
 [naturally] سینی‌ها رو روی چرخ می‌چینم.
 
 سرآشپز    service/sound/drive.mp3
-[naturally] سفارش رو می‌برم برای میز یک.
+[naturally] سفارش رو می‌برم سر میز.
 
 سرآشپز    service/sound/one_serve.mp3
 [warmly] بفرمایین، سفارش شما.
@@ -329,7 +332,7 @@
 [upbeat] دو تا
 
 مشتری    service/sound/num3.mp3
-[excited] سه تا
+[cheerfully] سه تا
 
 مشتری    service/sound/num4.mp3
 [playfully] چهار تا
@@ -341,7 +344,7 @@
 [cheerfully] دو اسکوپ می‌خوام!
 
 مشتری    service/sound/scoops3.mp3
-[excited] برای من سه اسکوپ، لطفاً!
+[playfully] سه اسکوپ، لطفاً.
 
 سرآشپز    items/scooped/sound/scoop_vanilla.mp3
 [naturally] یه اسکوپ بستنی وانیلی.
@@ -392,13 +395,13 @@
 [warmly] بستنی وانیلی، لطفاً.
 
 مشتری    service/sound/order_chocolate.mp3
-[excited] من بستنی شکلاتی می‌خوام!
+[pleased] بستنی شکلاتی می‌خوام، لطفاً.
 
 مشتری    service/sound/order_strawberry.mp3
 [cheerfully] بستنی توت‌فرنگی، لطفاً!
 
 مشتری    items/saffron/sound/order_saffron.mp3
-[pleased] بستنی سنتی زعفرونی، لطفاً.
+[pleased] بستنی سنتی، لطفاً.
 
 مشتری    service/sound/order_nut.mp3
 [delighted] برای من بستنی پسته‌ای!
@@ -407,13 +410,13 @@
 [cheerfully] فالودهٔ شیرازی، لطفاً!
 
 مشتری    items/mix/sound/order_mix.mp3
-[excited] فالوده‌بستنی می‌خوام!
+[cheerfully] فالوده‌بستنی می‌خوام، لطفاً.
 
 مشتری    items/black_tea/sound/order_black_tea.mp3
 [warmly] چای تازه‌دم، لطفاً.
 
 مشتری    items/cream_puff/sound/order_cream_puff.mp3
-[excited] نون خامه‌ای، لطفاً!
+[delighted] نون خامه‌ای، لطفاً.
 
 مشتری    items/napoleon/sound/order_napoleon.mp3
 [pleased] شیرینی ناپلئونی می‌خوام.
@@ -425,13 +428,13 @@
 [delighted] کیک شکلاتی، لطفاً!
 
 مشتری    items/tiramisu/sound/order_tiramisu.mp3
-[excited] برای من تیرامیسو!
+[pleased] برای من تیرامیسو، لطفاً.
 
 مشتری    items/cheesecake/sound/order_cheesecake.mp3
 [warmly] چیزکیک، لطفاً.
 
 مشتری    items/berry_cheesecake/sound/order_berry_cheesecake.mp3
-[excited] چیزکیک توت می‌خوام!
+[curiously] چیزکیک توت دارین؟
 
 مشتری    items/red_velvet/sound/order_red_velvet.mp3
 [pleased] کیک رد وِلوِت، لطفاً.
@@ -452,7 +455,7 @@
 [warmly] شیر داغ، لطفاً.
 
 مشتری    items/hot_chocolate/sound/order_hot_chocolate.mp3
-[excited] هات‌چاکلت می‌خوام!
+[cheerfully] هات‌چاکلت می‌خوام، لطفاً.
 
 مشتری    items/banana/sound/order_banana.mp3
 [cheerfully] شیرموز، لطفاً!

@@ -3,7 +3,7 @@ extends Node3D
 const COLORS := {
 	"vanilla":"fff1c8", "chocolate":"83432e", "traditional_saffron":"ffc340",
 	"pistachio":"afce74", "strawberry":"ff92a7", "mango":"ffaf24", "coffee":"ae7856",
-	"raspberry":"db3768", "peach":"ffa680", "lemon":"fff292", "blueberry":"8577d4",
+	"raspberry":"db3768", "peach":"ffa680", "saffron":"ffcc47", "blueberry":"8577d4",
 	"mint":"84e6bb", "caramel":"dc9241", "melon":"c5ec8e", "rose":"ffb3cf"
 }
 var freezer: Node3D
@@ -30,13 +30,13 @@ func prepare(service: Node3D) -> void:
 	flow.temporary.append(pack)
 	for i in orders.size():
 		var seat: Dictionary = orders[i]
-		var item := group(pack,Vector3((i%8-3.5)*.037,0,(i/8)*.17))
+		var item := group(pack,Vector3((i%8-3.5)*.037,0,(i/8)*.207))
 		seat.utensil = item
 		if seat.kind in ["shake","juice","nut_milk","vitamin"]:
 			item.name = "Straw"+str(i)
-			rod(item,Vector3.DOWN*.078,Vector3.UP*.078,.0038,"cd3932")
-			for j in 8:
-				cone(item,.071-j*.019,.0039,.0039,.006,"fff8e4")
+			rod(item,Vector3.DOWN*.101,Vector3.UP*.101,.0038,"cd3932")
+			for j in 11:
+				cone(item,.095-j*.019,.0039,.0039,.006,"fff8e4")
 			item.rotation.x = PI*.5
 		else:
 			if seat.kind == "falooda": noodles_orders.append(seat)
@@ -47,6 +47,10 @@ func prepare(service: Node3D) -> void:
 			ball(item,Vector3(0,0,-.047),.006,STEEL).scale = Vector3(1,.55,3)
 			ball(item,Vector3(0,0,.045),.014,STEEL).scale = Vector3(1,.28,1.5)
 	var desk: Vector3 = flow.work[0]+Vector3(0,0,.79)
+	var bowls := large_bowls+creams+noodles_orders
+	if bowls:
+		stock_bowls(bowls)
+		flow.task("برداشتن %s کاسه از کابینت و چیدن روی سینی‌ها" % flow.DIGITS[bowls.size()],"collect_bowls",flow.gather.bind("bowls"),true)
 	var has_straw := orders.size() > creams.size()+noodles_orders.size()+large_bowls.size()
 	flow.task("برداشتن نی و قاشق" if has_straw and (creams or noodles_orders or large_bowls) else ("برداشتن نی" if has_straw else "برداشتن قاشق دسر"),"utensils",fetch.bind(pack,desk+Vector3(-.46,.008,0),false),true)
 	var needs_sweets := not creams.is_empty() or orders.any(func(s): return s.kind in ["vitamin","bowl"])
@@ -98,7 +102,7 @@ func plan(service: Node3D) -> void:
 			if seat.id != "scooped": seat.flavors = ["traditional_saffron"]
 			for j in seat.flavors.size():
 				var flavor: String = CafeContent.flavors.NAMES.get(seat.flavors[j],"زعفرانی")
-				flow.task(seat.name+" • اسکوپ "+flow.DIGITS[j+1]+" • "+flavor,"scoop_"+seat.flavors[j],portion.bind(seat,j))
+				flow.task(seat.name+" • اسکوپ "+flow.DIGITS[j+1]+" • "+flavor,"scoop_traditional_saffron" if seat.flavors[j] == "saffron" else "scoop_"+seat.flavors[j],portion.bind(seat,j))
 		flow.task(title+"بستن یخچال و بازگشت","gelato_return",close_case.bind(i))
 	if creams:
 		flow.task("شکلات روی همهٔ بستنی‌ها","choc_all",decorate.bind(0))
@@ -122,7 +126,6 @@ func open_case(i: int, orders: Array) -> void:
 	var tray: Node3D = flow.trays[i]
 	flow.shot(tray.global_position,Vector3(0,.7,-.85))
 	for seat in orders:
-		bowl(seat)
 		var spoon: Node3D = seat.utensil
 		spoon.reparent(seat.glass)
 		await flow.carry(spoon,seat.glass.to_global(Vector3(-signf(seat.offset.x)*.098,.005,0)),.18,Vector3(.05,.4,-.54),.58)
@@ -183,15 +186,67 @@ func rod(parent: Node3D, a: Vector3, b: Vector3, r: float, color: String) -> Nod
 	part.quaternion = Quaternion(Vector3.UP,a.direction_to(b))
 	return part
 
-func bowl(seat: Dictionary) -> void:
-	var dish := group(flow.trays[seat.tray],seat.offset)
+# Trace the vessel cross section from the outside wall over the lip and back inside.
+func ring(parent: Node3D, profile: Array, color: String) -> void:
+	var surface := SurfaceTool.new()
+	surface.begin(Mesh.PRIMITIVE_TRIANGLES)
+	for i in 64:
+		var a := Vector3.RIGHT.rotated(Vector3.UP,TAU*i/64.)
+		var b := Vector3.RIGHT.rotated(Vector3.UP,TAU*(i+1)/64.)
+		for j in range(1,profile.size()):
+			var p: Vector2 = profile[j-1]
+			var q: Vector2 = profile[j]
+			var v := a*p.x+Vector3.UP*p.y
+			var w := b*p.x+Vector3.UP*p.y
+			var x := a*q.x+Vector3.UP*q.y
+			var y := b*q.x+Vector3.UP*q.y
+			for point in [v,x,w,x,y,w]: surface.add_vertex(point)
+	surface.index()
+	surface.generate_normals()
+	var shell := MeshInstance3D.new()
+	var mat := StandardMaterial3D.new()
+	mat.albedo_color = Color(color)
+	mat.roughness = .38
+	shell.material_override = mat
+	shell.mesh = surface.commit()
+	parent.add_child(shell)
+
+func open_bowl(dish: Node3D, foot: float, rim: float, h: float, outside: String, edge: String, inside: String, floor_y := .005) -> void:
+	cone(dish,floor_y*.5,foot,foot,floor_y,inside)
+	ring(dish,[Vector2(foot,0),Vector2(rim,h)],outside)
+	ring(dish,[Vector2(rim,h),Vector2(rim+.001,h+.002),Vector2(rim-.003,h+.003),Vector2(rim-.005,h)],edge)
+	ring(dish,[Vector2(rim-.005,h),Vector2(foot-.004,floor_y)],inside)
+
+func stock_bowls(bowls: Array) -> void:
+	var shelf: Node3D = flow.room.food_storage.pastry0.find_child("BasecabinetShelfSocket1",true,false)
+	var stack := 0
+	var first := 0
+	while first < bowls.size():
+		var count := 1
+		while count < 3 and first+count < bowls.size() and bowls[first+count].kind == bowls[first].kind:
+			count += 1
+		var base := Vector3((stack%4-1.5)*.216,.003,.11-(stack/4)*.20)
+		var step := .032 if bowls[first].kind == "bowl" else .023
+		for i in count:
+			var seat: Dictionary = bowls[first+i]
+			var dish := group(shelf,base+Vector3.UP*(count-1-i)*step)
+			dish.set_meta("batch_offset",base+Vector3.UP*i*step)
+			seat.bowl_slot = stack
+			bowl(seat,dish)
+		first += count
+		stack += 1
+
+func bowl(seat: Dictionary, dish: Node3D) -> void:
 	flow.temporary.append(dish)
 	seat.glass = dish
 	seat.tops = []
+	if seat.kind == "bowl":
+		var shell := group(dish,Vector3.ZERO)
+		shell.scale.x = 1.33
+		open_bowl(shell,.055,.077,.078,"137578","f7bd61","95dad0",.014)
+		return
 	var waffle: bool = seat.kind == "icecream"
-	cone(dish,.023,.043,.071,.046,"d58a3d" if waffle else "25b5bb")
-	cone(dish,.046,.073,.073,.005,"ffcf79" if waffle else "a4fff2")
-	cone(dish,.049,.066,.066,.002,"bb6b30" if waffle else "ddffff")
+	open_bowl(dish,.043,.071,.046,"d58a3d" if waffle else "25b5bb","ffcf79" if waffle else "a4fff2","bb6b30" if waffle else "ddffff")
 	for i in 32:
 		var axis := Vector3.RIGHT.rotated(Vector3.UP,i*TAU/32)
 		if waffle:
@@ -229,9 +284,13 @@ func noodles(parent: Node3D) -> void:
 	mesh.begin(Mesh.PRIMITIVE_TRIANGLES)
 	for i in 156:
 		var angle := i*2.4
-		var z := sin(i*1.17)*.048
-		var half := sqrt(.056*.056-z*z)
-		var y := -.015+.036*i/156.+.009*(1.-absf(z)/.048)
+		# Narrow the bottom layers to follow the bowl, allowing for waves and strand thickness.
+		var layer := i/155.
+		var radius := lerpf(.033,.051,layer)
+		var across := sin(i*1.17)*.86
+		var z := across*radius
+		var half := sqrt(radius*radius-z*z)
+		var y := -.013+.029*layer+.009*(1.-absf(across))
 		var start := i*25*5
 		for j in 25:
 			var x := half*(j/12.-1.)
@@ -263,7 +322,7 @@ func portion(seat: Dictionary, index: int) -> void:
 	flow.shot(origin,Vector3(.08,.91,-.28))
 	await flow.move(tool,origin,.76)
 	var food := group(tool,Vector3(-.036,.01,0) if fork else Vector3.ZERO)
-	var target := Vector3.UP*.066
+	var target := Vector3.UP*(.023 if fork else .037)
 	if fork:
 		noodles(food)
 	else:
@@ -271,12 +330,16 @@ func portion(seat: Dictionary, index: int) -> void:
 		ball(food,Vector3.ZERO,.032,color)
 		for j in 12:
 			ball(food,Vector3.RIGHT.rotated(Vector3.UP,j*TAU/12)*.024+Vector3.DOWN*.012,.009,color)
-		if seat.id == "mix": target.y = .106
+		if seat.id == "mix": target.y = .073
 		elif seat.flavors.size() == 4:
-			target += Vector3(.033 if index%2 else -.033,0,.033 if index > 1 else -.033)
+			# Three scoops against the sloping wall and one centered above them.
+			if index == 3:
+				target = Vector3.UP*.103
+			else:
+				target = Vector3.UP*.051+Vector3.BACK.rotated(Vector3.UP,index*TAU/3.)*.025
 		elif seat.flavors.size() > 1:
-			target.x = [-.032,.032,0.][index]
-			if index == 2: target.y += .055
+			target = Vector3([-.024,.024,0.][index],.050,0)
+			if index == 2: target.y += .052
 		seat.tops.append(target+Vector3.UP*.032)
 	var end := dish.to_global(target)-food.position
 	await flow.move(tool,origin+Vector3.UP*.62,.58)
@@ -302,7 +365,7 @@ func decorate(k: int, selected: Array = []) -> void:
 		flow.shot(dish.global_position+Vector3.UP*.09,Vector3(.06,.32,.38))
 		if absf(bottle.rotation.z) > 2.: await flow.tween().tween_property(bottle,"rotation:z",TAU-.55 if bottle.rotation.z > 0 else -.55,.42).finished
 		bottle.rotation.z = -.55
-		var points: Array = seat.tops if ice else [Vector3(0,.098,.035)]
+		var points: Array = seat.tops if ice else [Vector3(0,.055,.035)]
 		for top: Vector3 in points:
 			var last := top
 			for i in 33:
@@ -321,14 +384,14 @@ func decorate(k: int, selected: Array = []) -> void:
 				last = p
 		if not ice:
 			if k == 2:
-				seat.syrup = cone(dish,.051,.066,.066,.003,"cd2654")
-				await flow.tween().tween_property(seat.syrup,"position:y",.058,.42).finished
+				seat.syrup = cone(dish,.029,.052,.052,.003,"cd2654")
+				await flow.tween().tween_property(seat.syrup,"position:y",.031,.42).finished
 			else:
 				var mat: StandardMaterial3D = seat.syrup.mesh.material.duplicate()
 				seat.syrup.mesh.material = mat
 				var mix: Tween = flow.tween().set_parallel()
 				mix.tween_property(mat,"albedo_color",Color("ee7960"),.55)
-				mix.tween_property(seat.syrup,"position:y",.063,.55)
+				mix.tween_property(seat.syrup,"position:y",.037,.55)
 				await mix.finished
 		await flow.move(bottle,bottle.global_position+Vector3.UP*.22)
 	await flow.tween().tween_property(bottle,"rotation:z",-PI,.42).finished
@@ -339,13 +402,26 @@ func candy(parent: Node3D, at: Vector3, i: int) -> Node3D:
 	sweet.scale.y = .55
 	return sweet
 
+func drop_candy(parent: Node3D, end: Vector3, i: int) -> Node3D:
+	var offset := Vector3.RIGHT.rotated(Vector3.UP,i*2.4)*.009
+	var sweet := candy(parent,parent.to_local(jar.to_global(offset+Vector3.UP*.066)),i)
+	var exit := parent.to_local(jar.to_global(offset+Vector3.UP*.103))
+	if flow.replaying:
+		sweet.position = end
+	else:
+		var fall := create_tween()
+		fall.tween_property(sweet,"position",exit,.085)
+		fall.tween_property(sweet,"position",end,.19).set_trans(Tween.TRANS_QUAD).set_ease(Tween.EASE_IN)
+	return sweet
+
 func stock() -> void:
 	cabinet = flow.room.food_storage.pastry2
 	var shelf: Node3D = cabinet.find_child("BasecabinetShelfSocket1",true,false)
 	jar = group(shelf,Vector3(.18,.005,.12))
 	flow.temporary.append(jar)
-	cone(jar,.046,.038,.038,.092,"a6ecff50")
-	cone(jar,.092,.04,.04,.006,"ffb43d")
+	var glass := cone(jar,.046,.038,.038,.092,"a6ecff50") as MeshInstance3D
+	glass.mesh.cap_top = false
+	ring(jar,[Vector2(.04,.089),Vector2(.04,.095),Vector2(.019,.095),Vector2(.019,.089),Vector2(.04,.089)],"ffb43d")
 	for i in 140:
 		var p := Vector3.RIGHT.rotated(Vector3.UP,2.4*i)*(.033*sqrt((i%28)/28.))
 		candy(jar,p+Vector3.UP*(.009+.016*(i/28)),i).scale *= 1.55
@@ -364,9 +440,9 @@ func sprinkle(seat: Dictionary) -> void:
 		for i in 14:
 			var r := .023*sqrt(i/14.)
 			var end := top+Vector3.RIGHT.rotated(Vector3.UP,i*2.4)*r+Vector3.UP*(sqrt(.032*.032-r*r)-.028)
-			var sweet := candy(dish,dish.to_local(jar.to_global(Vector3.UP*.096)),i)
-			create_tween().set_trans(Tween.TRANS_QUAD).set_ease(Tween.EASE_IN).tween_property(sweet,"position",end,.22)
+			drop_candy(dish,end,i)
 			if not flow.replaying: await get_tree().create_timer(.045).timeout
+	if not flow.replaying: await get_tree().create_timer(.25).timeout
 	await flow.tween().tween_property(jar,"rotation:z",0.,.4).finished
 
 # Follow the same spiral for the piping nozzle, chocolate and candy.
@@ -419,10 +495,10 @@ func crown(seat: Dictionary) -> void:
 		var p := swirl(t,size)
 		var outward := Vector3(p.x,0,p.z).normalized()
 		var end := p+outward*(.0135*size*(1.-.75*pow(t,7.)))+Vector3.UP*.005
-		var sweet := candy(icing,icing.to_local(jar.to_global(Vector3.UP*.096)),i)
+		var sweet := drop_candy(icing,end,i)
 		sweet.rotation = Vector3(.43,i*1.7,.32)
-		create_tween().set_trans(Tween.TRANS_QUAD).set_ease(Tween.EASE_IN).tween_property(sweet,"position",end,.23)
 		if not flow.replaying: await get_tree().create_timer(.046).timeout
+	if not flow.replaying: await get_tree().create_timer(.25).timeout
 	await flow.tween().tween_property(jar,"rotation:z",0.,.37).finished
 	await flow.carry(jar,rest,.23,Vector3(.08,.34,.55),.64)
 	flow.shot(center,Vector3(.05,.19,.28))

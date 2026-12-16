@@ -169,6 +169,9 @@ func plan(entries: Array[Dictionary]) -> void:
 			task("خرد کردن موز "+DIGITS[i+1]+" داخل پارچ","banana_cut",dairy.cut.bind(i))
 		task("مخلوط کردن شیر و موز","banana_mix",dairy.blend)
 	for kind in ["shake","milk"]:
+		if kind == "milk":
+			if fresh: bar.plan(fresh)
+			desserts.plan(self)
 		for i in needed:
 			var servings := seats.filter(func(s): return s.tray == i and s.kind == kind)
 			if servings.is_empty(): continue
@@ -179,7 +182,6 @@ func plan(entries: Array[Dictionary]) -> void:
 				var cue := "pour_shake" if cold else ("mix_chocolate" if seat.id == "hot_chocolate" else "pour_milk")
 				task(seat.name+" • "+DIGITS[seat.unit+1],cue,dairy.serve.bind(seat))
 			task("برگرداندن سینی %s به میز کار" % DIGITS[i+1],"return",return_tray.bind(i,false))
-	if fresh: bar.plan(fresh)
 	if cups:
 		task("گرفتن دانه‌های قهوه در لیوان بزرگ","beans",coffee.dispense)
 		task("پر کردن مخزن قهوه‌ساز","hopper",coffee.load_hopper)
@@ -196,7 +198,6 @@ func plan(entries: Array[Dictionary]) -> void:
 		task("ریختن چای در %s استکان" % DIGITS[tea_count],"brew" if tea_count>1 else "one_brew",brew)
 		task("پر کردن استکان‌ها با شیر سماور","tap",hot_water)
 		task("برگرداندن سینی چای به میز کار","return",return_tray.bind(0,false))
-	desserts.plan(self)
 	task("آوردن چرخ پذیرایی","cart",bring_cart)
 	task("چیدن سینی روی چرخ","load" if needed>1 else "one_load",load_cart)
 	task("بردن چرخ به سالن کافی‌شاپ","drive",drive)
@@ -236,10 +237,10 @@ func doors(left: Node3D, right: Node3D, opened: bool) -> void:
 	await swing.finished
 
 func gather(kind: String) -> void:
-	var cabinet: Node3D = room.food_storage[{"tray":"pastry0","tea":"pastry1","plate":"pastry2","espresso":"pastry3","large":"pastry1"}[kind]]
+	var cabinet: Node3D = room.food_storage[{"tray":"pastry0","tea":"pastry1","plate":"pastry2","espresso":"pastry3","large":"pastry1","bowls":"pastry0"}[kind]]
 	var left := cabinet.find_child("BasecabinetLeftHinge",true,false) as Node3D
 	var right := cabinet.find_child("BasecabinetRightHinge",true,false) as Node3D
-	var shelf := cabinet.find_child("BasecabinetShelfSocket1" if kind == "large" else "BasecabinetShelfSocket2",true,false) as Node3D
+	var shelf := cabinet.find_child("BasecabinetShelfSocket1" if kind in ["large","bowls"] else "BasecabinetShelfSocket2",true,false) as Node3D
 	shot(shelf.global_position,Vector3(0,.17,1.52))
 	await doors(left,right,true)
 	var items: Array[Node3D] = []
@@ -253,6 +254,12 @@ func gather(kind: String) -> void:
 	else:
 		var n := 0
 		for seat in seats:
+			if kind == "bowls":
+				if not seat.has("bowl_slot"): continue
+				items.append(seat.glass)
+				parents.append(trays[seat.tray])
+				targets.append(trays[seat.tray].to_global(seat.offset))
+				continue
 			if kind in ["espresso","large"]:
 				if kind == "large" and seat.kind not in ["milk","shake","juice","nut_milk","vitamin"]: continue
 				if kind == "espresso" and seat.kind != kind: continue
@@ -281,9 +288,12 @@ func gather(kind: String) -> void:
 	batch.global_position = shelf.global_position+Vector3.BACK*.91
 	for i in items.size():
 		var item := items[i]
-		remember(item)
+		if kind != "bowls": remember(item)
 		item.reparent(batch)
 		var at := Vector3(0,i*.035,0)
+		if kind == "bowls":
+			at = item.get_meta("batch_offset")
+			await move(item,item.global_position+Vector3.UP*.04,.15)
 		if kind == "large": at = Vector3((i%4-1.5)*.115,0,(i/4-1)*.12)
 		if kind == "espresso": at = Vector3((i%3-1)*.16,0,(i/3-1)*.16)
 		if kind == "plate": at = Vector3((i/4-1.5)*.18,(i%4)*.014,0)
@@ -485,8 +495,31 @@ func fill(seat: Dictionary, mouth: Vector3, low: float, high: float) -> void:
 	stream.mesh = shape
 	add_child(stream)
 	GameAudio.effect("samovar" if low>.01 else "tea_pour")
+	var bubbles: Array[MeshInstance3D] = []
+	if low > .01:
+		var bead := SphereMesh.new()
+		bead.radius = .00135
+		bead.height = .0027
+		bead.radial_segments = 8
+		bead.rings = 4
+		var foam := StandardMaterial3D.new()
+		foam.transparency = BaseMaterial3D.TRANSPARENCY_ALPHA
+		foam.albedo_color = Color("fff3c799")
+		foam.roughness = .12
+		bead.material = foam
+		for i in 20:
+			var bubble := MeshInstance3D.new()
+			bubble.mesh = bead
+			seat.glass.add_child(bubble)
+			bubbles.append(bubble)
 	var pour := tween()
 	pour.tween_method(func(h: float):
+		for i in bubbles.size():
+			var phase := fposmod(i*.618+(h-low)*(48.+i%5*5.),1.)
+			var radius := .004+.0024*(i%6)
+			bubbles[i].position = Vector3(radius*cos(i*2.4),.01+h*phase,radius*sin(i*2.4))
+			bubbles[i].scale = Vector3.ONE*(.45+.84*phase)
+
 		liquid.mesh.height = h
 		liquid.position.y = .009+h*.5
 		var surface: Vector3 = seat.glass.global_position+Vector3.UP*(.009+h)
@@ -496,6 +529,7 @@ func fill(seat: Dictionary, mouth: Vector3, low: float, high: float) -> void:
 	if low>.01:
 		pour.parallel().tween_property(liquid.mesh.material,"albedo_color",Color("#86190cce"),.86)
 	await pour.finished
+	for bubble in bubbles: bubble.queue_free()
 	stream.queue_free()
 
 func prepare_table() -> void:
@@ -523,23 +557,26 @@ func raise_cart() -> void:
 			part.position.y += rise
 
 func bring_cart() -> void:
-	if trays.size() == 4: raise_cart()
+	prepare_shelves()
 	shot(cart.global_position+Vector3.UP*.54,Vector3(1,.74,1.52))
 	await room.service.drive(Vector3(9.28,0,-12.89),camera)
 	await room.service.drive(Vector3(17.8,0,-12.89),camera)
 	await tween().tween_property(cart,"rotation:y",PI,.55).finished
 
-func shelf_y(i: int) -> float:
-	var top := FOUR_TRAY_TOP if trays.size()==4 else NORMAL_TOP
-	return top if trays.size()==1 else lerpf(top,LOWER_LEVEL,float(i)/(trays.size()-1))
-
-func load_cart() -> void:
+func prepare_shelves() -> void:
+	if trays.size() == 4: raise_cart()
 	var shelf := cart.find_child("Walnut shelf_001",true,false) as MeshInstance3D
 	for i in range(1,trays.size()-1):
 		var extra := shelf.duplicate() as Node3D
 		shelf.get_parent().add_child(extra)
 		extra.global_position.y -= shelf_y(0)-shelf_y(i)
 		temporary.append(extra)
+
+func shelf_y(i: int) -> float:
+	var top := FOUR_TRAY_TOP if trays.size()==4 else NORMAL_TOP
+	return top if trays.size()==1 else lerpf(top,LOWER_LEVEL,float(i)/(trays.size()-1))
+
+func load_cart() -> void:
 	if trays.size()==4:
 		shot(cart.global_position+Vector3.UP*.66,Vector3(1.44,.32,1.84))
 	else:

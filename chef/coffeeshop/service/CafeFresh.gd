@@ -9,7 +9,7 @@ const RECIPES := {
 	"pine":"موز، شیر، حلقهٔ کمپوت آناناس و بستنی وانیلی"
 }
 const BLENDS := {
-	"gold":{"ice":"traditional_saffron","label":"بستنی زعفرانی، پودر بادام و گل محمدی","powders":["efd5a1","cb4566"],"base":"ffcd68","rim":"874255"},
+	"gold":{"ice":"saffron","label":"بستنی زعفرانی، پودر بادام و گل محمدی","powders":["efd5a1","cb4566"],"base":"ffcd68","rim":"874255"},
 	"cocoa":{"ice":"chocolate","label":"بستنی شکلاتی، پودر فندق و کاکائو","powders":["c88d57","612d23"],"base":"a76344","rim":"472842"},
 	"emerald":{"ice":"pistachio","label":"بستنی پسته‌ای، پودر پسته و هل","powders":["91ad39","d8bc8a"],"base":"bfd37e","rim":"106358"},
 	"island":{"ice":"mango","label":"بستنی انبه، پودر نارگیل و زنجبیل","powders":["fff9ed","d69a36"],"base":"ffad49","rim":"126488"}
@@ -66,7 +66,6 @@ var pineapple: Array[Node3D] = []
 var rings: Array[Node3D] = []
 var servings := 0
 var milk_supply: Node3D
-var bowl_stack: Array[Node3D] = []
 
 func prepare(service: Node3D, desserts: Node3D, orders: Array) -> void:
 	flow = service
@@ -151,13 +150,6 @@ func prepare(service: Node3D, desserts: Node3D, orders: Array) -> void:
 		flow.task("آماده‌سازی بستنی ویتامینه‌ها","order_ice",collect_ice.bind(chilled),true)
 	if bowls:
 		slices = props.group(board,Vector3.ZERO)
-		for i in bowls:
-			var dish: Node3D = props.group(self,Vector3(19.1+(i/4)*.26,.905+(i%4)*.023,-10.27))
-			props.cone(dish,.01,.054,.06,.02,"144852")
-			props.cone(dish,.04,.055,.077,.055,"137578").scale.x = 1.33
-			props.cone(dish,.068,.078,.078,.005,"f7bd61").scale.x = 1.33
-			props.cone(dish,.071,.074,.074,.003,"155459").scale.x = 1.33
-			bowl_stack.append(dish)
 
 func plan(orders: Array) -> void:
 	var rinse_needed: bool = flow.shakes > 0
@@ -222,6 +214,11 @@ func start_banana() -> void:
 	await milk.peel(0)
 
 func asset(key: String, parent: Node3D, at: Vector3) -> Node3D:
+	if key == "apple":
+		var fruit: Node3D = props.group(parent,at)
+		apple_mesh(fruit,false)
+		props.rod(fruit,Vector3.UP*.063,Vector3(.005,.086,.002),.0019,"56351b")
+		return fruit
 	var item := CafeContent.model(key)
 	if key == "walnut":
 		for part: MeshInstance3D in item.find_children("*","MeshInstance3D",true,false):
@@ -231,6 +228,61 @@ func asset(key: String, parent: Node3D, at: Vector3) -> Node3D:
 	parent.add_child(item)
 	item.position = at
 	return item
+
+# Both pieces follow the same lobed profile, including the stem and blossom dimples.
+func apple_point(t: float, angle: float) -> Vector3:
+	var h := -cos(t)
+	var lobe := cos(5.*angle)
+	var radius := .039*sin(t)*(1.+.115*h+.021*lobe)
+	var y := .036+.04*h-.014*pow(maxf(h,0.),13.)+.009*pow(maxf(-h,0.),10.)
+	y += .002*lobe*sin(t)*h*h
+	return Vector3(radius*cos(angle),y,radius*sin(angle))
+
+func apple_mesh(parent: Node3D, cut: bool) -> void:
+	var mesh := SurfaceTool.new()
+	mesh.begin(Mesh.PRIMITIVE_TRIANGLES)
+	var count := 40 if cut else 80
+	var center := Vector3.UP*.036 if cut else Vector3.ZERO
+	for i in 41:
+		var t := PI*i/40.
+		for j in count+1:
+			var a := PI*(j/40.-.5)
+			var p := apple_point(t,a)
+			var stripe := sin(a*23.+t*.8)+.5*sin(a*37.-t*1.7)
+			var blush := clampf(.43+.28*cos(a*3.+t)+.11*stripe+.12*sin(7.*a),0.,1.)
+			var color := Color("8c1017").lerp(Color("ef3821"),blush)
+			color = color.lerp(Color("ffbe51"),pow(absf(cos(t)),6.)*.78)
+			if (i*37+j*17)%47 == 1: color = color.lightened(.23)
+			mesh.set_color(color)
+			mesh.add_vertex(p-center)
+			if not i or not j: continue
+			var n := i*(count+1)+j
+			for k in [n-count-2,n-count-1,n,n-count-2,n,n-1]: mesh.add_index(k)
+	if cut:
+		mesh.set_smooth_group(1)
+		var face_vertex := 0
+		for side in [-1.,1.]:
+			for i in 40:
+				var p := apple_point(PI*i/40.,side*PI*.5)-center
+				var q := apple_point(PI*(i+1)/40.,side*PI*.5)-center
+				for point in [Vector3.ZERO,p*.96,q*.96,p*.96,p,q,p*.96,q,q*.96]:
+					mesh.set_color(Color("dc3020") if point == p or point == q else (Color("e7ce8c") if point == Vector3.ZERO else Color("fff6d3")))
+					mesh.add_vertex(point)
+					mesh.add_index((count+1)*41+face_vertex)
+					face_vertex += 1
+			var seed: Node3D = props.ball(parent,Vector3(0,.002,side*.005),.0023,"592b13")
+			seed.scale = Vector3(.55,1.9,.86)
+			seed.rotation.x = side*.37
+	mesh.generate_normals()
+	var skin := MeshInstance3D.new()
+	var mat := StandardMaterial3D.new()
+	mat.vertex_color_use_as_albedo = true
+	mat.vertex_color_is_srgb = true
+	mat.roughness = .36
+	mat.cull_mode = BaseMaterial3D.CULL_DISABLED
+	skin.mesh = mesh.commit()
+	skin.material_override = mat
+	parent.add_child(skin)
 
 func chop(at: Vector3, strokes: int, step: float) -> void:
 	var knife: Node3D = milk.knife
@@ -273,8 +325,21 @@ func cut_fruit(key: String) -> void:
 		await flow.carry(fruit,board.to_global(at),.13,Vector3(.08,.38,.38),.62)
 		var carrot := key == "carrot"
 		var apple := key == "apple"
-		await chop(board.to_global(at),4 if carrot else (2 if apple else 1),.05 if carrot else .018)
+		await chop(board.to_global(at),4 if carrot else 1,.05 if carrot else .018)
 		fruit.hide()
+		if apple:
+			var split: Tween = flow.tween().set_parallel()
+			for j in 2:
+				var half: Node3D = props.group(board,at+Vector3.UP*.036)
+				apple_mesh(half,true)
+				half.rotation.y = PI*j
+				portions.append(half)
+				# Roll the cut faces upward as the two halves separate.
+				var rest := Vector3(.146-j*.094,.040,(i-.5)*.108)
+				split.tween_property(half,"rotation:z",-PI*.5,.34)
+				split.tween_property(half,"position",rest,.46)
+			await split.finished
+			continue
 		for j in (3 if carrot else 2):
 			var part: Node3D
 			var target := Vector3((j-1)*.091,.002,(i-1.5)*.054 if carrot else (i-.5)*.124)
@@ -283,11 +348,6 @@ func cut_fruit(key: String) -> void:
 				part.reparent(board,false)
 				part.rotation.z = PI*.5
 				target.y = .019
-			elif apple:
-				part = props.group(board,Vector3.ZERO)
-				props.ball(part,Vector3.ZERO,.031,"fff0b5").scale = Vector3(.73,.84,1.14)
-				props.ball(part,Vector3(.008,0,0),.029,"c92a24").scale = Vector3(.58,.85,1.16)
-				target.y = .025
 			else:
 				part = half_fruit(key,at)
 				part.rotation.z = PI
@@ -633,19 +693,15 @@ func sprinkle_powder(tone: String, target: Node3D, blending: bool) -> void:
 	await flow.move(cup,home,.53)
 
 func pour_bowl(seat: Dictionary) -> void:
-	var dish: Node3D = bowl_stack.pop_back()
-	var tray: Node3D = flow.trays[seat.tray]
-	dish.reparent(tray)
-	flow.temporary.append(dish)
-	seat.glass = dish
-	await flow.carry(dish,tray.to_global(seat.offset),.27,Vector3(.06,.41,.53),.88)
+	var dish: Node3D = seat.glass
 	var spoon: Node3D = seat.utensil
 	spoon.reparent(dish)
 	await flow.carry(spoon,dish.to_global(Vector3(-signf(seat.offset.x)*.124,.005,0)),.19,Vector3(.08,.33,.41),.58)
 	var recipe: Dictionary = BLENDS[seat.id]
-	var band: Node3D = props.cone(dish,.061,.075,.078,.009,recipe.rim)
-	band.scale.x = 1.33
-	var base: MeshInstance3D = props.cone(dish,.073,.073,.073,.001,recipe.base)
+	props.ring(dish,[Vector2(.074,.067),Vector2(.077,.076)],recipe.rim)
+	(dish.get_child(-1) as Node3D).scale.x = 1.33
+	var base: MeshInstance3D = props.cone(dish,.014,.050,.050,.001,recipe.base)
+	base.set_meta("bowl",true)
 	base.scale.x = 1.33
 	await milk.pour_shake(dish,base,null,Color(recipe.base),.081)
 

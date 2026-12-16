@@ -343,6 +343,8 @@ func fill(liquid: MeshInstance3D, base: Vector3, mouth: Vector3, low: float, hig
 		if liquid == mixture: set_level(h)
 		else:
 			liquid.mesh.height = h
+			if liquid.has_meta("bowl"):
+				liquid.mesh.top_radius = .050+.34*h
 			liquid.global_position = base+Vector3.UP*h*.5
 		stream.mesh.height = mouth.y-base.y-h
 		stream.global_position = mouth-Vector3.UP*stream.mesh.height*.5
@@ -387,8 +389,8 @@ func pour_shake(glass: Node3D, liquid: MeshInstance3D, straw: Node3D, color := S
 		pitcher.global_position = mouth-pitcher.global_basis*rim
 	,angle,angle+.17,.86)
 	drain.tween_method(set_level,mixture.mesh.height,maxf(.001,remaining*.044),.86)
-	# The opaque serving dish only exposes the layer above its inset rim.
-	var bottom := .008 if straw else .072
+	# Start at the inner floor of the glass or bowl.
+	var bottom := .008 if straw else .014
 	liquid.material_override = mixture.material_override
 	await fill(liquid,glass.global_position+Vector3.UP*bottom,mouth,.001,surface_y-bottom,color)
 	if liquid.material_override is ShaderMaterial:
@@ -403,7 +405,7 @@ func pour_shake(glass: Node3D, liquid: MeshInstance3D, straw: Node3D, color := S
 
 func add_straw(glass: Node3D, straw: Node3D) -> void:
 	flow.shot(glass.global_position+Vector3.UP*.09,Vector3(.11,.23,.37))
-	var at := glass.global_position+Vector3(.009,.089,0)
+	var at := glass.global_position+Vector3(.012,.111,0)
 	straw.reparent(self)
 	await flow.carry(straw,at+Vector3.UP*.16,.23,Vector3(.12,.22,.48),.82)
 	straw.rotation = Vector3(0,0,-.26)

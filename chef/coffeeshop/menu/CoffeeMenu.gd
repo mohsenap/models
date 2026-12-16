@@ -336,8 +336,10 @@ func flavor_picker(row: HBoxContainer, chosen: Array, unit: int) -> void:
 	style_button(picker,Color("#305858"),Color("#42736d"))
 	picker.disabled = chosen.size() >= Flavors.LIMIT
 	picker.add_item("۴ اسکوپ کامل" if picker.disabled else "انتخاب طعم  ·  "+DIGITS[chosen.size()]+" از ۴")
-	picker.set_item_disabled(0,true)
+	picker.allow_reselect = true
 	for key in Flavors.NAMES: picker.add_item(Flavors.NAMES[key])
+	picker.select(0)
+	picker.set_item_disabled(0,true)
 	picker.get_popup().add_theme_font_size_override("font_size",24)
 	picker.get_popup().add_theme_constant_override("v_separation",12)
 	picker.item_selected.connect(func(index):

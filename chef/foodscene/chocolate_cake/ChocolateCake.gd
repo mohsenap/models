@@ -24,12 +24,13 @@ func start(food: Dictionary, chef: Camera3D, stockroom: Inventory) -> void:
 			panel.reparent(door)
 	super.start(food,chef,stockroom)
 	build_tools()
-	guest_table = service.find_child("DiningTable2SeatCafe1",true,false) as Node3D
-	for setting in guest_table.get_children():
-		if setting.is_in_group("dining_place_settings"):
-			setting.hide()
-	guest_table.get_node("TableSalt").position = Vector3(.27,.761,.30)
-	guest_table.get_node("TissueBox").position = Vector3(-.25,.761,.30)
+	guest_table = service.find_child("CafeTable1",true,false) as Node3D
+	if not guest_table:
+		push_error("Missing CafeTable1 for chocolate cake")
+		return
+	var tissues := guest_table.get_node_or_null("TissueBox") as Node3D
+	if tissues:
+		tissues.position = Vector3(-.25,tissues.position.y,.30)
 	status.get_parent().get_parent().add_child(caption)
 	caption.set_anchors_and_offsets_preset(Control.PRESET_BOTTOM_WIDE)
 	caption.anchor_left = .15
