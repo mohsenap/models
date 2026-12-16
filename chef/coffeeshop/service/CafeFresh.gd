@@ -14,6 +14,36 @@ const BLENDS := {
 	"emerald":{"ice":"pistachio","label":"بستنی پسته‌ای، پودر پسته و هل","powders":["91ad39","d8bc8a"],"base":"bfd37e","rim":"106358"},
 	"island":{"ice":"mango","label":"بستنی انبه، پودر نارگیل و زنجبیل","powders":["fff9ed","d69a36"],"base":"ffad49","rim":"126488"}
 }
+const POWDER_NAMES := {
+	"efd5a1":"پودر بادام", "cb4566":"گل محمدی",
+	"c88d57":"پودر فندق", "612d23":"کاکائو",
+	"91ad39":"پودر پسته", "d8bc8a":"هل",
+	"fff9ed":"پودر نارگیل", "d69a36":"زنجبیل"
+}
+
+func label_powder(cup: Node3D, tone: String) -> void:
+	var plaque: Node3D = props.group(cup,Vector3(0,.028,.033))
+	# Tilt the front plate toward the camera above the worktop.
+	plaque.rotation.x = -.105
+	var border := BoxMesh.new()
+	border.size = Vector3(.057,.025,.002)
+	props.piece(plaque,border,Vector3.ZERO,"d8a44f")
+	var paper := BoxMesh.new()
+	paper.size = Vector3(.054,.022,.001)
+	props.piece(plaque,paper,Vector3.BACK*.0014,"fff2d6")
+	var caption := Label3D.new()
+	caption.name = "PowderLabel"
+	caption.text = POWDER_NAMES[tone]
+	caption.font = preload("res://Assets/Fonts/Vazirmatn/Vazirmatn.ttf")
+	caption.font_size = 64
+	caption.text_direction = TextServer.DIRECTION_RTL
+	caption.language = "fa"
+	caption.outline_size = 0
+	caption.modulate = Color("123936")
+	caption.pixel_size = minf(.000225,.049/caption.font.get_string_size(caption.text,HORIZONTAL_ALIGNMENT_LEFT,-1,64).x)
+	caption.position = Vector3(0,.0007,.0024)
+	plaque.add_child(caption)
+
 var powders := {}
 var slices: Node3D
 var flow: Node3D
@@ -111,6 +141,7 @@ func prepare(service: Node3D, desserts: Node3D, orders: Array) -> void:
 			props.cone(cup,.028,.029,.035,.056,"215459")
 			props.cone(cup,.056,.036,.036,.004,"e5b05c")
 			props.ball(cup,Vector3.UP*.058,.033,tone).scale.y = .3
+			label_powder(cup,tone)
 			powders[tone] = cup
 			index_powder += 1
 		if servings: build_can()
@@ -148,7 +179,7 @@ func plan(orders: Array) -> void:
 			var recipe: Dictionary = BLENDS[seat.id]
 			flow.task(name_tag+"برش موز","bowl_cut",milk.cut.bind(0,slices))
 			flow.task(recipe.label,"bowl_"+seat.id,blend_ingredients.bind(recipe))
-			flow.task(name_tag+"افزودن شیر و مخلوط کردن","vit_spin",milk.blend.bind(Color(recipe.base),true))
+			flow.task(name_tag+"افزودن شیر و مخلوط کردن","vit_spin",milk.blend.bind(Color(recipe.base),true,seat.id))
 			flow.task(name_tag+"ریختن معجون","bowl_start",pour_bowl.bind(seat))
 			flow.task(name_tag+"موز، آناناس و سه مغز","bowl_fruit",layer_fruit.bind(seat))
 			flow.task(name_tag+"پودر مخصوص و عسل","bowl_finish",finish_bowl.bind(seat))
@@ -157,7 +188,7 @@ func plan(orders: Array) -> void:
 		flow.task(name_tag+"برش موز","banana_cut",milk.cut.bind(0))
 		flow.task(RECIPES[seat.id],"pine_ready" if seat.id=="pine" else "vit_"+seat.id,add_mix.bind(seat.id))
 		if seat.id != "dates": flow.task(name_tag+"اسکوپ وانیلی","ice_ready",vanilla)
-		flow.task(name_tag+"مخلوط کردن","vit_spin",milk.blend.bind(Color(COLORS[seat.id])))
+		flow.task(name_tag+"مخلوط کردن","vit_spin",milk.blend.bind(Color(COLORS[seat.id]),false,seat.id))
 		flow.task(name_tag+"تزیین و سرو","vit_serve",serve.bind(seat))
 		flow.task(name_tag+"خامه، شکلات و اسمارتیز","vit_crown",props.crown.bind(seat))
 
@@ -192,6 +223,11 @@ func start_banana() -> void:
 
 func asset(key: String, parent: Node3D, at: Vector3) -> Node3D:
 	var item := CafeContent.model(key)
+	if key == "walnut":
+		for part: MeshInstance3D in item.find_children("*","MeshInstance3D",true,false):
+			var skin := part.get_active_material(0) as StandardMaterial3D
+			skin.vertex_color_use_as_albedo = true
+			skin.vertex_color_is_srgb = true
 	parent.add_child(item)
 	item.position = at
 	return item
@@ -540,6 +576,10 @@ func blend_ingredients(recipe: Dictionary) -> void:
 func sprinkle_powder(tone: String, target: Node3D, blending: bool) -> void:
 	var cup: Node3D = powders[tone]
 	var home := cup.global_position
+	if not flow.replaying:
+		flow.shot(home+Vector3.UP*.1,Vector3(.012,.065,.155))
+		await flow.move(cup,home+Vector3.UP*.079,.38)
+		await get_tree().create_timer(.47).timeout
 	var center := target.to_global(Vector3.UP*(.369 if blending else .081))
 	await flow.carry(cup,center+Vector3(.066,.118,0),.26,Vector3(.09,.24,.39),.72)
 	flow.shot(center,Vector3(.08,.27,.34))
@@ -713,6 +753,7 @@ func rinse() -> void:
 	await flow.move(jug,tap+Vector3.DOWN*.18)
 	GameAudio.effect("samovar")
 	var stream: Node3D = props.rod(self,tap,tap+Vector3.DOWN*.27,.006,"9cdeff")
+	milk.mixture.material_override = null
 	milk.mixture.mesh.material.albedo_color = Color("a6e3ff")
 	await flow.tween().tween_method(milk.set_level,.001,.076,.72).finished
 	stream.queue_free()

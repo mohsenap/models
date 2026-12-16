@@ -1,5 +1,6 @@
 extends Node3D
 
+const BlendSurface = preload("BlendSurface.gd")
 const MILK := Color("#fff3d4")
 const SHAKE := Color("#ffe39c")
 var flow: Node3D
@@ -237,7 +238,7 @@ func cut(index: int, garnish: Node3D = null) -> void:
 	knife.rotation.z = 0
 	await flow.move(knife,knife_rest)
 
-func blend(color := SHAKE, large := false) -> void:
+func blend(color := SHAKE, large := false, flavor := "") -> void:
 	var top := mixer.to_global(Vector3(0,.369,0))
 	var rest := lid_rest
 	var cap := bottle.find_child("Cap",true,false) as Node3D
@@ -270,7 +271,12 @@ func blend(color := SHAKE, large := false) -> void:
 	var spin := create_tween().set_parallel()
 	for slice in pieces:
 		spin.tween_property(slice,"scale",Vector3.ONE*.001,1.38)
-	spin.tween_property(mixture.mesh.material,"albedo_color",color,1.6)
+	if flavor.is_empty():
+		spin.tween_property(mixture.mesh.material,"albedo_color",color,1.6)
+	else:
+		var texture := BlendSurface.surface(flavor,color,0.)
+		mixture.material_override = texture
+		spin.tween_method(func(t: float): texture.set_shader_parameter("strength",t),0.,1.,1.6)
 	var origin := pitcher.position
 	spin.tween_method(func(t: float):
 		pitcher.position = origin+Vector3.RIGHT*.002*sin(t*92.)
@@ -329,6 +335,8 @@ func dispense(glass: Node3D, liquid: MeshInstance3D, device: String, low: float,
 
 func fill(liquid: MeshInstance3D, base: Vector3, mouth: Vector3, low: float, high: float, color: Color) -> void:
 	var stream := cylinder(.005,.01,color)
+	if liquid.material_override is ShaderMaterial:
+		stream.material_override = liquid.material_override
 	GameAudio.effect("samovar" if color==MILK else "tea_pour")
 	var pour := create_tween().set_parallel()
 	pour.tween_method(func(h: float):
@@ -381,7 +389,10 @@ func pour_shake(glass: Node3D, liquid: MeshInstance3D, straw: Node3D, color := S
 	drain.tween_method(set_level,mixture.mesh.height,maxf(.001,remaining*.044),.86)
 	# The opaque serving dish only exposes the layer above its inset rim.
 	var bottom := .008 if straw else .072
+	liquid.material_override = mixture.material_override
 	await fill(liquid,glass.global_position+Vector3.UP*bottom,mouth,.001,surface_y-bottom,color)
+	if liquid.material_override is ShaderMaterial:
+		BlendSurface.froth(liquid,color)
 	await create_tween().tween_property(pitcher,"rotation:z",0.,.4).finished
 	await flow.move(pitcher,home+Vector3.UP*.17,.49)
 	await flow.move(pitcher,home)
