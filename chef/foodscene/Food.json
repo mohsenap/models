@@ -5694,5 +5694,278 @@
     "needToUpdate": false,
     "modelArchiveSha256": "4b163a8c718983b627046d65f408fbb95900250eb3385c0c4aeb5a6b495ec8d4",
     "RequiredPay": "free"
+  },
+  {
+    "Name": "قورمه سبزی",
+    "category": "غذای اصلی",
+    "version": 1,
+    "needToUpdate": false,
+    "RequiredPay": "free"
+  },
+  {
+    "Name": "خورشت قیمه",
+    "category": "غذای اصلی",
+    "version": 1,
+    "needToUpdate": false,
+    "RequiredPay": "free"
+  },
+  {
+    "Name": "آبگوشت",
+    "category": "غذای اصلی",
+    "version": 1,
+    "needToUpdate": false,
+    "RequiredPay": "free"
+  },
+  {
+    "Name": "ته چین",
+    "category": "غذای اصلی",
+    "version": 1,
+    "needToUpdate": false,
+    "RequiredPay": "free"
+  },
+  {
+    "Name": "سوپ جو",
+    "category": "پیش غذا",
+    "version": 1,
+    "needToUpdate": false,
+    "RequiredPay": "free"
+  },
+  {
+    "Name": "سوپ شیر و قارچ",
+    "category": "پیش غذا",
+    "version": 1,
+    "needToUpdate": false,
+    "RequiredPay": "free"
+  },
+  {
+    "Name": "سوپ مرغ و رشته",
+    "category": "پیش غذا",
+    "version": 1,
+    "needToUpdate": false,
+    "RequiredPay": "free"
+  },
+  {
+    "Name": "سوپ سبزیجات",
+    "category": "پیش غذا",
+    "version": 1,
+    "needToUpdate": false,
+    "RequiredPay": "free"
+  },
+  {
+    "Name": "سوپ گوجه‌فرنگی",
+    "category": "پیش غذا",
+    "version": 1,
+    "needToUpdate": false,
+    "RequiredPay": "free"
+  },
+  {
+    "Name": "بستنی گل محمدی",
+    "category": "بستنی و فالوده",
+    "version": 1,
+    "needToUpdate": false,
+    "RequiredPay": "free"
+  },
+  {
+    "Name": "بستنی طالبی",
+    "category": "بستنی و فالوده",
+    "version": 1,
+    "needToUpdate": false,
+    "RequiredPay": "free"
+  },
+  {
+    "Name": "بستنی کاراملی",
+    "category": "بستنی و فالوده",
+    "version": 1,
+    "needToUpdate": false,
+    "RequiredPay": "free"
+  },
+  {
+    "Name": "بستنی نعنایی",
+    "category": "بستنی و فالوده",
+    "version": 1,
+    "needToUpdate": false,
+    "RequiredPay": "free"
+  },
+  {
+    "Name": "بستنی بلوبری",
+    "category": "بستنی و فالوده",
+    "version": 1,
+    "needToUpdate": false,
+    "RequiredPay": "free"
+  },
+  {
+    "Name": "بستنی لیمویی",
+    "category": "بستنی و فالوده",
+    "version": 1,
+    "needToUpdate": false,
+    "RequiredPay": "free"
+  },
+  {
+    "Name": "بستنی هلو",
+    "category": "بستنی و فالوده",
+    "version": 1,
+    "needToUpdate": false,
+    "RequiredPay": "free"
+  },
+  {
+    "Name": "بستنی تمشک",
+    "category": "بستنی و فالوده",
+    "version": 1,
+    "needToUpdate": false,
+    "RequiredPay": "free"
+  },
+  {
+    "Name": "بستنی قهوه",
+    "category": "بستنی و فالوده",
+    "version": 1,
+    "needToUpdate": false,
+    "RequiredPay": "free"
+  },
+  {
+    "Name": "بستنی انبه",
+    "category": "بستنی و فالوده",
+    "version": 1,
+    "needToUpdate": false,
+    "RequiredPay": "free"
+  },
+  {
+    "Name": "بستنی توت‌فرنگی",
+    "category": "بستنی و فالوده",
+    "version": 1,
+    "needToUpdate": false,
+    "RequiredPay": "free"
+  },
+  {
+    "Name": "بستنی پسته‌ای",
+    "category": "بستنی و فالوده",
+    "version": 1,
+    "needToUpdate": false,
+    "RequiredPay": "free"
+  },
+  {
+    "Name": "بستنی شکلاتی",
+    "category": "بستنی و فالوده",
+    "version": 1,
+    "needToUpdate": false,
+    "RequiredPay": "free"
+  },
+  {
+    "Name": "بستنی وانیلی",
+    "category": "بستنی و فالوده",
+    "version": 1,
+    "needToUpdate": false,
+    "RequiredPay": "free"
+  },
+  {
+    "Name": "بستنی سنتی زعفرانی",
+    "category": "بستنی و فالوده",
+    "version": 1,
+    "needToUpdate": false,
+    "RequiredPay": "free"
+  },
+  {
+    "Name": "فالوده شیرازی",
+    "category": "بستنی و فالوده",
+    "version": 1,
+    "needToUpdate": false,
+    "RequiredPay": "free"
+  },
+  {
+    "Name": "ماهی قزل‌آلا",
+    "category": "غذای اصلی",
+    "version": 1,
+    "needToUpdate": false,
+    "RequiredPay": "free"
+  },
+  {
+    "Name": "ماهی شیر",
+    "category": "غذای اصلی",
+    "version": 1,
+    "needToUpdate": false,
+    "RequiredPay": "free"
+  },
+  {
+    "Name": "ماهی شوریده",
+    "category": "غذای اصلی",
+    "version": 1,
+    "needToUpdate": false,
+    "RequiredPay": "free"
+  },
+  {
+    "Name": "ماهی هامور",
+    "category": "غذای اصلی",
+    "version": 1,
+    "needToUpdate": false,
+    "RequiredPay": "free"
+  },
+  {
+    "Name": "ماهی حلوا سفید",
+    "category": "غذای اصلی",
+    "version": 1,
+    "needToUpdate": false,
+    "RequiredPay": "free"
+  },
+  {
+    "Name": "ماهی سرخو",
+    "category": "غذای اصلی",
+    "version": 1,
+    "needToUpdate": false,
+    "RequiredPay": "free"
+  },
+  {
+    "Name": "همبرگر",
+    "category": "ساندویج",
+    "version": 1,
+    "needToUpdate": false,
+    "RequiredPay": "free"
+  },
+  {
+    "Name": "دبل برگر",
+    "category": "ساندویج",
+    "version": 1,
+    "needToUpdate": false,
+    "RequiredPay": "free"
+  },
+  {
+    "Name": "چیز برگر",
+    "category": "ساندویج",
+    "version": 1,
+    "needToUpdate": false,
+    "RequiredPay": "free"
+  },
+  {
+    "Name": "ساندویچ مغز",
+    "category": "ساندویج",
+    "version": 1,
+    "needToUpdate": false,
+    "RequiredPay": "free"
+  },
+  {
+    "Name": "ساندویچ بندری",
+    "category": "ساندویج",
+    "version": 1,
+    "needToUpdate": false,
+    "RequiredPay": "free"
+  },
+  {
+    "Name": "سالاد اولویه",
+    "category": "سالاد",
+    "version": 1,
+    "needToUpdate": false,
+    "RequiredPay": "free"
+  },
+  {
+    "Name": "سالاد سزار",
+    "category": "سالاد",
+    "version": 1,
+    "needToUpdate": false,
+    "RequiredPay": "free"
+  },
+  {
+    "Name": "سالاد مرغ",
+    "category": "سالاد",
+    "version": 1,
+    "needToUpdate": false,
+    "RequiredPay": "free"
   }
 ]

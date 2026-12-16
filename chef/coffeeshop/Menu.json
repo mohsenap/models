@@ -7,6 +7,8 @@
   {"Id": "banana", "Name": "شیر موز", "category": "نوشیدنی سرد", "kind": "shake", "enabled": true, "version": 1, "RequiredPay": "free"},
   {"Id": "pistachio", "Name": "شیر پسته", "category": "نوشیدنی سرد", "kind": "nut_milk", "enabled": true, "version": 2, "RequiredPay": "free", "models": ["pistachio"], "detail": "شیر سرد، مغز پسته و پستهٔ خردشده"},
   {"Id": "cream_puff", "Name": "نون خامه‌ای", "category": "شیرینیها", "kind": "pastry", "enabled": true, "version": 1, "RequiredPay": "free"},
+  {"Id": "sugar_donut", "Name": "دونات ساده", "detail": "با دانه‌های شکر", "category": "شیرینیها", "kind": "pastry", "enabled": true, "version": 1, "RequiredPay": "free", "models": ["sugar_donut"], "shelf_x": -0.28},
+  {"Id": "cocoa_donut", "Name": "دونات کاکائویی", "detail": "با روکش کاکائو", "category": "شیرینیها", "kind": "pastry", "enabled": true, "version": 1, "RequiredPay": "free", "models": ["cocoa_donut"], "shelf_x": 0.28},
   {"Id": "napoleon", "Name": "شیرینی ناپلئونی", "category": "شیرینیها", "kind": "pastry", "enabled": true, "version": 1, "RequiredPay": "free"},
   {"Id": "swiss_roll", "Name": "رولت خامه‌ای", "category": "شیرینیها", "kind": "pastry", "enabled": true, "version": 1, "RequiredPay": "free"},
   {"Id": "chocolate_cake", "Name": "کیک شکلاتی", "category": "شیرینیها", "kind": "pastry", "enabled": true, "version": 1, "RequiredPay": "free"},

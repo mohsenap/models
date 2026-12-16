@@ -468,3 +468,9 @@
 
 سرآشپز    items/pistachio/sound/pistachio_serve.mp3
 [naturally] روی شیرپسته، پستهٔ خردشده می‌پاشم.
+
+سرآشپز    items/sugar_donut/sound/sugar_donut.mp3
+[naturally] یه دونات شکری از ویترین برمی‌دارم.
+
+سرآشپز    items/cocoa_donut/sound/cocoa_donut.mp3
+[naturally] یه دونات کاکائویی می‌ذارم توی پیش‌دستی.

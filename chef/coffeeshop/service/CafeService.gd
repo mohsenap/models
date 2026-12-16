@@ -50,6 +50,7 @@ func run(entries: Array[Dictionary], kitchen: Node3D, eye: Camera3D, target := -
 	add_child(interaction)
 	add_child(coffee)
 	add_child(dairy)
+	stock_downloaded_pastries(entries)
 	plan(entries)
 	prepare_table()
 	hud.build(get_parent().get("options_button") as Control)
@@ -350,6 +351,26 @@ func return_tray(i: int, from_case: bool) -> void:
 	await carry(tray,work[i]+Vector3.UP*.17,.18,Vector3(0,.65,.95),1.4)
 	await move(tray,work[i])
 
+# Use the selected release's models, including on clients whose kitchen
+# predates these pastries. Keep all four portions stocked between orders.
+func stock_downloaded_pastries(entries: Array) -> void:
+	for row in CafeContent.items:
+		if row.kind != "pastry" or not row.has("shelf_x"): continue
+		if not entries.any(func(entry): return entry.Id == row.Id): continue
+		var display := room.get_node("PastryDisplay") as Node3D
+		var shelves := display.find_children("Chilled shelf*","MeshInstance3D",true,false)
+		shelves.sort_custom(func(a,b): return a.position.y < b.position.y)
+		var middle := shelves[1] as MeshInstance3D
+		var y := display.to_local(middle.to_global(Vector3.UP*middle.get_aabb().end.y)).y+.001
+		for old in room.pastry_samples.get(row.Id,[]): old.queue_free()
+		room.pastry_samples[row.Id] = []
+		for unit in 4:
+			var item := CafeContent.model(row.Id)
+			display.add_child(item)
+			item.position = Vector3(row.shelf_x,y,(1.5-unit)*.15)
+			item.rotation.y = unit*1.77
+			room.pastry_samples[row.Id].append(item)
+
 func pastry(seat: Dictionary) -> void:
 	var cake: Node3D = room.pastry_samples[seat.id][seat.unit]
 	seat.pastry = cake
@@ -360,6 +381,9 @@ func pastry(seat: Dictionary) -> void:
 	shot(cake.global_position,Vector3(0,.105,.76+seat.unit*.15))
 	await move(cake,cake.global_position+Vector3.UP*.05,.2)
 	await move(cake,edge,.57)
+	if seat.id in ["sugar_donut","cocoa_donut"]:
+		shot(edge+Vector3.UP*.016,Vector3(.035,.145,.215))
+		if not replaying: await get_tree().create_timer(.65).timeout
 	cake.reparent(tray)
 	# Round the outer edge of the open glass door before approaching the counter.
 	var corner := room.get_node("PastryDisplay").global_position as Vector3
