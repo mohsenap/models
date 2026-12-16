@@ -1,0 +1,470 @@
+سرآشپز    menu/sound/cafe_greeting.mp3
+[warmly] سلام، به کافه خوش اومدین!
+
+سرآشپز    service/sound/welcome.mp3
+[naturally] خوش اومدین!
+
+سرآشپز    service/sound/ticket.mp3
+[naturally] سفارش میز یک رسید.
+
+سرآشپز    service/sound/answer.mp3
+[warmly] سلام، کافه‌ست. بفرمایین.
+
+مشتری    service/sound/customer_request.mp3
+[warmly] سلام، این سفارش برای میز یکه، لطفاً.
+
+سرآشپز    service/sound/chef_thinks.mp3
+[naturally] سفارش رو دیدم.
+
+سرآشپز    service/sound/accept.mp3
+[warmly] حتماً، الان آماده‌ش می‌کنم.
+
+سرآشپز    service/sound/begin.mp3
+[naturally] شروع می‌کنم.
+
+سرآشپز    service/sound/pair.mp3
+[naturally] چای و شیرینی برای میز یک.
+
+سرآشپز    service/sound/tray.mp3
+[naturally] یه سینی برمی‌دارم.
+
+سرآشپز    service/sound/trays.mp3
+[naturally] سینی‌ها رو روی میز می‌چینم.
+
+سرآشپز    service/sound/collect_tea.mp3
+[naturally] برای هر چای یه استکان و نعلبکی می‌ذارم.
+
+سرآشپز    service/sound/saucer.mp3
+[naturally] اول نعلبکی رو می‌ذارم.
+
+سرآشپز    service/sound/glass.mp3
+[naturally] استکان رو می‌ذارم روی نعلبکی.
+
+سرآشپز    service/sound/tea.mp3
+[naturally] چای می‌ریزم.
+
+سرآشپز    service/sound/water.mp3
+[naturally] کمی آب جوش اضافه می‌کنم.
+
+سرآشپز    service/sound/station.mp3
+[naturally] سینی رو می‌برم کنار سماور.
+
+سرآشپز    service/sound/brew.mp3
+[naturally] توی استکان‌ها چای می‌ریزم.
+
+سرآشپز    service/sound/one_brew.mp3
+[naturally] یه استکان چای می‌ریزم.
+
+سرآشپز    service/sound/tap.mp3
+[naturally] از سماور آب جوش می‌گیرم.
+
+سرآشپز    service/sound/collect_plates.mp3
+[naturally] پیش‌دستی‌ها رو می‌چینم.
+
+سرآشپز    service/sound/plate.mp3
+[naturally] یه پیش‌دستی می‌ذارم روی سینی.
+
+سرآشپز    service/sound/case.mp3
+[naturally] درِ ویترین شیرینی رو باز می‌کنم.
+
+سرآشپز    items/cream_puff/sound/cream_puff.mp3
+[naturally] یه نون خامه‌ای برمی‌دارم.
+
+سرآشپز    items/napoleon/sound/napoleon.mp3
+[naturally] یه ناپلئونی می‌ذارم توی بشقاب.
+
+سرآشپز    items/swiss_roll/sound/swiss_roll.mp3
+[naturally] یه برش رولت خامه‌ای برمی‌دارم.
+
+سرآشپز    items/chocolate_cake/sound/chocolate_cake.mp3
+[naturally] یه برش کیک شکلاتی می‌ذارم توی بشقاب.
+
+سرآشپز    items/tiramisu/sound/tiramisu.mp3
+[naturally] یه تکه تیرامیسو برمی‌دارم.
+
+سرآشپز    items/cheesecake/sound/cheesecake.mp3
+[naturally] یه برش چیزکیک برمی‌دارم.
+
+سرآشپز    items/berry_cheesecake/sound/berry_cheesecake.mp3
+[naturally] یه برش چیزکیک توت می‌ذارم توی بشقاب.
+
+سرآشپز    items/red_velvet/sound/red_velvet.mp3
+[naturally] یه برش کیک رد وِلوِت برمی‌دارم.
+
+سرآشپز    items/carrot_cake/sound/carrot_cake.mp3
+[naturally] یه برش کیک هویج برمی‌دارم.
+
+سرآشپز    items/saffron_cake/sound/saffron_cake.mp3
+[naturally] یه برش کیک زعفرونی می‌ذارم توی بشقاب.
+
+سرآشپز    service/sound/return.mp3
+[naturally] سینی رو برمی‌گردونم روی میز کار.
+
+سرآشپز    service/sound/cups.mp3
+[naturally] فنجون‌ها و لیوان قهوه رو برمی‌دارم.
+
+سرآشپز    service/sound/beans.mp3
+[naturally] لیوان رو از دونه‌های قهوه پُر می‌کنم.
+
+سرآشپز    service/sound/hopper.mp3
+[naturally] دونه‌ها رو می‌ریزم توی مخزن قهوه‌ساز.
+
+سرآشپز    service/sound/espresso_station.mp3
+[naturally] سینی رو می‌ذارم کنار قهوه‌ساز.
+
+سرآشپز    items/coffee/sound/make_coffee.mp3
+[naturally] یه فنجون قهوه می‌گیرم.
+
+سرآشپز    items/cappuccino/sound/make_cappuccino.mp3
+[naturally] کاپوچینو رو با کف شیر آماده می‌کنم.
+
+سرآشپز    service/sound/big_glasses.mp3
+[naturally] لیوان‌های بلند رو می‌چینم.
+
+سرآشپز    service/sound/fridge_milk.mp3
+[naturally] شیر و موز رو از یخچال درمیارم.
+
+سرآشپز    service/sound/blend.mp3
+[naturally] شیر و موز رو مخلوط می‌کنم.
+
+سرآشپز    service/sound/shake_tray.mp3
+[naturally] سینی رو می‌ذارم کنار مخلوط‌کن.
+
+سرآشپز    service/sound/pour_shake.mp3
+[naturally] شیرموز رو می‌ریزم و نی می‌ذارم.
+
+سرآشپز    service/sound/milk_tray.mp3
+[naturally] سینی رو می‌برم کنار دستگاه شیر داغ.
+
+سرآشپز    service/sound/pour_milk.mp3
+[naturally] شیر داغ می‌ریزم.
+
+سرآشپز    service/sound/mix_chocolate.mp3
+[naturally] شکلات رو توی شیر داغ هم می‌زنم.
+
+سرآشپز    service/sound/banana_knife.mp3
+[naturally] چاقوی میوه رو از کشو برمی‌دارم.
+
+سرآشپز    service/sound/fresh_knife.mp3
+[naturally] چاقوی میوه رو برمی‌دارم.
+
+سرآشپز    service/sound/banana_peel.mp3
+[naturally] موز رو پوست می‌گیرم.
+
+سرآشپز    service/sound/banana_cut.mp3
+[naturally] موز رو توی پارچ حلقه‌حلقه می‌کنم.
+
+سرآشپز    service/sound/banana_mix.mp3
+[naturally] شیر رو اضافه می‌کنم و مخلوط‌کن رو روشن می‌کنم.
+
+سرآشپز    service/sound/utensils.mp3
+[naturally] وسایل پذیرایی رو میارم.
+
+سرآشپز    service/sound/cold_toppings.mp3
+[naturally] بطری‌های تزیین رو از یخچال برمی‌دارم.
+
+سرآشپز    service/sound/candy_table.mp3
+[naturally] ظرف اسمارتیز رو میارم.
+
+سرآشپز    service/sound/gelato_open.mp3
+[naturally] درِ یخچال بستنی رو باز می‌کنم.
+
+سرآشپز    service/sound/gelato_return.mp3
+[naturally] یخچال رو می‌بندم و سینی رو برمی‌گردونم.
+
+سرآشپز    service/sound/dessert_scoop.mp3
+[naturally] یه اسکوپ بستنی برمی‌دارم.
+
+سرآشپز    service/sound/dessert_fork.mp3
+[naturally] فالوده رو با چنگال می‌کشم.
+
+سرآشپز    service/sound/dessert_sauce.mp3
+[naturally] با شکلات و خامه تزیینش می‌کنم.
+
+سرآشپز    service/sound/dessert_candy.mp3
+[naturally] روش اسمارتیز می‌پاشم.
+
+سرآشپز    service/sound/dessert_syrup.mp3
+[naturally] شربت و آبلیمو اضافه می‌کنم.
+
+سرآشپز    service/sound/choc_all.mp3
+[naturally] روی بستنی شکلات می‌ریزم.
+
+سرآشپز    service/sound/cream_all.mp3
+[naturally] حالا یه کم خامه.
+
+سرآشپز    service/sound/candy_all.mp3
+[naturally] آخرش هم چند تا اسمارتیز.
+
+سرآشپز    service/sound/syrup_all.mp3
+[naturally] روی فالوده شربت و آبلیمو می‌ریزم.
+
+سرآشپز    service/sound/fresh_stock.mp3
+[naturally] میوه‌ها رو از یخچال برمی‌دارم.
+
+سرآشپز    service/sound/vit_stock.mp3
+[naturally] شیر سرد و موز میارم.
+
+سرآشپز    service/sound/vit_pantry.mp3
+[naturally] مواد ویتامینه رو از کابینت برمی‌دارم.
+
+سرآشپز    service/sound/order_fruit.mp3
+[naturally] برای هر لیوان آب‌هویج، چهار تا هویج برمی‌دارم.
+
+سرآشپز    service/sound/order_cold.mp3
+[naturally] مواد خنک رو از یخچال درمیارم.
+
+سرآشپز    service/sound/order_pantry.mp3
+[naturally] مواد ویتامینه رو میارم.
+
+سرآشپز    service/sound/order_ice.mp3
+[naturally] بستنی رو توی ظرف سرد می‌ذارم.
+
+سرآشپز    service/sound/order_pine.mp3
+[naturally] حلقه‌های آناناس رو خرد می‌کنم.
+
+سرآشپز    items/apple/sound/prep_apple.mp3
+[naturally] سیب رو قاچ می‌کنم و هسته‌هاش رو درمیارم.
+
+سرآشپز    items/carrot/sound/prep_carrot.mp3
+[naturally] سر و ته هویج رو می‌گیرم و خردش می‌کنم.
+
+سرآشپز    items/orange/sound/prep_orange.mp3
+[naturally] پرتقال رو نصف می‌کنم.
+
+سرآشپز    items/pomegranate/sound/prep_pomegranate.mp3
+[naturally] انار رو از وسط نصف می‌کنم.
+
+سرآشپز    items/apple/sound/press_apple.mp3
+[naturally] آب سیب رو می‌گیرم.
+
+سرآشپز    items/carrot/sound/press_carrot.mp3
+[naturally] هویج‌ها رو می‌ریزم توی آبمیوه‌گیری.
+
+سرآشپز    items/orange/sound/press_orange.mp3
+[naturally] آب پرتقال رو می‌گیرم.
+
+سرآشپز    items/pomegranate/sound/press_pomegranate.mp3
+[naturally] با دستگاه آب انار رو می‌گیرم.
+
+سرآشپز    items/dates/sound/vit_dates.mp3
+[naturally] خرما، گردو و عسل اضافه می‌کنم.
+
+سرآشپز    items/nuts/sound/vit_nuts.mp3
+[naturally] پسته و بادام هندی رو به موز اضافه می‌کنم.
+
+سرآشپز    items/pine/sound/vit_pine.mp3
+[naturally] یه حلقه آناناس خرد می‌کنم.
+
+سرآشپز    service/sound/vit_ice.mp3
+[naturally] یه اسکوپ بستنی وانیلی اضافه می‌کنم.
+
+سرآشپز    service/sound/pine_ready.mp3
+[naturally] تکه‌های آناناس رو می‌ریزم توی پارچ.
+
+سرآشپز    service/sound/ice_ready.mp3
+[naturally] یه اسکوپ وانیلی می‌ندازم توی پارچ.
+
+سرآشپز    service/sound/vit_spin.mp3
+[naturally] شیر سرد رو اضافه می‌کنم و مواد رو هم می‌زنم.
+
+سرآشپز    service/sound/vit_serve.mp3
+[naturally] ویتامینه رو توی لیوان می‌ریزم.
+
+سرآشپز    service/sound/vit_rinse.mp3
+[naturally] پارچ رو آب می‌کشم.
+
+سرآشپز    service/sound/bowl_cut.mp3
+[naturally] دو حلقه موز برای تزیین کنار می‌ذارم.
+
+سرآشپز    items/gold/sound/bowl_gold.mp3
+[naturally] بستنی زعفرونی، پودر بادام و گل محمدی رو می‌ریزم توی پارچ.
+
+سرآشپز    items/cocoa/sound/bowl_cocoa.mp3
+[naturally] به بستنی شکلاتی، پودر فندق و کاکائو اضافه می‌کنم.
+
+سرآشپز    items/emerald/sound/bowl_emerald.mp3
+[naturally] بستنی پسته‌ای رو با پودر پسته و هِل مخلوط می‌کنم.
+
+سرآشپز    items/island/sound/bowl_island.mp3
+[naturally] به بستنی انبه، پودر نارگیل و زنجبیل اضافه می‌کنم.
+
+سرآشپز    service/sound/bowl_start.mp3
+[naturally] معجون رو توی ظرف می‌ریزم.
+
+سرآشپز    service/sound/bowl_fruit.mp3
+[naturally] روش موز، آناناس و مغزها رو می‌چینم.
+
+سرآشپز    service/sound/bowl_finish.mp3
+[naturally] با پودر و عسل تزیینش می‌کنم.
+
+سرآشپز    service/sound/vit_crown.mp3
+[naturally] خامه رو می‌پیچم و روش شکلات و اسمارتیز می‌ریزم.
+
+سرآشپز    service/sound/cart.mp3
+[naturally] چرخ پذیرایی رو میارم.
+
+سرآشپز    service/sound/one_load.mp3
+[naturally] سینی رو روی چرخ می‌ذارم.
+
+سرآشپز    service/sound/load.mp3
+[naturally] سینی‌ها رو روی چرخ می‌چینم.
+
+سرآشپز    service/sound/drive.mp3
+[naturally] سفارش رو می‌برم برای میز یک.
+
+سرآشپز    service/sound/one_serve.mp3
+[warmly] بفرمایین، سفارش شما.
+
+سرآشپز    service/sound/serve.mp3
+[warmly] بفرمایین، سفارش‌تون آماده‌ست.
+
+سرآشپز    service/sound/done.mp3
+[warmly] نوش جان!
+
+مشتری    service/sound/num1.mp3
+[cheerfully] یه دونه
+
+مشتری    service/sound/num2.mp3
+[upbeat] دو تا
+
+مشتری    service/sound/num3.mp3
+[excited] سه تا
+
+مشتری    service/sound/num4.mp3
+[playfully] چهار تا
+
+مشتری    service/sound/scoops1.mp3
+[pleased] تک‌اسکوپی، لطفاً.
+
+مشتری    service/sound/scoops2.mp3
+[cheerfully] دو اسکوپ می‌خوام!
+
+مشتری    service/sound/scoops3.mp3
+[excited] برای من سه اسکوپ، لطفاً!
+
+سرآشپز    items/scooped/sound/scoop_vanilla.mp3
+[naturally] یه اسکوپ بستنی وانیلی.
+
+سرآشپز    items/scooped/sound/scoop_chocolate.mp3
+[naturally] یه اسکوپ بستنی شکلاتی.
+
+سرآشپز    items/scooped/sound/scoop_pistachio.mp3
+[naturally] یه اسکوپ بستنی پسته‌ای.
+
+سرآشپز    items/scooped/sound/scoop_strawberry.mp3
+[naturally] یه اسکوپ بستنی توت‌فرنگی.
+
+سرآشپز    items/scooped/sound/scoop_mango.mp3
+[naturally] یه اسکوپ بستنی انبه.
+
+سرآشپز    items/scooped/sound/scoop_coffee.mp3
+[naturally] یه اسکوپ بستنی قهوه.
+
+سرآشپز    items/scooped/sound/scoop_raspberry.mp3
+[naturally] یه اسکوپ بستنی تمشک.
+
+سرآشپز    items/scooped/sound/scoop_peach.mp3
+[naturally] یه اسکوپ بستنی هلو.
+
+سرآشپز    items/scooped/sound/scoop_lemon.mp3
+[naturally] یه اسکوپ بستنی لیمو.
+
+سرآشپز    items/scooped/sound/scoop_blueberry.mp3
+[naturally] یه اسکوپ بستنی بلوبری.
+
+سرآشپز    items/scooped/sound/scoop_mint.mp3
+[naturally] یه اسکوپ بستنی نعنایی.
+
+سرآشپز    items/scooped/sound/scoop_caramel.mp3
+[naturally] یه اسکوپ بستنی کاراملی.
+
+سرآشپز    items/scooped/sound/scoop_melon.mp3
+[naturally] یه اسکوپ بستنی طالبی.
+
+سرآشپز    items/scooped/sound/scoop_rose.mp3
+[naturally] یه اسکوپ بستنی گل محمدی.
+
+سرآشپز    service/sound/scoop_traditional_saffron.mp3
+[naturally] یه اسکوپ بستنی زعفرونی.
+
+مشتری    service/sound/order_vanilla.mp3
+[warmly] بستنی وانیلی، لطفاً.
+
+مشتری    service/sound/order_chocolate.mp3
+[excited] من بستنی شکلاتی می‌خوام!
+
+مشتری    service/sound/order_strawberry.mp3
+[cheerfully] بستنی توت‌فرنگی، لطفاً!
+
+مشتری    items/saffron/sound/order_saffron.mp3
+[pleased] بستنی سنتی زعفرونی، لطفاً.
+
+مشتری    service/sound/order_nut.mp3
+[delighted] برای من بستنی پسته‌ای!
+
+مشتری    items/faloodeh/sound/order_faloodeh.mp3
+[cheerfully] فالودهٔ شیرازی، لطفاً!
+
+مشتری    items/mix/sound/order_mix.mp3
+[excited] فالوده‌بستنی می‌خوام!
+
+مشتری    items/black_tea/sound/order_black_tea.mp3
+[warmly] چای تازه‌دم، لطفاً.
+
+مشتری    items/cream_puff/sound/order_cream_puff.mp3
+[excited] نون خامه‌ای، لطفاً!
+
+مشتری    items/napoleon/sound/order_napoleon.mp3
+[pleased] شیرینی ناپلئونی می‌خوام.
+
+مشتری    items/swiss_roll/sound/order_swiss_roll.mp3
+[cheerfully] رولت خامه‌ای، لطفاً.
+
+مشتری    items/chocolate_cake/sound/order_chocolate_cake.mp3
+[delighted] کیک شکلاتی، لطفاً!
+
+مشتری    items/tiramisu/sound/order_tiramisu.mp3
+[excited] برای من تیرامیسو!
+
+مشتری    items/cheesecake/sound/order_cheesecake.mp3
+[warmly] چیزکیک، لطفاً.
+
+مشتری    items/berry_cheesecake/sound/order_berry_cheesecake.mp3
+[excited] چیزکیک توت می‌خوام!
+
+مشتری    items/red_velvet/sound/order_red_velvet.mp3
+[pleased] کیک رد وِلوِت، لطفاً.
+
+مشتری    items/carrot_cake/sound/order_carrot_cake.mp3
+[warmly] کیک هویج، لطفاً.
+
+مشتری    items/saffron_cake/sound/order_saffron_cake.mp3
+[delighted] کیک زعفرونی می‌خوام!
+
+مشتری    items/coffee/sound/order_coffee.mp3
+[pleased] قهوه، لطفاً.
+
+مشتری    items/cappuccino/sound/order_cappuccino.mp3
+[cheerfully] برای من کاپوچینو!
+
+مشتری    items/hot_milk/sound/order_hot_milk.mp3
+[warmly] شیر داغ، لطفاً.
+
+مشتری    items/hot_chocolate/sound/order_hot_chocolate.mp3
+[excited] هات‌چاکلت می‌خوام!
+
+مشتری    items/banana/sound/order_banana.mp3
+[cheerfully] شیرموز، لطفاً!
+
+سرآشپز    items/pistachio/sound/pistachio_stock.mp3
+[naturally] یه کاسه مغز پسته برمی‌دارم.
+
+سرآشپز    items/pistachio/sound/pistachio_mix.mp3
+[naturally] مغز پسته رو می‌ریزم توی پارچ.
+
+سرآشپز    items/pistachio/sound/pistachio_spin.mp3
+[naturally] پسته رو با شیر سرد مخلوط می‌کنم.
+
+سرآشپز    items/pistachio/sound/pistachio_serve.mp3
+[naturally] روی شیرپسته، پستهٔ خردشده می‌پاشم.
