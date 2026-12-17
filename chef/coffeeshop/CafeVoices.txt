@@ -224,7 +224,7 @@
 [naturally] بستنی رو توی ظرف سرد می‌ذارم.
 
 سرآشپز    service/sound/order_pine.mp3
-[naturally] حلقه‌های آناناس رو خرد می‌کنم.
+[naturally] درِ کمپوت آناناس رو باز می‌کنم و برای هر ویتامینه یه حلقهٔ کامل کنار می‌ذارم.
 
 سرآشپز    items/apple/sound/prep_apple.mp3
 [naturally] سیب رو قاچ می‌کنم و هسته‌هاش رو درمیارم.

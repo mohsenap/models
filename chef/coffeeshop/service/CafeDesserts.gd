@@ -502,3 +502,17 @@ func crown(seat: Dictionary) -> void:
 	await flow.tween().tween_property(jar,"rotation:z",0.,.37).finished
 	await flow.carry(jar,rest,.23,Vector3(.08,.34,.55),.64)
 	flow.shot(center,Vector3(.05,.19,.28))
+
+func sugar_dish(shelf: Node3D) -> Node3D:
+	var dish := group(shelf,Vector3(0,.003,-.085))
+	dish.name = "SugarBowl"
+	open_bowl(dish,.032,.046,.042,"206368","e7b961","fff2d6")
+	for layer in 3:
+		for i in 9:
+			if layer == 2 and i%2 == 0: continue
+			var cube := BoxMesh.new()
+			cube.size = Vector3.ONE*.015
+			var pos := Vector3((i%3-1)*.017,.013+layer*.015,(i/3-1)*.017)
+			var lump := piece(dish,cube,pos,"fffdf6" if i%2 else "f5f2eb")
+			lump.rotation = Vector3(.08*layer,.15*sin(i+layer),.1*cos(i))
+	return dish

@@ -127,7 +127,7 @@ func prepare(service: Node3D, desserts: Node3D, orders: Array) -> void:
 		description.append(flow.DIGITS[counts[key]]+" "+title)
 	if vitamins or flow.shakes or pistachio_milk: description.append("شیر")
 	flow.task("برداشتن "+"، ".join(description),"order_fruit" if counts.has("carrot") else "order_cold",props.fetch.bind(stock,Vector3(15.47,.906,-10.67),true),true)
-	if dry or servings:
+	if dry or vitamins:
 		var shelf: Node3D = flow.room.food_storage.pastry2.find_child("BasecabinetShelfSocket1",true,false)
 		pantry = props.group(shelf,Vector3(0,.009,0))
 		flow.temporary.append(pantry)
@@ -143,9 +143,9 @@ func prepare(service: Node3D, desserts: Node3D, orders: Array) -> void:
 			label_powder(cup,tone)
 			powders[tone] = cup
 			index_powder += 1
-		if servings: build_can()
+		if vitamins: build_can(vitamins)
 		flow.task("مواد ویتامینه و نوشیدنی‌ها" if vitamins else "برداشتن مغز پسته","order_pantry" if vitamins else "pistachio_stock",props.fetch.bind(pantry,Vector3(19.97,.906,-10.59),false),true)
-		if servings: flow.task("آماده‌سازی آناناس کمپوتی","order_pine",prepare_pine,true)
+		if vitamins: flow.task("آماده‌سازی آناناس کمپوتی","order_pine",prepare_pine,true)
 	if chilled:
 		flow.task("آماده‌سازی بستنی ویتامینه‌ها","order_ice",collect_ice.bind(chilled),true)
 	if bowls:
@@ -175,14 +175,14 @@ func plan(orders: Array) -> void:
 			flow.task(name_tag+"ریختن معجون","bowl_start",pour_bowl.bind(seat))
 			flow.task(name_tag+"موز، آناناس و سه مغز","bowl_fruit",layer_fruit.bind(seat))
 			flow.task(name_tag+"پودر مخصوص و عسل","bowl_finish",finish_bowl.bind(seat))
-			flow.task(name_tag+"خامه، شکلات و اسمارتیز","vit_crown",props.crown.bind(seat))
+			flow.task(name_tag+"خامه، شکلات، اسمارتیز و حلقهٔ آناناس","vit_crown",finish_vitamin.bind(seat))
 			continue
 		flow.task(name_tag+"برش موز","banana_cut",milk.cut.bind(0))
 		flow.task(RECIPES[seat.id],"pine_ready" if seat.id=="pine" else "vit_"+seat.id,add_mix.bind(seat.id))
 		if seat.id != "dates": flow.task(name_tag+"اسکوپ وانیلی","ice_ready",vanilla)
 		flow.task(name_tag+"مخلوط کردن","vit_spin",milk.blend.bind(Color(COLORS[seat.id]),false,seat.id))
 		flow.task(name_tag+"تزیین و سرو","vit_serve",serve.bind(seat))
-		flow.task(name_tag+"خامه، شکلات و اسمارتیز","vit_crown",props.crown.bind(seat))
+		flow.task(name_tag+"خامه، شکلات، اسمارتیز و حلقهٔ آناناس","vit_crown",finish_vitamin.bind(seat))
 
 func load_pistachios() -> void:
 	milk.remaining = 1
@@ -486,20 +486,20 @@ func fill_bin(key: String, at: Vector3) -> void:
 		bowl.add_child(scatter)
 	sample.queue_free()
 
-func build_can() -> void:
+func build_can(vitamins: int) -> void:
 	can = props.group(pantry,Vector3(.28,0,.098))
-	props.cone(can,.06,.058,.058,.12,"b0c1c6")
-	props.cone(can,.05,.059,.059,.083,"df9821")
-	props.cone(can,.061,.0595,.0595,.025,"286c51")
-	props.cone(can,.121,.056,.056,.002,"dbab47")
-	for i in servings:
-		var torus := TorusMesh.new()
-		torus.inner_radius = .013
-		torus.outer_radius = .049
-		var ring: Node3D = props.piece(can,torus,Vector3.UP*(.125-i*minf(.009,.113/servings)),"ffda58")
-		ring.scale.y = .28
+	props.cone(can,.002,.058,.058,.004,"b0c1c6")
+	props.ring(can,[Vector2(.058,0),Vector2(.058,.12),Vector2(.055,.12),Vector2(.055,.004)],"b0c1c6")
+	props.ring(can,[Vector2(.059,.009),Vector2(.059,.092)],"df9821")
+	props.ring(can,[Vector2(.0595,.048),Vector2(.0595,.074)],"286c51")
+	var total := maxi(6,servings+vitamins)
+	var pitch := minf(.011,.106/total)
+	for i in total:
+		var ring: Node3D = props.group(can,Vector3.UP*(.114-i*pitch))
+		var h := pitch*.45
+		props.ring(ring,[Vector2(.014,-h),Vector2(.048,-h),Vector2(.05,-h*.6),Vector2(.05,h*.6),Vector2(.048,h),Vector2(.014,h),Vector2(.013,h*.6),Vector2(.013,-h),Vector2(.014,-h)],"ffda58" if i%2 else "ffc947")
 		rings.append(ring)
-	can_lid = props.group(can,Vector3(0,.134,-.056))
+	can_lid = props.group(can,Vector3(0,.122,-.056))
 	var cover: Node3D = props.cone(can_lid,0,.058,.058,.004,"c7d0d1")
 	cover.position.z = .056
 	var pull := TorusMesh.new()
@@ -515,8 +515,10 @@ func prepare_pine() -> void:
 	await flow.tween().tween_property(can_lid,"rotation:x",-1.98,.54).finished
 	var plate: Node3D = props.group(self,Vector3(18.47,.906,-10.26))
 	props.cone(plate,.011,.11,.129,.022,"28796f")
-	for i in rings.size():
-		var ring := rings[i]
+	flow.shot(can.global_position+Vector3.UP*.10,Vector3(.025,.31,.095))
+	await get_tree().create_timer(.65).timeout
+	for i in servings:
+		var ring: Node3D = rings.pop_front()
 		ring.reparent(self)
 		await flow.move(ring,can.global_position+Vector3.UP*.24)
 		for j in 3:
@@ -536,7 +538,7 @@ func prepare_pine() -> void:
 		await flow.carry(chunks,plate.to_global(Vector3((i%2-.5)*.1,.03+.013*(i/4),((i/2)%2-.5)*.1)),.1,Vector3(.04,.31,.33),.47)
 		pineapple.append(chunks)
 	await flow.move(can,home)
-	await flow.carry(milk.knife,milk.knife_rest,.22,Vector3(.13,.41,.58),.72)
+	if servings: await flow.carry(milk.knife,milk.knife_rest,.22,Vector3(.13,.41,.58),.72)
 
 func collect_ice(chilled: Dictionary) -> void:
 	props.setup_lid()
@@ -827,3 +829,19 @@ func rinse() -> void:
 	await flow.move(milk.lid,milk.lid_rest+Vector3.UP*.14)
 	await flow.move(milk.lid,milk.lid_rest)
 
+
+func finish_vitamin(seat: Dictionary) -> void:
+	await props.crown(seat)
+	await garnish(seat)
+
+func garnish(seat: Dictionary) -> void:
+	var ring: Node3D = rings.pop_front()
+	var dish: Node3D = seat.glass
+	flow.shot(can.global_position+Vector3.UP*.11,Vector3(.04,.32,.11))
+	ring.reparent(dish)
+	flow.temporary.append(ring)
+	await flow.move(ring,can.global_position+Vector3.UP*.24)
+	var height := .147 if seat.kind == "bowl" else .161
+	await flow.carry(ring,dish.to_global(Vector3.UP*(height+.09)),.22,Vector3(.1,.31,.34),.85)
+	flow.shot(dish.global_position+Vector3.UP*height,Vector3(.04,.32,.24))
+	await flow.move(ring,dish.to_global(Vector3.UP*height),.42)

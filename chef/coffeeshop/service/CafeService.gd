@@ -16,6 +16,7 @@ var served := 0
 var jobs: Array[Callable] = []
 var temporary: Array[Node3D] = []
 var tea_count := 0
+var sugar_bowl: Node3D
 var pastry_count := 0
 var cups := 0
 var large_count := 0
@@ -139,7 +140,7 @@ func plan(entries: Array[Dictionary]) -> void:
 		task("برداشتن چاقو از کشوی ابزار","fresh_knife",dairy.take_knife,true)
 	task("برداشتن %s سینی و چیدن روی میز" % DIGITS[needed],"trays" if needed>1 else "tray",gather.bind("tray"),true)
 	if tea_count:
-		task("برداشتن %s استکان و نعلبکی" % DIGITS[tea_count],"collect_tea",gather.bind("tea"),true)
+		task("برداشتن %s استکان و نعلبکی و یک قندان" % DIGITS[tea_count],"collect_tea",gather.bind("tea"),true)
 	if cups:
 		coffee.setup(self,room,cups)
 		task("برداشتن %s فنجان و لیوان دانه‌ها" % DIGITS[cups],"cups",gather.bind("espresso"),true)
@@ -151,6 +152,10 @@ func plan(entries: Array[Dictionary]) -> void:
 		task("برداشتن %s پیش‌دستی" % DIGITS[pastry_count],"collect_plates",gather.bind("plate"),true)
 	var desserts := preload("CafeDesserts.gd").new()
 	add_child(desserts)
+	if tea_count:
+		var shelf: Node3D = room.food_storage.pastry1.find_child("BasecabinetShelfSocket2",true,false)
+		sugar_bowl = desserts.sugar_dish(shelf)
+		temporary.append(sugar_bowl)
 	desserts.prepare(self)
 	var bar := preload("CafeFresh.gd").new()
 	add_child(bar)
@@ -279,6 +284,10 @@ func gather(kind: String) -> void:
 				parents.append(tray)
 				targets.append(tray.to_global(seat.offset)+Vector3.UP*(.007 if key=="glass" else 0.))
 			n += 1
+	if kind == "tea":
+		items.append(sugar_bowl)
+		parents.append(trays[0])
+		targets.append(trays[0].to_global(Vector3.UP*.012))
 	if kind == "espresso":
 		items.append(room.cafe_stock.measure)
 		parents.append(self)
@@ -288,7 +297,7 @@ func gather(kind: String) -> void:
 	batch.global_position = shelf.global_position+Vector3.BACK*.91
 	for i in items.size():
 		var item := items[i]
-		if kind != "bowls": remember(item)
+		if kind != "bowls" and item != sugar_bowl: remember(item)
 		item.reparent(batch)
 		var at := Vector3(0,i*.035,0)
 		if kind == "bowls":
@@ -297,7 +306,7 @@ func gather(kind: String) -> void:
 		if kind == "large": at = Vector3((i%4-1.5)*.115,0,(i/4-1)*.12)
 		if kind == "espresso": at = Vector3((i%3-1)*.16,0,(i/3-1)*.16)
 		if kind == "plate": at = Vector3((i/4-1.5)*.18,(i%4)*.014,0)
-		if kind == "tea": at = Vector3((i/2-1.5)*.15,.008*(i%2),0)
+		if kind == "tea": at = Vector3(0,0,.13) if item == sugar_bowl else Vector3((i/2-1.5)*.15,.008*(i%2),0)
 		if kind == "espresso":
 			await move(item,item.global_position+Vector3.UP*.103,.18)
 		await move(item,item.global_position+Vector3.BACK*.64+Vector3.UP*.045,.23)
@@ -311,7 +320,7 @@ func gather(kind: String) -> void:
 		var item := items[i]
 		item.reparent(parents[i])
 		shot(targets[i],Vector3(0,.6,-.84))
-		if kind == "tea" and i%2 == 0:
+		if kind == "tea" and item != sugar_bowl and i%2 == 0:
 			var cup := items[i+1]
 			cup.reparent(item)
 			await move(item,targets[i]+Vector3.UP*.17,.25)
