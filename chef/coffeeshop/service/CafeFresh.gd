@@ -831,17 +831,18 @@ func rinse() -> void:
 
 
 func finish_vitamin(seat: Dictionary) -> void:
-	await props.crown(seat)
-	await garnish(seat)
+	var target: Vector3 = await props.crown(seat)
+	await garnish(seat,target)
 
-func garnish(seat: Dictionary) -> void:
+func garnish(seat: Dictionary, target: Vector3) -> void:
 	var ring: Node3D = rings.pop_front()
 	var dish: Node3D = seat.glass
 	flow.shot(can.global_position+Vector3.UP*.11,Vector3(.04,.32,.11))
 	ring.reparent(dish)
 	flow.temporary.append(ring)
 	await flow.move(ring,can.global_position+Vector3.UP*.24)
-	var height := .147 if seat.kind == "bowl" else .161
-	await flow.carry(ring,dish.to_global(Vector3.UP*(height+.09)),.22,Vector3(.1,.31,.34),.85)
-	flow.shot(dish.global_position+Vector3.UP*height,Vector3(.04,.32,.24))
-	await flow.move(ring,dish.to_global(Vector3.UP*height),.42)
+	await flow.carry(ring,target+Vector3.UP*.09,.22,Vector3(.1,.31,.34),.85)
+	flow.shot(target,Vector3(.04,.32,.24))
+	var settle: Tween = flow.tween().set_parallel()
+	settle.tween_property(ring,"global_rotation",Vector3(deg_to_rad(20.),0.,deg_to_rad(-14.)),.42)
+	await settle.tween_property(ring,"global_position",target,.42).finished

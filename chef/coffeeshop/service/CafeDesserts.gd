@@ -451,7 +451,7 @@ func swirl(t: float, size: float) -> Vector3:
 	var angle := t*TAU*3.35
 	return Vector3(radius*cos(angle),.007+.052*t,-radius*sin(angle))*size
 
-func crown(seat: Dictionary) -> void:
+func crown(seat: Dictionary) -> Vector3:
 	var dish: Node3D = seat.glass
 	var large: bool = seat.kind == "bowl"
 	var size := 1.27 if large else .89
@@ -502,6 +502,8 @@ func crown(seat: Dictionary) -> void:
 	await flow.tween().tween_property(jar,"rotation:z",0.,.37).finished
 	await flow.carry(jar,rest,.23,Vector3(.08,.34,.55),.64)
 	flow.shot(center,Vector3(.05,.19,.28))
+	# Support the tilted ring just below the tip of the cream spiral.
+	return icing.to_global(swirl(1.,size)+Vector3.UP*.003)
 
 func sugar_dish(shelf: Node3D) -> Node3D:
 	var dish := group(shelf,Vector3(0,.003,-.085))
