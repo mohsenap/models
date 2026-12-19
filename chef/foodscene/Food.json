@@ -1265,15 +1265,15 @@
     "Name": "چلوکباب کوبیده",
     "ScriptPath": "foodscene/koobideh/Koobideh.gd",
     "category": "غذای اصلی",
-    "version": 3,
+    "version": 6,
     "RequiredPay": "professional",
     "needToUpdate": false,
     "assets": {
       "materials": [
         "BlackPepper",
         "KebabButter",
-        "LambFlank",
         "LambShoulder",
+        "Narenj",
         "Oil",
         "Onion",
         "Paprika",
@@ -1302,7 +1302,6 @@
       "models": [
         "foodmodels/Materials/BlackPepper.glb",
         "foodmodels/Materials/KebabButter.glb",
-        "foodmodels/Materials/LambFlank.glb",
         "foodmodels/Materials/LambShoulder.glb",
         "foodmodels/Materials/Oil.glb",
         "foodmodels/Materials/Onion.glb",
@@ -1327,7 +1326,6 @@
       "files": [
         "foodmodels/Materials/BlackPepper.glb",
         "foodmodels/Materials/KebabButter.glb",
-        "foodmodels/Materials/LambFlank.glb",
         "foodmodels/Materials/LambShoulder.glb",
         "foodmodels/Materials/Oil.glb",
         "foodmodels/Materials/Onion.glb",
@@ -1359,10 +1357,10 @@
         "foodscene/koobideh/sound/CuttingBoard.mp3",
         "foodscene/koobideh/sound/KebabButter.mp3",
         "foodscene/koobideh/sound/KebabTray.mp3",
-        "foodscene/koobideh/sound/LambFlank.mp3",
         "foodscene/koobideh/sound/LambShoulder.mp3",
         "foodscene/koobideh/sound/MarinadeBowl.mp3",
         "foodscene/koobideh/sound/MeatGrinder.mp3",
+        "foodscene/koobideh/sound/Narenj.mp3",
         "foodscene/koobideh/sound/Oil.mp3",
         "foodscene/koobideh/sound/Onion.mp3",
         "foodscene/koobideh/sound/OnionCloth.mp3",
@@ -1385,10 +1383,12 @@
         "foodscene/koobideh/sound/deliver.mp3",
         "foodscene/koobideh/sound/deliver_table.mp3",
         "foodscene/koobideh/sound/drain.mp3",
+        "foodscene/koobideh/sound/drinks.mp3",
         "foodscene/koobideh/sound/finished.mp3",
         "foodscene/koobideh/sound/grate.mp3",
         "foodscene/koobideh/sound/grill.mp3",
         "foodscene/koobideh/sound/grind.mp3",
+        "foodscene/koobideh/sound/halve.mp3",
         "foodscene/koobideh/sound/knead.mp3",
         "foodscene/koobideh/sound/load_cart.mp3",
         "foodscene/koobideh/sound/measure.mp3",
@@ -1431,10 +1431,10 @@
         "CuttingBoard",
         "KebabButter",
         "KebabTray",
-        "LambFlank",
         "LambShoulder",
         "MarinadeBowl",
         "MeatGrinder",
+        "Narenj",
         "Oil",
         "Onion",
         "OnionCloth",
@@ -1460,9 +1460,8 @@
           "hash": "41dff123f25b84ca01ca0d540713a304cb7ea233408434a723cf4e312d154fa2",
           "bytes": 737235,
           "indices": [
-            23,
-            25,
-            80,
+            22,
+            24,
             81,
             82,
             83,
@@ -1479,31 +1478,32 @@
             94,
             95,
             96,
-            97
+            97,
+            98
           ]
         },
         {
           "hash": "b02986daa8bee5b629e1e414ef3969bc31db3e6448ab52ca9b51b1313680868b",
           "bytes": 551570,
           "indices": [
+            9,
             10,
             11,
-            12,
-            15,
-            79
+            14,
+            80
           ]
         },
         {
           "hash": "01919ed93ddfcf8a153fa573d652a96d4b876ea26cdb937111089780d1020679",
           "bytes": 6317406,
           "indices": [
-            20,
-            24
+            19,
+            23
           ]
         },
         {
-          "hash": "da5cde44b3f0747db5372d28ca271ed3a9c64aa71973ad68405aa7fc43dda026",
-          "bytes": 1569329,
+          "hash": "b5abf5ad4cb2bcd4fd4dc342aadaf5873adbac459d67429284d60a0741f0dcdb",
+          "bytes": 1668606,
           "indices": [
             0,
             1,
@@ -1514,15 +1514,15 @@
             6,
             7,
             8,
-            9,
+            12,
             13,
-            14,
+            15,
             16,
             17,
             18,
-            19,
+            20,
             21,
-            22,
+            25,
             26,
             27,
             28,
@@ -1575,7 +1575,8 @@
             75,
             76,
             77,
-            78
+            78,
+            79
           ]
         }
       ]
@@ -1589,13 +1590,9 @@
         11744,
         "b3cc84d250889cda813aa10538e421746d1b375c663801c6519a4d9a336a3466"
       ],
-      "foodmodels/Materials/LambFlank.glb": [
-        264520,
-        "b991baf74c5071fd77d59eeeb2485d308afebef2af5e29dae53a1c2ac94ff42a"
-      ],
       "foodmodels/Materials/LambShoulder.glb": [
-        266360,
-        "0abe03a695b74c02a1f109f3faf0c019bdbbe0842a94a2038b952dc140f1beeb"
+        264076,
+        "d6837c6805ed37ef0f561acb92ba2f4f0609abb124fca81bfa35590e07f1cc72"
       ],
       "foodmodels/Materials/Oil.glb": [
         54312,
@@ -1689,14 +1686,14 @@
         "2361055c9b3ab140540a846d275018c66a5ac95f7c8763fe85dfc1b4e124b3de"
       ],
       "foodscene/koobideh/Koobideh.gd": [
-        15217,
-        "39a2ce0a5779cdfc814cc5612abb3d48158539c8b59a7d6a208d4d949137fa29",
-        "1122936bb4cdbf01122c5648830c8ccfb9c67da716fbb8020c5fe07d18508fc6"
+        28613,
+        "f0d9a5efe6f43264833dd1a36c912a0f26c9d6d8421993204250c8328e16dcd8",
+        "5d1aaad205c9877cafa689067b5b1e766da79798c01fdc0feef95bf38d8b1d6c"
       ],
       "foodscene/koobideh/koobideh-plan.txt": [
-        26856,
-        "e1a11f2d5ad34adb1adedbd3e51a32197e64878ed03b2a031e78a5c4966ce5b0",
-        "20d9d32224408c2bfca6b8551e48053bce4e95fa6b1debf5ed1a069eca875c29"
+        27738,
+        "a079f7dfbe64fc7fda35058c86d55c4c3d09ed5100055612c3177f58bae3dd73",
+        "9a3abc1f352b5ccdbc1669f5093d1f5c662724ef08d91a1325266aec343996f0"
       ],
       "foodscene/koobideh/sound/BlackPepper.mp3": [
         14688,
@@ -1722,10 +1719,6 @@
         21744,
         "752b80635a04e4e0522ab95348fc9928c11a041ba05a4d934038c4653390578e"
       ],
-      "foodscene/koobideh/sound/LambFlank.mp3": [
-        25200,
-        "f85ec25a7cb9ce84bef0983805a8b29b6a67f194f05ab83658775a00998e0af0"
-      ],
       "foodscene/koobideh/sound/LambShoulder.mp3": [
         31104,
         "6b44511058bca8253f9772d7eb3e3d982ff9e8d132c5335b6e9b088a3e6671c6"
@@ -1737,6 +1730,10 @@
       "foodscene/koobideh/sound/MeatGrinder.mp3": [
         27792,
         "8e237ef7302440053d69d5dca1f94c8cdb21eaf7b677f0f13c8f8538feb1ef49"
+      ],
+      "foodscene/koobideh/sound/Narenj.mp3": [
+        23040,
+        "4792a00bdaf04d475189b1b1c8497fcd7fcca3d16c69a7611a8e78c088130c15"
       ],
       "foodscene/koobideh/sound/Oil.mp3": [
         12240,
@@ -1811,8 +1808,8 @@
         "31fe6588db3aef49ab90790945fa67396d0d9620190f085e70df28dda74d15aa"
       ],
       "foodscene/koobideh/sound/butter.mp3": [
-        41472,
-        "df4797d7bc0d69754833f5ae6860697f7b1f9c68b3af4233e4e401aa8a19b0a8"
+        34128,
+        "8ace60be4ec1875bfa6e8fa004e5071bd03d1c35b719c4b4f87eb45ee0082dab"
       ],
       "foodscene/koobideh/sound/deliver.mp3": [
         17136,
@@ -1826,29 +1823,37 @@
         34704,
         "355b2ba6dbbf47e54c184febdff368a51787f2f8d7f569ddca0e72898bceb062"
       ],
+      "foodscene/koobideh/sound/drinks.mp3": [
+        28224,
+        "b5eb8ff84f40db282cd30c2927f718c88f02e7f0ac1fe0e81d654b11900f859e"
+      ],
       "foodscene/koobideh/sound/finished.mp3": [
         37440,
         "8bb405e355587a8353d424a5d62306ecafd7a80f886ce388483fcf7dc8b988e7"
       ],
       "foodscene/koobideh/sound/grate.mp3": [
-        44352,
-        "591220a72951c3da899d3aad811c2bed4f392c8e0d16d182adc25c0b06d043f8"
+        31968,
+        "e51a6a2b00f08615861296ca08322019cc3a4dec40b2ed06767b5fc8e0c89d23"
       ],
       "foodscene/koobideh/sound/grill.mp3": [
         42336,
         "22d83c5bf59704ab1cc4ef4662b6d2c0c6e7ff14c4b7cdb5ce050a9e828d0792"
       ],
       "foodscene/koobideh/sound/grind.mp3": [
-        41472,
-        "4731e4e2c37dd2edfca80267665f08486142b19e362433e1fed5c7b2f9e56b25"
+        31968,
+        "3d8d84c7a4f500faf5be821acce6e0ca342a4a33d239874dab8b1bcb23123653"
+      ],
+      "foodscene/koobideh/sound/halve.mp3": [
+        30528,
+        "215b5a02a6f1189e25583343cb19bb66303ca6bb969c71914823890e9fc5d67b"
       ],
       "foodscene/koobideh/sound/knead.mp3": [
         46368,
         "0013a58a46644ca755f5ffc3d57ca81c3556d7f81f5ab40c5282688413030bad"
       ],
       "foodscene/koobideh/sound/load_cart.mp3": [
-        33696,
-        "177a3e3e12c44e43d98bfff3e7a10023465ce28dc9d535710b618ca304d1a53b"
+        21600,
+        "e48d18737259173fd6bc126c2c3d20cd3783afa780139433ee669b74924d1a16"
       ],
       "foodscene/koobideh/sound/measure.mp3": [
         37152,
@@ -1859,8 +1864,8 @@
         "dde05e92b60e367deae8316bcb02ba40b58215117c1bf3e531b331aabac48ef7"
       ],
       "foodscene/koobideh/sound/plate.mp3": [
-        38160,
-        "e16028c8b2647286f9afa703124ff553050d1d125b00fedc01a80903fd74c445"
+        34272,
+        "9aec5323b7e1c36e5898faeaa04659d6a3aacfc7befdf6713a1a443240ff991b"
       ],
       "foodscene/koobideh/sound/push_cart.mp3": [
         30528,

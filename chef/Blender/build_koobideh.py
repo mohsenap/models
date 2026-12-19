@@ -3,6 +3,7 @@ import bpy as b, math, random, pathlib
 from math import sin,cos,pi
 random.seed(47)
 out=pathlib.Path(__file__).parent
+if out.name=='Blender': out=out.parent
 b.ops.wm.read_factory_settings(use_empty=True)
 def mat(name,h,metal=0,rough=.42):
     m=b.data.materials.new(name)
@@ -51,7 +52,7 @@ def export(key):
             o.select_set(True)
             o['done']=True
     b.ops.export_scene.gltf(filepath=str(folder)+'.glb',use_selection=True,export_apply=True,export_format='GLB')
-    for o in b.context.selected_objects:o.location.x+=len(list(out.rglob('*.glb')))*.65
+    for o in b.context.selected_objects:o.location.x+=sum(1 for _ in out.glob('foodmodels/*/*.glb'))*.65
 part('Rubber base',(0,.009,0),(.19,.018,.235),dark)
 part('Motor housing',(0,.083,-.025),(.182,.148,.176),teal,bev=.027)
 part('Enamel cap',(0,.148,-.025),(.18,.036,.172),cream,bev=.016)
@@ -94,12 +95,35 @@ for s in [-1,1]:
 export('Tools/KebabTray')
 part('Butter pat',(0,.016,0),(.076,.032,.048),gold,bev=.006)
 export('Materials/KebabButter')
-for flank in (False,True):
-    for i in range(5):
-        x=(i-2)*.034
-        h=.036 if flank else .082-.007*abs(i-1)
-        part('Muscle',(x,h*.5,.014*sin(i)),(.074,h,.14+.03*cos(i)),meat if i%2 else pink,'ball')
-        part('Fat cap',(x,h*.87,0),(.05 if flank else .022,.011,.11),fat,'ball').rotation_euler.z=.22
-        for k in range(5):part('Marbling',(x+random.uniform(-.015,.015),h*.965,random.uniform(-.03,.03)),(.004,.003,.012),fat,'ball').rotation_euler.z=random.random()
-    export('Materials/'+('LambFlank' if flank else 'LambShoulder'))
-b.ops.wm.save_as_mainfile(filepath=str(out/'Koobideh.blend'))
+# Cross sections from the shoulder blade down the shank, in millimetres.
+bone=mat('Bone','fff0cd')
+deep=mat('Lean','8e2533')
+def muscle(name,sections,material,phase):
+    verts=[]; faces=[]
+    n=48
+    for i,(x,y,z,ry,rz) in enumerate(sections):
+        for j in range(n):
+            t=2*pi*j/n
+            r=1+.052*sin(3*t+phase+i*.33)+.025*cos(7*t+i*.45)+.012*sin(13*t+phase)
+            verts.append((x*.001,-(z+rz*r*cos(t))*.001,max(1,y+ry*r*sin(t))*.001))
+            k=i*n+j;l=i*n+(j+1)%n
+            if i:faces.append((k-n,k,l,l-n))
+    faces.extend([tuple(range(n)),tuple(reversed(range(len(verts)-n,len(verts))))])
+    mesh=b.data.meshes.new(name)
+    mesh.from_pydata(verts,[],faces)
+    obj=b.data.objects.new(name,mesh)
+    b.context.collection.objects.link(obj)
+    mesh.materials.append(material)
+    for f in mesh.polygons:f.use_smooth=len(f.vertices)==4
+muscle('Shoulder',[(-128,39,0,26,47),(-119,43,0,38,78),(-90,48,0,49,89),(-47,51,0,51,87),(-15,46,2,47,78),(21,43,5,39,63),(56,36,9,36,41),(99,29,18,26,29),(119,29,19,19,22)],meat,1)
+muscle('Triceps',[(-120,49,33,23,33),(-96,58,40,38,46),(-54,56,40,42,49),(-17,58,36,34,42),(36,48,28,21,26),(83,42,23,8,12)],pink,2)
+muscle('Blade',[(-124,51,-35,19,29),(-89,64,-39,33,46),(-55,64,-40,38,50),(-13,61,-36,31,42),(28,50,-29,22,30),(62,41,-12,8,15)],deep,4)
+muscle('Fat mantle',[(-125,67,-19,7,32),(-100,88,-22,13,48),(-68,94,-22,14,52),(-43,96,-16,11,45),(-25,95,-5,8,27),(2,89,6,6,14),(55,68,11,2,6)],fat,2)
+muscle('Shank bone',[(87,32,19,11,11),(121,30,17,12,13),(134,31,17,17,17),(143,31,17,16,16)],bone,1)
+muscle('Marrow',[(142,31,17,10,9),(144,31,17,9,8)],pink,0)
+for i in range(14):
+    sign=(-1)**i
+    x=random.uniform(-103,-47)
+    muscle('Seam',[(x+j*12,94-abs(x+j*12+49)*.16+3*sin(j+i),sign*(36+i*1.65+5*sin(j*.7+i)),(1+sin(j*pi/5))*1.6,1+2*sin(j*pi/5)) for j in range(6)],fat if i%3 else meat,i)
+export('Materials/LambShoulder')
+b.ops.wm.save_as_mainfile(filepath=str(pathlib.Path(__file__).with_name('Koobideh.blend')))
