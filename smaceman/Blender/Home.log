@@ -1,0 +1,165 @@
+D:\Godot\models\smaceman\Blender\Home.py:10: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m.use_nodes=True
+INFO Draco is available, use library at C:\Program Files\Blender Foundation\Blender 5.2\5.2\scripts\addons_core\io_scene_gltf2\bf_intern_draco_bridge.dll
+INFO MeshOptimizer is available, use library at C:\Program Files\Blender Foundation\Blender 5.2\5.2\scripts\addons_core\io_scene_gltf2\bf_intern_meshopt_bridge.dll
+11:43:38 | INFO: Starting glTF 2.0 export
+11:43:38 | INFO: Extracting primitive: A R I N    /    0 1
+11:43:38 | INFO: Primitives created: 1
+11:43:38 | INFO: Extracting primitive: Ceramic | frost
+11:43:38 | INFO: Primitives created: 1
+11:43:38 | INFO: Extracting primitive: Heat shield | graphite
+11:43:38 | INFO: Primitives created: 1
+11:43:38 | INFO: Extracting primitive: Ice light
+11:43:38 | INFO: Primitives created: 1
+11:43:38 | INFO: Extracting primitive: Launch steel
+11:43:38 | INFO: Primitives created: 1
+11:43:38 | INFO: Extracting primitive: Mineral composite
+11:43:38 | INFO: Primitives created: 1
+11:43:38 | INFO: Extracting primitive: Panoramic glass
+11:43:38 | INFO: Primitives created: 1
+11:43:38 | INFO: Extracting primitive: Titanium | satin
+11:43:38 | INFO: Primitives created: 1
+11:43:38 | INFO: Extracting primitive: Vermilion enamel
+11:43:38 | INFO: Primitives created: 1
+11:43:38 | INFO: Extracting primitive: Ceramic | frost.001
+11:43:38 | INFO: Primitives created: 1
+11:43:38 | INFO: Extracting primitive: Ice light.001
+11:43:38 | INFO: Primitives created: 1
+11:43:38 | INFO: Extracting primitive: Launch steel.001
+11:43:38 | INFO: Primitives created: 1
+11:43:38 | INFO: Extracting primitive: Safety amber
+11:43:38 | INFO: Primitives created: 1
+11:43:38 | INFO: Extracting primitive: Vermilion enamel.001
+11:43:38 | INFO: Primitives created: 1
+11:43:38 | INFO: Extracting primitive: Mineral composite.001
+11:43:38 | INFO: Primitives created: 1
+11:43:38 | INFO: Extracting primitive: Ice light.002
+11:43:38 | INFO: Primitives created: 1
+11:43:38 | INFO: Extracting primitive: Launch steel.002
+11:43:38 | INFO: Primitives created: 1
+11:43:38 | INFO: Extracting primitive: LIFT    01
+11:43:38 | INFO: Primitives created: 1
+11:43:38 | INFO: Extracting primitive: LIFT    02
+11:43:38 | INFO: Primitives created: 1
+11:43:38 | INFO: Extracting primitive: Lift glass
+11:43:38 | INFO: Primitives created: 1
+11:43:38 | INFO: Extracting primitive: Titanium | satin.001
+11:43:38 | INFO: Primitives created: 1
+11:43:38 | INFO: Extracting primitive: Vermilion enamel.002
+11:43:38 | INFO: Primitives created: 1
+11:43:38 | INFO: Extracting primitive: Ceramic | frost.002
+11:43:38 | INFO: Primitives created: 1
+11:43:38 | INFO: Extracting primitive: Ice light.003
+11:43:38 | INFO: Primitives created: 1
+11:43:38 | INFO: Extracting primitive: Launch steel.003
+11:43:38 | INFO: Primitives created: 1
+11:43:38 | INFO: Extracting primitive: Lift glass.001
+11:43:38 | INFO: Primitives created: 1
+11:43:38 | INFO: Extracting primitive: Titanium | satin.002
+11:43:38 | INFO: Primitives created: 1
+11:43:38 | INFO: Extracting primitive: Vermilion enamel.003
+11:43:38 | INFO: Primitives created: 1
+11:43:38 | INFO: Extracting primitive: Ceramic | frost.003
+11:43:38 | INFO: Primitives created: 1
+11:43:38 | INFO: Extracting primitive: Flight deck | polarized
+11:43:38 | INFO: Primitives created: 1
+11:43:38 | INFO: Extracting primitive: Heat shield | graphite.001
+11:43:38 | INFO: Primitives created: 1
+11:43:38 | INFO: Extracting primitive: Ice light.004
+11:43:38 | INFO: Primitives created: 1
+11:43:38 | INFO: Extracting primitive: Launch steel.004
+11:43:38 | INFO: Primitives created: 1
+11:43:38 | INFO: Extracting primitive: Titanium | satin.003
+11:43:38 | INFO: Primitives created: 1
+11:43:38 | INFO: Extracting primitive: BATH
+11:43:38 | INFO: Primitives created: 1
+11:43:38 | INFO: Extracting primitive: Honey oak
+11:43:38 | INFO: Primitives created: 1
+11:43:38 | INFO: Extracting primitive: Launch steel.005
+11:43:38 | INFO: Primitives created: 1
+11:43:38 | INFO: Extracting primitive: Lift glass.002
+11:43:38 | INFO: Primitives created: 1
+11:43:38 | INFO: Extracting primitive: Panoramic glass.001
+11:43:38 | INFO: Primitives created: 1
+11:43:38 | INFO: Extracting primitive: Privacy glass
+11:43:38 | INFO: Primitives created: 1
+11:43:38 | INFO: Extracting primitive: REST
+11:43:38 | INFO: Primitives created: 1
+11:43:38 | INFO: Extracting primitive: STUDIO
+11:43:38 | INFO: Primitives created: 1
+11:43:38 | INFO: Extracting primitive: Titanium | satin.004
+11:43:38 | INFO: Primitives created: 1
+11:43:38 | INFO: Extracting primitive: Ceramic | frost.004
+11:43:38 | INFO: Primitives created: 1
+11:43:38 | INFO: Extracting primitive: Display
+11:43:38 | INFO: Primitives created: 1
+11:43:38 | INFO: Extracting primitive: Heat shield | graphite.002
+11:43:38 | INFO: Primitives created: 1
+11:43:38 | INFO: Extracting primitive: Honey oak.001
+11:43:38 | INFO: Primitives created: 1
+11:43:38 | INFO: Extracting primitive: Ice light.005
+11:43:38 | INFO: Primitives created: 1
+11:43:38 | INFO: Extracting primitive: Ivory linen
+11:43:38 | INFO: Primitives created: 1
+11:43:38 | INFO: Extracting primitive: Lagoon weave
+11:43:38 | INFO: Primitives created: 1
+11:43:38 | INFO: Extracting primitive: Launch steel.006
+11:43:38 | INFO: Primitives created: 1
+11:43:38 | INFO: Extracting primitive: Leaves
+11:43:38 | INFO: Primitives created: 1
+11:43:38 | INFO: Extracting primitive: Vermilion enamel.004
+11:43:38 | INFO: Primitives created: 1
+11:43:38 | INFO: Extracting primitive: Ceramic | frost.005
+11:43:38 | INFO: Primitives created: 1
+11:43:38 | INFO: Extracting primitive: Honey oak.002
+11:43:38 | INFO: Primitives created: 1
+11:43:38 | INFO: Extracting primitive: Ice light.006
+11:43:38 | INFO: Primitives created: 1
+11:43:38 | INFO: Extracting primitive: Ivory linen.001
+11:43:38 | INFO: Primitives created: 1
+11:43:38 | INFO: Extracting primitive: Lagoon weave.001
+11:43:38 | INFO: Primitives created: 1
+11:43:38 | INFO: Extracting primitive: Titanium | satin.005
+11:43:38 | INFO: Primitives created: 1
+11:43:38 | INFO: Extracting primitive: Vermilion enamel.005
+11:43:38 | INFO: Primitives created: 1
+11:43:38 | INFO: Extracting primitive: Ceramic | frost.006
+11:43:38 | INFO: Primitives created: 1
+11:43:38 | INFO: Extracting primitive: Display.001
+11:43:38 | INFO: Primitives created: 1
+11:43:39 | INFO: Extracting primitive: Heat shield | graphite.003
+11:43:39 | INFO: Primitives created: 1
+11:43:39 | INFO: Extracting primitive: Honey oak.003
+11:43:39 | INFO: Primitives created: 1
+11:43:39 | INFO: Extracting primitive: Ice light.007
+11:43:39 | INFO: Primitives created: 1
+11:43:39 | INFO: Extracting primitive: Lagoon weave.002
+11:43:39 | INFO: Primitives created: 1
+11:43:39 | INFO: Extracting primitive: Launch steel.007
+11:43:39 | INFO: Primitives created: 1
+11:43:39 | INFO: Extracting primitive: Leaves.001
+11:43:39 | INFO: Primitives created: 1
+11:43:39 | INFO: Extracting primitive: Titanium | satin.006
+11:43:39 | INFO: Primitives created: 1
+11:43:39 | INFO: Extracting primitive: Ceramic | frost.007
+11:43:39 | INFO: Primitives created: 1
+11:43:39 | INFO: Extracting primitive: Flight deck | polarized.001
+11:43:39 | INFO: Primitives created: 1
+11:43:39 | INFO: Extracting primitive: Honey oak.004
+11:43:39 | INFO: Primitives created: 1
+11:43:39 | INFO: Extracting primitive: Titanium | satin.007
+11:43:39 | INFO: Primitives created: 1
+11:43:39 | INFO: Finished glTF 2.0 export in 0.997786283493042 s
+D:\Godot\models\smaceman\Blender\Home.py:277: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  S.world.use_nodes=True
+D:\Godot\models\smaceman\Blender\Home.py:10: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m.use_nodes=True
+00:36.891  render           | Saved: 'D:\Godot\models\smaceman\Blender\HomeExterior.png'
+01:08.094  render           | Saved: 'D:\Godot\models\smaceman\Blender\HomeLounge.png'
+01:29.281  render           | Saved: 'D:\Godot\models\smaceman\Blender\HomeParking.png'
+02:12.078  render           | Saved: 'D:\Godot\models\smaceman\Blender\HomePlan.png'
+
+Info: Saved as "Home.blend"
+Blender 5.2.3 LTS (hash e13b728c6880 built 2026-10-22 01:37:16)
+
+Blender quit

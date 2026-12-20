@@ -1,0 +1,94 @@
+D:\Godot\models\smaceman\Blender\Shuttle.py:10: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m.use_nodes=True
+INFO Draco is available, use library at C:\Program Files\Blender Foundation\Blender 5.2\5.2\scripts\addons_core\io_scene_gltf2\bf_intern_draco_bridge.dll
+INFO MeshOptimizer is available, use library at C:\Program Files\Blender Foundation\Blender 5.2\5.2\scripts\addons_core\io_scene_gltf2\bf_intern_meshopt_bridge.dll
+11:32:26 | INFO: Starting glTF 2.0 export
+11:32:26 | INFO: Extracting primitive: 0 1
+11:32:27 | INFO: Primitives created: 1
+11:32:27 | INFO: Extracting primitive: A  R  I  N
+11:32:27 | INFO: Primitives created: 1
+11:32:27 | INFO: Extracting primitive: Ceramic | frost
+11:32:27 | INFO: Primitives created: 1
+11:32:27 | INFO: Extracting primitive: Flight deck | polarized
+11:32:27 | INFO: Primitives created: 1
+11:32:27 | INFO: Extracting primitive: Heat shield | graphite
+11:32:27 | INFO: Primitives created: 1
+11:32:27 | INFO: Extracting primitive: Launch steel
+11:32:27 | INFO: Primitives created: 1
+11:32:27 | INFO: Extracting primitive: Titanium | satin
+11:32:27 | INFO: Primitives created: 1
+11:32:27 | INFO: Extracting primitive: Vermilion enamel
+11:32:27 | INFO: Primitives created: 1
+11:32:27 | INFO: Extracting primitive: Ceramic | frost.001
+11:32:27 | INFO: Primitives created: 1
+11:32:27 | INFO: Extracting primitive: Heat shield | graphite.001
+11:32:27 | INFO: Primitives created: 1
+11:32:27 | INFO: Extracting primitive: Ice light
+11:32:27 | INFO: Primitives created: 1
+11:32:27 | INFO: Extracting primitive: Launch steel.001
+11:32:27 | INFO: Primitives created: 1
+11:32:27 | INFO: Extracting primitive: Panoramic glass
+11:32:27 | INFO: Primitives created: 1
+11:32:27 | INFO: Extracting primitive: Salon | lunar ash
+11:32:27 | INFO: Primitives created: 1
+11:32:27 | INFO: Extracting primitive: Titanium | satin.001
+11:32:27 | INFO: Primitives created: 1
+11:32:27 | INFO: Extracting primitive: Vermilion enamel.001
+11:32:27 | INFO: Primitives created: 1
+11:32:27 | INFO: Extracting primitive: Ceramic | frost.002
+11:32:27 | INFO: Primitives created: 1
+11:32:27 | INFO: Extracting primitive: Heat shield | graphite.002
+11:32:27 | INFO: Primitives created: 1
+11:32:27 | INFO: Extracting primitive: Ice light.001
+11:32:27 | INFO: Primitives created: 1
+11:32:27 | INFO: Extracting primitive: Launch steel.002
+11:32:27 | INFO: Primitives created: 1
+11:32:27 | INFO: Extracting primitive: Safety amber
+11:32:27 | INFO: Primitives created: 1
+11:32:28 | INFO: Extracting primitive: Titanium | satin.002
+11:32:28 | INFO: Primitives created: 1
+11:32:28 | INFO: Extracting primitive: Vermilion enamel.002
+11:32:28 | INFO: Primitives created: 1
+11:32:28 | INFO: Extracting primitive: Beacon
+11:32:28 | INFO: Primitives created: 1
+11:32:28 | INFO: Extracting primitive: Ceramic | frost.003
+11:32:28 | INFO: Primitives created: 1
+11:32:28 | INFO: Extracting primitive: Heat shield | graphite.003
+11:32:28 | INFO: Primitives created: 1
+11:32:28 | INFO: Extracting primitive: Ice light.002
+11:32:28 | INFO: Primitives created: 1
+11:32:28 | INFO: Extracting primitive: L I F T   /   0 1
+11:32:28 | INFO: Primitives created: 1
+11:32:28 | INFO: Extracting primitive: Launch steel.003
+11:32:28 | INFO: Primitives created: 1
+11:32:28 | INFO: Extracting primitive: Safety amber.001
+11:32:28 | INFO: Primitives created: 1
+11:32:28 | INFO: Extracting primitive: Titanium | satin.003
+11:32:28 | INFO: Primitives created: 1
+11:32:28 | INFO: Extracting primitive: Vermilion enamel.003
+11:32:28 | INFO: Primitives created: 1
+11:32:28 | INFO: Extracting primitive: Heat shield | graphite.004
+11:32:28 | INFO: Primitives created: 1
+11:32:28 | INFO: Extracting primitive: Ice light.003
+11:32:28 | INFO: Primitives created: 1
+11:32:28 | INFO: Extracting primitive: Launch steel.004
+11:32:28 | INFO: Primitives created: 1
+11:32:28 | INFO: Extracting primitive: Lift glass
+11:32:28 | INFO: Primitives created: 1
+11:32:28 | INFO: Extracting primitive: Titanium | satin.004
+11:32:28 | INFO: Primitives created: 1
+11:32:28 | INFO: Extracting primitive: Vermilion enamel.004
+11:32:28 | INFO: Primitives created: 1
+11:32:28 | INFO: Finished glTF 2.0 export in 1.3619225025177002 s
+D:\Godot\models\smaceman\Blender\Shuttle.py:228: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  S.world.use_nodes=True
+D:\Godot\models\smaceman\Blender\Shuttle.py:10: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m.use_nodes=True
+00:51.422  render           | Saved: 'D:\Godot\models\smaceman\Blender\Salon.png'
+01:25.906  render           | Saved: 'D:\Godot\models\smaceman\Blender\Boarding.png'
+02:06.265  render           | Saved: 'D:\Godot\models\smaceman\Blender\Exterior.png'
+
+Info: Saved as "Shuttle.blend"
+Blender 5.2.3 LTS (hash e13b728c6880 built 2026-10-22 01:37:16)
+
+Blender quit
