@@ -527,16 +527,26 @@ func trays(loading: bool) -> void:
 		var unit: Dictionary = groups.ServingTray[i]
 		var tray: Node3D = unit.node
 		var level := Vector3(0,rack[i],0)
-		var approach := level+Vector3(0,.01,.55)
+		# The push bar is on +Z. Go around the side before entering the open -Z end.
+		var approach := level+Vector3(0,.006,-.69)
+		var outside := Vector3(0,1.24,-.69)
+		var eye := cart.to_global(Vector3(.88,rack[i]+.41,-1.37))
+		var focus := cart.to_global(level+Vector3(0,.075,-.26))
 		if loading:
-			await transfer(unit,cart.to_global(approach),"طبقهٔ چرخ",cart)
+			var side := 1. if cart.to_local(tray.global_position).x>=0 else -1.
+			var corner := outside+Vector3.RIGHT*side*.93
+			await transfer(unit,cart.to_global(corner),"جلوی چرخ",cart)
 			await slide(tray,"rotation:y",0.,.26)
-			await visit(cart.to_global(Vector3(.79,.86,1.42)),cart.to_global(Vector3.UP*.7),54.)
-			await slide(tray,"position",level,.63)
+			await slide(tray,"position",outside,.46)
+			await visit(eye,focus,53.)
+			await slide(tray,"position",approach,.45)
+			await slide(tray,"position",level,.67)
 		else:
-			await visit(cart.to_global(Vector3(.79,.86,1.42)),cart.to_global(Vector3.UP*.7),54.)
-			await slide(tray,"position",approach,.56)
-			await slide(tray,"position",Vector3(0,maxf(1.09,rack[i]+.1),.55),.45)
+			await visit(eye,focus,53.)
+			await slide(tray,"position",approach,.67)
+			await slide(tray,"position",outside,.45)
+			var side := 1. if cart.to_local(table.global_position).x>=0 else -1.
+			await slide(tray,"position",outside+Vector3.RIGHT*side*.93,.46)
 			var dest := Vector3((i%2-.5)*.49,.761,-.247 if i<2 else .247)
 			await transfer(unit,table.to_global(dest),"میز مهمان",table)
 			await slide(tray,"rotation:y",0.,.27)
