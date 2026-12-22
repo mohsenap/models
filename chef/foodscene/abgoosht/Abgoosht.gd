@@ -131,15 +131,18 @@ func start(food: Dictionary, chef: Camera3D, stockroom: Inventory) -> void:
 		var holder: Node3D = room.fridge if cold else (room.oils if dry else room.dishes)
 		var shelf := holder.find_child("FridgeShelf_%d_L"%spec[1] if cold else "WallcabinetShelfSocket2",true,false) as Node3D
 		var door := holder.find_child("FridgeDoorLeft" if cold else ("WallcabinetRightHinge" if spec[2]>0 else "WallcabinetLeftHinge"),true,false)
-		for i in (4 if spec[0] in ["PickleDish","MashPlate"] else 1):
+		for i in stock_count(spec[0]):
 			var obj := Node3D.new()
 			shelf.add_child(obj)
-			obj.position = Vector3(spec[2],.015+(.019 if spec[0]=="MashPlate" else .033)*i,0.)
+			obj.position = Vector3(spec[2]+(.1*i if spec[0]=="Masher" else 0.),.015+(.019 if spec[0]=="MashPlate" else .033)*(0 if spec[0]=="Masher" else i),0.)
 			if spec[0]=="LambShoulder": model("Materials/LambShoulder",obj,Vector3.ZERO)
 			sculpt(spec[0],obj)
 			stockroom.register(spec[0],obj,shelf,"یخچال" if cold else ("کابینت مواد غذایی" if dry else "کابینت ظروف"),door)
 	super.start(food,chef,stockroom)
-	film.get_parent().hide()
+	if film: film.get_parent().hide()
+
+func stock_count(kind: String) -> int:
+	return 4 if kind in ["PickleDish","MashPlate"] else 1
 
 func present_pickup(unit: Dictionary) -> void:
 	if unit.kind=="Yogurt":
@@ -228,7 +231,7 @@ func arrange(unit: Dictionary, index: int, x: float, z: float, y := .011) -> voi
 	await transfer(unit,tray.to_global(Vector3(x,y,z)),"سینی",tray)
 
 func cook(action_id: String) -> void:
-	var pot := prop("PressureCooker")
+	var pot: Node3D = prop("PressureCooker") if picked.has("PressureCooker") else null
 	if action_id in ["wash","slice","load","paste","rest","soup","garnish","peel","drain","debone","mash","portion","pickles","stack_bread","yogurts"] and not game_audio.replaying:
 		narrate(voice_for(action_id))
 	match action_id:
@@ -348,14 +351,17 @@ func cook(action_id: String) -> void:
 	if narrator.playing: await narrator.finished
 
 func fill_bowl(vessel: Node3D) -> void:
+	await ladle_broth(vessel,prop("PressureCooker"),water)
+
+func ladle_broth(vessel: Node3D, pot: Node3D, liquid: Node3D) -> void:
 	var spoon := prop("Ladle")
-	var source := prop("PressureCooker").global_position
+	var source := pot.global_position
 	var tint := Color("c75117")
-	await move_item("Ladle",source+Vector3.UP*.26,"زودپز")
-	await slide(spoon,"position:y",water.global_position.y-.024,.48)
+	await move_item("Ladle",source+Vector3.UP*.26,"ظرف آبگوشت")
+	await slide(spoon,"position:y",liquid.global_position.y-.024,.48)
 	var scoop := golden(spoon,Vector3.UP*.028,.04)
 	scoop.mesh.material.albedo_color = tint
-	water.position.y -= .032
+	liquid.position.y -= .032
 	await slide(spoon,"position:y",source.y+.27,.35)
 	await move_item("Ladle",vessel.global_position+Vector3(.035,.18,0),"بالای ظرف")
 	await close_up(vessel.global_position+Vector3.UP*.05)

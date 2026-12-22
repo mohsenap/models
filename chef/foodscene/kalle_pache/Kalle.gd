@@ -30,6 +30,12 @@ func start(food: Dictionary, chef: Camera3D, stockroom: Inventory) -> void:
 	# The inherited grill container is normally attached during grilling.
 	add_child(grill_flames)
 	var room: Dictionary = get_parent().get_node("PrepareKitchen").food_storage
+	stock_kitchen(room,stockroom)
+	var initial := status_marquee_copy
+	super.start(food,chef,stockroom)
+	if is_instance_valid(initial) and initial != status_marquee_copy and not initial.get_parent(): initial.free()
+
+func stock_kitchen(room: Dictionary, stockroom: Inventory) -> void:
 	var cold: Node3D = room.fridge
 	var door := cold.find_child("FridgeDoorLeft",true,false) as Node3D
 	var shelf := cold.find_child("FridgeShelf_1_L",true,false) as Node3D
@@ -52,7 +58,10 @@ func start(food: Dictionary, chef: Camera3D, stockroom: Inventory) -> void:
 	setup_station(room.spare)
 	prepare_rack(get_parent().get_node("PrepareKitchen").service.cart)
 	var cabinet: Node3D = room.spices
+	var current_food: Dictionary = get_parent().get("CurrentFood")
+	var needs_pressure_cooker: bool = "PressureCooker" in current_food.get("Materials",[]) or "PressureCooker" in current_food.get("Tools",[])
 	for spec in [["PressureCooker",1,0.,0.],["Ladle",2,-.32,.1],["BrothBowl",2,-.16,0.],["BrothBowl",2,0.,0.],["BrothBowl",2,.16,0.],["BrothBowl",2,.32,0.],["Cinnamon",2,0.,0.]]:
+		if spec[0]=="PressureCooker" and not needs_pressure_cooker: continue
 		var wall: bool = spec[0]=="Cinnamon"
 		var prefix := "Wallcabinet" if wall else "Basecabinet"
 		shelf = cabinet.find_child(prefix+"ShelfSocket%d"%spec[1],true,false)
@@ -70,10 +79,6 @@ func start(food: Dictionary, chef: Camera3D, stockroom: Inventory) -> void:
 			stockroom.label(obj,"دارچین",.165)
 		if spec[0]=="PressureCooker":
 			lid = model("Tools/PressureLid",obj,Vector3.UP*.227)
-	var initial := status_marquee_copy
-	super.start(food,chef,stockroom)
-	if is_instance_valid(initial) and initial != status_marquee_copy and not initial.get_parent(): initial.free()
-
 func item_names(kinds: Array) -> String:
 	var titles := PackedStringArray()
 	for k in kinds: titles.append(NAMES.get(k,Inventory.NAMES.get(k,k)))
@@ -149,8 +154,8 @@ func interaction_point() -> Vector3:
 
 func cook(action_id: String) -> void:
 	if not game_audio.replaying: narrate(voice_for(action_id))
-	var pot := prop("PressureCooker")
-	var top := pot.global_position+Vector3.UP*.22
+	var pot: Node3D = prop("PressureCooker") if picked.has("PressureCooker") else null
+	var top := pot.global_position+Vector3.UP*.22 if pot else Vector3.ZERO
 	match action_id:
 		"unwrap":
 			await close_up(film.global_position+Vector3.UP*.08)
@@ -338,11 +343,14 @@ func quarter(index: int) -> void:
 	await return_item("TableKnife")
 	for i in 4:
 		if index<2:
-			await move_food(wedges[i],prop("PressureCooker"),Vector3(.096*(1 if index else -1),.114,(i-1.5)*.045))
+			await add_onion(wedges[i],index,i)
 		else:
 			var offset := wedges[i].basis*Vector3(.01,.007,-.01)
 			await move_food(wedges[i],prop("OnionPlate"),offset)
 			onion_pieces.append(wedges[i])
+
+func add_onion(wedge: Node3D, index: int, i: int) -> void:
+	await move_food(wedge,prop("PressureCooker"),Vector3(.096*(1 if index else -1),.114,(i-1.5)*.045))
 
 func carve(stage: String) -> void:
 	var board := prop("CarvingTray")
@@ -485,8 +493,11 @@ func fill_doogh() -> void:
 		stream.queue_free()
 		Props.ring(glass,.035,.035,.152,.005,Props.finish(Color.WHITE))
 		await slide(glass,"position",Vector3(0,.06,.26),.34)
-		var tray: Node3D = groups.ServingTray[floori(i/2.)].node
-		await move_food(glass,tray,Vector3(.18,.011,-.078+.156*(i%2)))
+		await place_drink(glass,i)
+
+func place_drink(glass: Node3D, i: int) -> void:
+	var tray: Node3D = groups.ServingTray[floori(i/2.)].node
+	await move_food(glass,tray,Vector3(.18,.011,-.078+.156*(i%2)))
 
 # Same post extension and shelf spacing as the four-tray cafe cart.
 func prepare_rack(cart: Node3D) -> void:
@@ -551,6 +562,6 @@ func trays(loading: bool) -> void:
 			await transfer(unit,table.to_global(dest),"میز مهمان",table)
 			await slide(tray,"rotation:y",0.,.27)
 	if not loading:
-		await transfer(picked.Sabzi,table.to_global(Vector3.UP*.761),"وسط میز مهمان",table)
+		if picked.has("Sabzi"): await transfer(picked.Sabzi,table.to_global(Vector3.UP*.761),"وسط میز مهمان",table)
 		await visit(table.to_global(Vector3(.07,2.1,.94)),table.to_global(Vector3.UP*.79),53.)
 

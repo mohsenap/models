@@ -2791,7 +2791,7 @@
     "Name": "کله پاچه",
     "ScriptPath": "foodscene/kalle_pache/Kalle.gd",
     "category": "غذای اصلی",
-    "version": 14,
+    "version": 15,
     "RequiredPay": "professional",
     "needToUpdate": false,
     "assets": {
@@ -3026,14 +3026,15 @@
           ]
         },
         {
-          "hash": "b9faa32e6c36ca80c0bb84b3a6ba33957e73faa3160c7aa2e30f7e12a432f1e3",
-          "bytes": 2425073,
+          "hash": "1474f9137e1739baaa8c2755bf4c5a6f64dda3ab437a4fb17d9bd03910851643",
+          "bytes": 2523495,
           "indices": [
             0,
             1,
             3,
             5,
             9,
+            30,
             32,
             33,
             35,
@@ -3089,8 +3090,8 @@
           ]
         },
         {
-          "hash": "7c630b3762300a8cf75a45aea8faf5928ce29f32f9a0eb61e402924ba8a5c971",
-          "bytes": 7953729,
+          "hash": "1be3a5aa6e8b2f8638ea24a0a7566d1c84c957186cc319c2ab695d8e675657d6",
+          "bytes": 7855484,
           "indices": [
             2,
             4,
@@ -3113,7 +3114,6 @@
             26,
             28,
             29,
-            30,
             31,
             37
           ]
@@ -3273,9 +3273,9 @@
         "2361055c9b3ab140540a846d275018c66a5ac95f7c8763fe85dfc1b4e124b3de"
       ],
       "foodscene/kalle_pache/Kalle.gd": [
-        24180,
-        "d45faee0e05cd31d649c3734caa2bc4b98dd1947732818241fcaa38602685e2f",
-        "6e624751caa71586116740711ecdd199049432b81dd114020404668509084d73"
+        24821,
+        "28b2d75d95951b86f19a1126ccbc09641a32a7a7b69850c3707e4e25ef6f5c5b",
+        "cc00731ed799379d359df26a516550f2e196050ba78f083f20f930d104dd6c79"
       ],
       "foodscene/kalle_pache/kalle_pache-plan.txt": [
         27053,
@@ -9191,7 +9191,7 @@
   {
     "Name": "آبگوشت",
     "category": "غذای اصلی",
-    "version": 8,
+    "version": 9,
     "needToUpdate": false,
     "RequiredPay": "free",
     "Id": "abgoosht",
@@ -9418,8 +9418,8 @@
       "pay": "free",
       "packs": [
         {
-          "hash": "10bdcf5cf3b4b7473bc67c1f2c7ebfd83368a30031ab36ff844976faf130e998",
-          "bytes": 2348485,
+          "hash": "7bffcf4a21d68358f3a0076ac8ccdc9a3174b53726b61310d5cf4739a8be2c2f",
+          "bytes": 2447013,
           "indices": [
             0,
             1,
@@ -9429,6 +9429,7 @@
             7,
             10,
             12,
+            33,
             35,
             36,
             37,
@@ -9527,8 +9528,8 @@
           ]
         },
         {
-          "hash": "7c630b3762300a8cf75a45aea8faf5928ce29f32f9a0eb61e402924ba8a5c971",
-          "bytes": 7953729,
+          "hash": "1be3a5aa6e8b2f8638ea24a0a7566d1c84c957186cc319c2ab695d8e675657d6",
+          "bytes": 7855484,
           "indices": [
             2,
             6,
@@ -9551,7 +9552,6 @@
             29,
             31,
             32,
-            33,
             34,
             95
           ]
@@ -9708,9 +9708,9 @@
         "85e355d57a858203042eebc2a7fa5a4d3775f5f2fd2b6e131784810417116844"
       ],
       "foodscene/abgoosht/Abgoosht.gd": [
-        17810,
-        "137776ebc4266427755d0b11bc4d66a858203ac8d9e2bf945c2a9269bb7d18c4",
-        "ebf8cc5f8e8f08d10705f0bba1f3af7abd36df41ec279cf1c57bb125de0efadc"
+        18118,
+        "6fccd5a2f460af472b2f836c6b92e431efe86bb53f47dc8f74e04e089f487e20",
+        "004ffd25d5c029daa1b09ec644c545551cf25f32cbfe4501ccd9253f256579e8"
       ],
       "foodscene/abgoosht/abgoosht-plan.txt": [
         28144,
@@ -9945,9 +9945,872 @@
         "2361055c9b3ab140540a846d275018c66a5ac95f7c8763fe85dfc1b4e124b3de"
       ],
       "foodscene/kalle_pache/Kalle.gd": [
-        24180,
-        "d45faee0e05cd31d649c3734caa2bc4b98dd1947732818241fcaa38602685e2f",
-        "6e624751caa71586116740711ecdd199049432b81dd114020404668509084d73"
+        24821,
+        "28b2d75d95951b86f19a1126ccbc09641a32a7a7b69850c3707e4e25ef6f5c5b",
+        "cc00731ed799379d359df26a516550f2e196050ba78f083f20f930d104dd6c79"
+      ],
+      "foodscene/makaroni/Makaroni.gd": [
+        12885,
+        "1f5184c72d67f26c0d648c7d038a07e42ebbc223d94913695dbf7d9fb53ad16e",
+        "0a1a1af8fe8870b6a986a6c21d9f43899a13c28d0826c5caf338654e8deafacd"
+      ],
+      "foodscene/shared/CounterFoodProps.gd": [
+        6201,
+        "99979014e7c710b655fab84d913c91371d8e09f798d542f84a28527f827e6266",
+        "aaac5352020d39a274f847f70e7e63b2da486406cab646df533657128f28000c"
+      ],
+      "foodscene/shared/RecipeFlow.gd": [
+        31894,
+        "0bc9c0f9a885f801f83b1af95dfc6f1577ae41e9f19310ac4ead8c401558411f",
+        "b10bd1a2798313e5893e564850d47c2efe0634e3c27f6b6e672d4913c9ad132e"
+      ],
+      "foodscene/sharedsounds/BlackPepper_Cumin_Paprika_Salt_Turmeric.mp3": [
+        32688,
+        "7e8508619159476fa64d423f1a5ae2fd4893dc5f131c8e5bd7bdbe5f3fbdc0ea"
+      ],
+      "foodscene/sharedsounds/Colander_CuttingBoard_Plate_ServingTray.mp3": [
+        32832,
+        "cdcc01d89169396c2cff9fc3b41ca86ec3b1c6e88885f411e39d4d2ea83606ac"
+      ],
+      "foodscene/sharedsounds/FryingPan_PotLid_StockPot.mp3": [
+        34848,
+        "7b08bfec6d098e5fbef246da25ae3c62c9090d3adcefb6c9a0aa6ffad2f08b15"
+      ],
+      "foodscene/sharedsounds/Oil_Spaghetti_TomatoPaste.mp3": [
+        45072,
+        "7d622b12ca916650a59bd5bdfc5ef9bc0e161e115b0358e1bef5435acebcfbdc"
+      ],
+      "foodscene/sharedsounds/Onion_Potato.mp3": [
+        39456,
+        "ee509e8ba09cb718fee0ef19d9c858b3637c7593393f71474eb435f6c6482daa"
+      ],
+      "foodscene/sharedsounds/Plate_ServingTray.mp3": [
+        21312,
+        "27247d347b0d42e13c6095870d84f05db96a9f8a82bcbff62c5b1c8e4d2bc6e3"
+      ],
+      "foodscene/sharedsounds/bring_cart.mp3": [
+        94259,
+        "34e29a1a06a65ca8aba7011d2f4ada19d3cd3ff43b1b9e7a7323a2ffe57af27a"
+      ],
+      "foodscene/sharedsounds/close.mp3": [
+        41003,
+        "af9722595005b5aa5fef15008ce4d3ecb9cd1f7808d2b9a5c27d92810b68a8ff"
+      ],
+      "foodscene/sharedsounds/deliver.mp3": [
+        61901,
+        "ff21630ff3bde10d424867faf3e56ce3e28af5bef70d4a69c8c9b785f9544639"
+      ],
+      "foodscene/sharedsounds/drawer_close.mp3": [
+        23030,
+        "93ebf5711e59f33e3c326055964a858eb4098c9b04039241ad9a0daebb054f6e"
+      ],
+      "foodscene/sharedsounds/drawer_open.mp3": [
+        52705,
+        "ca7fd3f6cfbb5ccbfbb09778c5d95090316fb263f5fd872af2a857d92b5585c5"
+      ],
+      "foodscene/sharedsounds/fryingpan.mp3": [
+        69424,
+        "44b1e987e7d2cc4262788be625f5a8c03eff2bd6a44357a70f051397a1ae8b68"
+      ],
+      "foodscene/sharedsounds/open.mp3": [
+        38077,
+        "e5c9c975b87fd22f6859697f0d535b755bfde8334cf56b4a8d615fe8adb9fd3b"
+      ],
+      "foodscene/sharedsounds/pan_down.mp3": [
+        57721,
+        "e5dc42939463e266cfbc43c71e8186351e53304b5cbc962230c9adcd2ce436c7"
+      ],
+      "foodscene/sharedsounds/pour.mp3": [
+        57721,
+        "4a97e91f4fc6ac8105a00c213f24be993efb72834325283fc3b6ed4c11dad9ca"
+      ],
+      "foodscene/sharedsounds/push_cart.mp3": [
+        81720,
+        "2c8c308c971821a70d72d6b48c217a13cf731d6bc72ad6ce082d1b8e25cc3d37"
+      ]
+    }
+  },
+  {
+    "Id": "dizi_sangi",
+    "Name": "دیزی سنگی",
+    "ScriptPath": "foodscene/dizi_sangi/DiziSangi.gd",
+    "category": "غذای اصلی",
+    "version": 2,
+    "RequiredPay": "professional",
+    "needToUpdate": false,
+    "assets": {
+      "materials": [
+        "BlackPepper",
+        "Bread",
+        "BrothBowl",
+        "Chickpeas",
+        "DiziPot",
+        "Doogh",
+        "LambShoulder",
+        "MashPlate",
+        "Masher",
+        "Onion",
+        "PickleDish",
+        "Potato",
+        "Salt",
+        "ServingTray",
+        "SirTorshi",
+        "TomatoPaste",
+        "Turmeric",
+        "WhiteBeans",
+        "Yogurt"
+      ],
+      "tools": [
+        "BreadPeel",
+        "BrothBowl",
+        "CuttingBoard",
+        "DiziPot",
+        "FoilRoll",
+        "Ladle",
+        "MashPlate",
+        "Masher",
+        "OnionPlate",
+        "PickleDish",
+        "PizzaPeel",
+        "ServingTray",
+        "TableKnife",
+        "WasteBowl"
+      ],
+      "models": [
+        "foodmodels/BreadPeel.glb",
+        "foodmodels/Materials/BlackPepper.glb",
+        "foodmodels/Materials/Bread.glb",
+        "foodmodels/Materials/Cinnamon.glb",
+        "foodmodels/Materials/LambShoulder.glb",
+        "foodmodels/Materials/Onion.glb",
+        "foodmodels/Materials/Potato.glb",
+        "foodmodels/Materials/Sabzi.glb",
+        "foodmodels/Materials/Salt.glb",
+        "foodmodels/Materials/SheepHead.glb",
+        "foodmodels/Materials/SheepPack.glb",
+        "foodmodels/Materials/TomatoPaste.glb",
+        "foodmodels/Materials/Trotter.glb",
+        "foodmodels/Materials/Turmeric.glb",
+        "foodmodels/PizzaPeel.glb",
+        "foodmodels/Prepared/BoiledSpaghetti.glb",
+        "foodmodels/Prepared/BraisedFoot.glb",
+        "foodmodels/Prepared/BraisedHead.glb",
+        "foodmodels/Prepared/Cheek.glb",
+        "foodmodels/Prepared/Eyeball.glb",
+        "foodmodels/Prepared/Film.glb",
+        "foodmodels/Prepared/HeadBones.glb",
+        "foodmodels/Prepared/LambBrain.glb",
+        "foodmodels/Prepared/LambTongue.glb",
+        "foodmodels/Prepared/Makaroni.glb",
+        "foodmodels/Prepared/MeatSauce.glb",
+        "foodmodels/Prepared/OnionWedge.glb",
+        "foodmodels/Prepared/OrbitalMeat.glb",
+        "foodmodels/Tools/BrothBowl.glb",
+        "foodmodels/Tools/CarvingTray.glb",
+        "foodmodels/Tools/CinnamonCap.glb",
+        "foodmodels/Tools/CinnamonJar.glb",
+        "foodmodels/Tools/CuttingBoard.glb",
+        "foodmodels/Tools/Ladle.glb",
+        "foodmodels/Tools/OnionPlate.glb",
+        "foodmodels/Tools/PressureLid.glb",
+        "foodmodels/Tools/ServingTray.glb",
+        "foodmodels/Tools/TableKnife.glb"
+      ],
+      "files": [
+        "foodmodels/BreadPeel.glb",
+        "foodmodels/Materials/BlackPepper.glb",
+        "foodmodels/Materials/Bread.glb",
+        "foodmodels/Materials/Cinnamon.glb",
+        "foodmodels/Materials/LambShoulder.glb",
+        "foodmodels/Materials/Onion.glb",
+        "foodmodels/Materials/Potato.glb",
+        "foodmodels/Materials/Sabzi.glb",
+        "foodmodels/Materials/Salt.glb",
+        "foodmodels/Materials/SheepHead.glb",
+        "foodmodels/Materials/SheepPack.glb",
+        "foodmodels/Materials/TomatoPaste.glb",
+        "foodmodels/Materials/Trotter.glb",
+        "foodmodels/Materials/Turmeric.glb",
+        "foodmodels/PizzaPeel.glb",
+        "foodmodels/Prepared/BoiledSpaghetti.glb",
+        "foodmodels/Prepared/BraisedFoot.glb",
+        "foodmodels/Prepared/BraisedHead.glb",
+        "foodmodels/Prepared/Cheek.glb",
+        "foodmodels/Prepared/Eyeball.glb",
+        "foodmodels/Prepared/Film.glb",
+        "foodmodels/Prepared/HeadBones.glb",
+        "foodmodels/Prepared/LambBrain.glb",
+        "foodmodels/Prepared/LambTongue.glb",
+        "foodmodels/Prepared/Makaroni.glb",
+        "foodmodels/Prepared/MeatSauce.glb",
+        "foodmodels/Prepared/OnionWedge.glb",
+        "foodmodels/Prepared/OrbitalMeat.glb",
+        "foodmodels/Tools/BrothBowl.glb",
+        "foodmodels/Tools/CarvingTray.glb",
+        "foodmodels/Tools/CinnamonCap.glb",
+        "foodmodels/Tools/CinnamonJar.glb",
+        "foodmodels/Tools/CuttingBoard.glb",
+        "foodmodels/Tools/Ladle.glb",
+        "foodmodels/Tools/OnionPlate.glb",
+        "foodmodels/Tools/PressureLid.glb",
+        "foodmodels/Tools/ServingTray.glb",
+        "foodmodels/Tools/TableKnife.glb",
+        "foodscene/abgoosht/Abgoosht.gd",
+        "foodscene/bake_bread/BreadStation.gd",
+        "foodscene/chocolate_cake/PastryProps.gd",
+        "foodscene/dizi_sangi/DiziSangi.gd",
+        "foodscene/dizi_sangi/dizi_sangi-plan.txt",
+        "foodscene/dizi_sangi/sound/Bread.mp3",
+        "foodscene/dizi_sangi/sound/BrothBowl.mp3",
+        "foodscene/dizi_sangi/sound/Chickpeas.mp3",
+        "foodscene/dizi_sangi/sound/CuttingBoard.mp3",
+        "foodscene/dizi_sangi/sound/DiziPot.mp3",
+        "foodscene/dizi_sangi/sound/FoilRoll.mp3",
+        "foodscene/dizi_sangi/sound/Ladle.mp3",
+        "foodscene/dizi_sangi/sound/LambShoulder.mp3",
+        "foodscene/dizi_sangi/sound/MashPlate.mp3",
+        "foodscene/dizi_sangi/sound/Masher.mp3",
+        "foodscene/dizi_sangi/sound/Onion.mp3",
+        "foodscene/dizi_sangi/sound/OnionPlate.mp3",
+        "foodscene/dizi_sangi/sound/PickleDish.mp3",
+        "foodscene/dizi_sangi/sound/Potato.mp3",
+        "foodscene/dizi_sangi/sound/ServingTray.mp3",
+        "foodscene/dizi_sangi/sound/SirTorshi.mp3",
+        "foodscene/dizi_sangi/sound/TableKnife.mp3",
+        "foodscene/dizi_sangi/sound/TomatoPaste.mp3",
+        "foodscene/dizi_sangi/sound/Turmeric.mp3",
+        "foodscene/dizi_sangi/sound/WasteBowl.mp3",
+        "foodscene/dizi_sangi/sound/Yogurt.mp3",
+        "foodscene/dizi_sangi/sound/bake.mp3",
+        "foodscene/dizi_sangi/sound/bring_cart.mp3",
+        "foodscene/dizi_sangi/sound/cut.wav",
+        "foodscene/dizi_sangi/sound/debone.mp3",
+        "foodscene/dizi_sangi/sound/deliver.mp3",
+        "foodscene/dizi_sangi/sound/deliver_table.mp3",
+        "foodscene/dizi_sangi/sound/drinks.mp3",
+        "foodscene/dizi_sangi/sound/fill.mp3",
+        "foodscene/dizi_sangi/sound/finished.mp3",
+        "foodscene/dizi_sangi/sound/garnish.mp3",
+        "foodscene/dizi_sangi/sound/ladle.wav",
+        "foodscene/dizi_sangi/sound/load.mp3",
+        "foodscene/dizi_sangi/sound/load_cart.mp3",
+        "foodscene/dizi_sangi/sound/mash.mp3",
+        "foodscene/dizi_sangi/sound/onions.mp3",
+        "foodscene/dizi_sangi/sound/order.mp3",
+        "foodscene/dizi_sangi/sound/paste.mp3",
+        "foodscene/dizi_sangi/sound/pickles.mp3",
+        "foodscene/dizi_sangi/sound/portion.mp3",
+        "foodscene/dizi_sangi/sound/push_cart.mp3",
+        "foodscene/dizi_sangi/sound/settings.mp3",
+        "foodscene/dizi_sangi/sound/simmer.wav",
+        "foodscene/dizi_sangi/sound/slice.mp3",
+        "foodscene/dizi_sangi/sound/soup.mp3",
+        "foodscene/dizi_sangi/sound/spice.mp3",
+        "foodscene/dizi_sangi/sound/stack_bread.mp3",
+        "foodscene/dizi_sangi/sound/unwrap.mp3",
+        "foodscene/dizi_sangi/sound/wash.mp3",
+        "foodscene/dizi_sangi/sound/welcome.mp3",
+        "foodscene/dizi_sangi/sound/wrap.mp3",
+        "foodscene/dizi_sangi/sound/yogurts.mp3",
+        "foodscene/joojeh_kabab/JoojehKabab.gd",
+        "foodscene/joojeh_kabab/KababProps.gd",
+        "foodscene/kalle_pache/Kalle.gd",
+        "foodscene/makaroni/Makaroni.gd",
+        "foodscene/shared/CounterFoodProps.gd",
+        "foodscene/shared/RecipeFlow.gd",
+        "foodscene/sharedsounds/BlackPepper_Cumin_Paprika_Salt_Turmeric.mp3",
+        "foodscene/sharedsounds/Colander_CuttingBoard_Plate_ServingTray.mp3",
+        "foodscene/sharedsounds/FryingPan_PotLid_StockPot.mp3",
+        "foodscene/sharedsounds/Oil_Spaghetti_TomatoPaste.mp3",
+        "foodscene/sharedsounds/Onion_Potato.mp3",
+        "foodscene/sharedsounds/Plate_ServingTray.mp3",
+        "foodscene/sharedsounds/bring_cart.mp3",
+        "foodscene/sharedsounds/close.mp3",
+        "foodscene/sharedsounds/deliver.mp3",
+        "foodscene/sharedsounds/drawer_close.mp3",
+        "foodscene/sharedsounds/drawer_open.mp3",
+        "foodscene/sharedsounds/fryingpan.mp3",
+        "foodscene/sharedsounds/open.mp3",
+        "foodscene/sharedsounds/pan_down.mp3",
+        "foodscene/sharedsounds/pour.mp3",
+        "foodscene/sharedsounds/push_cart.mp3"
+      ],
+      "kinds": [
+        "BlackPepper",
+        "Bread",
+        "BreadPeel",
+        "BrothBowl",
+        "Chickpeas",
+        "CuttingBoard",
+        "DiziPot",
+        "Doogh",
+        "FoilRoll",
+        "Ladle",
+        "LambShoulder",
+        "MashPlate",
+        "Masher",
+        "Onion",
+        "OnionPlate",
+        "PickleDish",
+        "PizzaPeel",
+        "Potato",
+        "Salt",
+        "ServingTray",
+        "SirTorshi",
+        "TableKnife",
+        "TomatoPaste",
+        "Turmeric",
+        "WasteBowl",
+        "WhiteBeans",
+        "Yogurt"
+      ],
+      "script": "foodscene/dizi_sangi/DiziSangi.gd",
+      "manifest": "foodscene/dizi_sangi/dizi_sangi-plan.txt",
+      "pay": "professional",
+      "packs": [
+        {
+          "hash": "81ab1cd72baab44e237025c3fe4f94e68e20110ebdba57a467451baaf6e4de62",
+          "bytes": 737244,
+          "indices": [
+            40,
+            96,
+            99,
+            100,
+            101,
+            102,
+            103,
+            104,
+            105,
+            106,
+            107,
+            108,
+            109,
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116
+          ]
+        },
+        {
+          "hash": "0db273f30eadac164a72ec782ad5c640dbda91aadc34a41a7b88aecc0e4e16b3",
+          "bytes": 2253688,
+          "indices": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            8,
+            11,
+            13,
+            14,
+            36,
+            37,
+            38,
+            39,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79,
+            80,
+            81,
+            82,
+            83,
+            84,
+            85,
+            86,
+            87,
+            88,
+            89,
+            90,
+            91,
+            92,
+            93,
+            94,
+            95
+          ]
+        },
+        {
+          "hash": "70ee1fce5e673c5e5d19570bcc8456ec04dd7b85658171ca0dfbe90f53828516",
+          "bytes": 542334,
+          "indices": [
+            15,
+            24,
+            25,
+            32,
+            98
+          ]
+        },
+        {
+          "hash": "1be3a5aa6e8b2f8638ea24a0a7566d1c84c957186cc319c2ab695d8e675657d6",
+          "bytes": 7855484,
+          "indices": [
+            3,
+            7,
+            9,
+            10,
+            12,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            33,
+            34,
+            35,
+            97
+          ]
+        }
+      ]
+    },
+    "checksums": {
+      "foodmodels/BreadPeel.glb": [
+        59668,
+        "70604d5e47666508479763dfdf1b78fcb21d25d90241277a8e614849f477811c"
+      ],
+      "foodmodels/Materials/BlackPepper.glb": [
+        39024,
+        "1b0e0c58fc83ae8fa33b44241ea84a401a96ee35d814a70ff8b353ba75628627"
+      ],
+      "foodmodels/Materials/Bread.glb": [
+        513628,
+        "df1f6d36045370bf00fcccc6f52920eb25a0ce3610c00ad1a80a2feef1602258"
+      ],
+      "foodmodels/Materials/Cinnamon.glb": [
+        17060,
+        "628842ae3b63d39236783cf5e901701206dcb1fbc185d9a82ebaa6cba814ceb4"
+      ],
+      "foodmodels/Materials/LambShoulder.glb": [
+        264160,
+        "5033c86dd40b65326277e6a7504a1c0359b55ff0087bc7d3896544a924ee9c9d"
+      ],
+      "foodmodels/Materials/Onion.glb": [
+        14004,
+        "7f7600cfd6588aaf237b3578768b3e1b9f87de6603494a426204cdeca064ad45"
+      ],
+      "foodmodels/Materials/Potato.glb": [
+        59036,
+        "be0f66d0ccdb255b6e386a98bbb4c50403ab01917adb535c96c3017223791fb5"
+      ],
+      "foodmodels/Materials/Sabzi.glb": [
+        1171608,
+        "0f83242fb80fddeb59b04fd48955a6b8e0114494c4f651001ec9d7ced86a344c"
+      ],
+      "foodmodels/Materials/Salt.glb": [
+        33336,
+        "68b883ee1b43975cd33d52859f4eaa873ea7d16c438c73c6bfc516641156e329"
+      ],
+      "foodmodels/Materials/SheepHead.glb": [
+        2032648,
+        "a1a581c732d68fcdbe18e84c13f153ee35beb1679d0f4186e858c634d59f85d4"
+      ],
+      "foodmodels/Materials/SheepPack.glb": [
+        38704,
+        "52e786b433789af00f01475b0f2f46a925e3ecf7dd5335d56118abc97e218551"
+      ],
+      "foodmodels/Materials/TomatoPaste.glb": [
+        32248,
+        "93e13778528cbad5bdcf471fc929cfd23b481c8a172f9bd5b3360fb627a1928d"
+      ],
+      "foodmodels/Materials/Trotter.glb": [
+        502264,
+        "04101bee19f99cd9b13008d528a0344908b878797ee080f6bf47de236b198801"
+      ],
+      "foodmodels/Materials/Turmeric.glb": [
+        38976,
+        "93c235688015b55a366a4d1bd88cde529f5e46e9eda8e42e810254c2831bac1e"
+      ],
+      "foodmodels/PizzaPeel.glb": [
+        72860,
+        "71d7cff0db8a5783a0469435490fa79935ad751a182179e1837074514439c36c"
+      ],
+      "foodmodels/Prepared/BoiledSpaghetti.glb": [
+        501132,
+        "5aab04ee8f7ea23825534c1bdc61c238d6f4361fb4c750d35c96d581538c5d9f"
+      ],
+      "foodmodels/Prepared/BraisedFoot.glb": [
+        502268,
+        "cec24cea590a3d13e8e48e5ea39722e8d409f5b48eeb70860965383270658ad2"
+      ],
+      "foodmodels/Prepared/BraisedHead.glb": [
+        2032656,
+        "ddd7cfb864c6aedeababe2b9be8a9bac3a7dfa521fef278c9d6b3641befb3921"
+      ],
+      "foodmodels/Prepared/Cheek.glb": [
+        1121536,
+        "4ff71a21ca9607fbe923d3d961b0baadc3e60d3dcb96dff74f67f7622ae63b00"
+      ],
+      "foodmodels/Prepared/Eyeball.glb": [
+        33572,
+        "557a2907e18ce8cb4513c7fd161dca7fea69a0cecbd3545e34f730065c380e6a"
+      ],
+      "foodmodels/Prepared/Film.glb": [
+        38460,
+        "ff9da177a597e7cd251054a1755adbfde2f73df8a11bd1029e411f8904569d35"
+      ],
+      "foodmodels/Prepared/HeadBones.glb": [
+        1522784,
+        "4825b4fe2b41563357fdab3f017314b5e90cd3fde870b0d46792d93139348bb3"
+      ],
+      "foodmodels/Prepared/LambBrain.glb": [
+        1241040,
+        "009768b6f6706dd249e6fba8b238b476b8ef41362e2c161f884ec39a1b135a9a"
+      ],
+      "foodmodels/Prepared/LambTongue.glb": [
+        502600,
+        "4035c11149ece3508f485215373f082f9e136d5fe153973d21b6213736297026"
+      ],
+      "foodmodels/Prepared/Makaroni.glb": [
+        658328,
+        "f6229d3b90a95eb805be11214d520715b26fb187265b192c3383bc67e865af5e"
+      ],
+      "foodmodels/Prepared/MeatSauce.glb": [
+        1050316,
+        "e5f41ad2b43b7e14324ef7dc27ab228eff14ca47522339aade808fa088e15679"
+      ],
+      "foodmodels/Prepared/OnionWedge.glb": [
+        45976,
+        "2f6f195d186b3c7761302148dcd473da443e04f15e88c1303ad610127ee1d1aa"
+      ],
+      "foodmodels/Prepared/OrbitalMeat.glb": [
+        403044,
+        "1ef1f213f504acd12215ec06b019b9aebd8da156d5a9b3aa9396ef58d1bd4aef"
+      ],
+      "foodmodels/Tools/BrothBowl.glb": [
+        537612,
+        "5751a8437ae7f421a0b28280e49645ef22b6654b53cadaa987af296f869619ac"
+      ],
+      "foodmodels/Tools/CarvingTray.glb": [
+        54684,
+        "393216c957ba6f044074f38c7cd42be5720296e83cfd21201651d3b5fde4d440"
+      ],
+      "foodmodels/Tools/CinnamonCap.glb": [
+        46860,
+        "35bb4a69321547b59406f362145bea56be1bcd696bd5118333712254a93ce6ce"
+      ],
+      "foodmodels/Tools/CinnamonJar.glb": [
+        160128,
+        "44b1071a8d33c0a768be602787304a08f5d981af1f3d1cd5341671c79f24340a"
+      ],
+      "foodmodels/Tools/CuttingBoard.glb": [
+        1796,
+        "f93aae043bc768a978c626ecab586e54551fddcadde64f9eb09b0c67690ac48a"
+      ],
+      "foodmodels/Tools/Ladle.glb": [
+        31624,
+        "61b572d60335a85fc575fac2115c86e054527c5318228d64d2ec9643e09729ec"
+      ],
+      "foodmodels/Tools/OnionPlate.glb": [
+        80352,
+        "e97d8276d4950173d8e62df4a84f976ece4fba5a079502a52eb23f754fd63565"
+      ],
+      "foodmodels/Tools/PressureLid.glb": [
+        102276,
+        "fc42b9ecae50d20da57825290d2512909c869eeb47784095cdb911269d46d772"
+      ],
+      "foodmodels/Tools/ServingTray.glb": [
+        370748,
+        "cf74457ca944b9aee1bf70ebadf20ca7285c5fec387e3d3895e46df7c06e4676"
+      ],
+      "foodmodels/Tools/TableKnife.glb": [
+        3864,
+        "85e355d57a858203042eebc2a7fa5a4d3775f5f2fd2b6e131784810417116844"
+      ],
+      "foodscene/abgoosht/Abgoosht.gd": [
+        18118,
+        "6fccd5a2f460af472b2f836c6b92e431efe86bb53f47dc8f74e04e089f487e20",
+        "004ffd25d5c029daa1b09ec644c545551cf25f32cbfe4501ccd9253f256579e8"
+      ],
+      "foodscene/bake_bread/BreadStation.gd": [
+        1707,
+        "90c9020e2fc1e71dbbe603864b4360f386012f5762aec0658f23d23a1fffc307",
+        "aaa7176a46d43eb826e4100014356be677dcd1a06552288019d91475247bd8fd"
+      ],
+      "foodscene/chocolate_cake/PastryProps.gd": [
+        3135,
+        "870262d84f2ff8be0e0f3e2df940cec22907256f8fa03a2a983c1b1c430de7ef",
+        "fb953781b9bdab8f44b5041a8ac376028a76dd2c92e17add05304faa58927b6e"
+      ],
+      "foodscene/dizi_sangi/DiziSangi.gd": [
+        22486,
+        "eb7f5320f6840b032f6f752b41cf91e0782e1c3e2bb2403e29a9af3f7aeb638b",
+        "bd108202d2da454f1267aa869b5f4ba667a4f16ed75495756c2a4a52a68385eb"
+      ],
+      "foodscene/dizi_sangi/dizi_sangi-plan.txt": [
+        28372,
+        "69d1221705fe6e37e2ab78db954d52565c480d24a87d7f36aa8e3a6d41a12c03",
+        "1016143e1b3d31e3a20973fa382de8b061428c9b0ee4c2471e4868e4c76d70de"
+      ],
+      "foodscene/dizi_sangi/sound/Bread.mp3": [
+        14544,
+        "2dbb48483393c5ad55d49fe15c38bf6d6f073f96b7da7b1d2e3f83b748779f23"
+      ],
+      "foodscene/dizi_sangi/sound/BrothBowl.mp3": [
+        20448,
+        "e0de25f62bcbaea5f5d57f8a79cfdf95f43bee6bcb741e878834b90528d5d78f"
+      ],
+      "foodscene/dizi_sangi/sound/Chickpeas.mp3": [
+        23760,
+        "3ba155fd60107165f5c77fa1eb4fcaefb78479c78dae44c478f1ff943022cae9"
+      ],
+      "foodscene/dizi_sangi/sound/CuttingBoard.mp3": [
+        13392,
+        "e0bacfffa8b18f32781e901d25e404a506e1b019a31960b1daf31486a94e413f"
+      ],
+      "foodscene/dizi_sangi/sound/DiziPot.mp3": [
+        26064,
+        "0e87773c1e1b8240d7e123539e25b10c179eb654de56fb1b516061b2b86ec9d7"
+      ],
+      "foodscene/dizi_sangi/sound/FoilRoll.mp3": [
+        17856,
+        "ac2e83306e114e2de473ced60cc9eddf693dfe2c164f664e5d604ad4153f3161"
+      ],
+      "foodscene/dizi_sangi/sound/Ladle.mp3": [
+        22176,
+        "7186a8f556f91e0d756656190c44c12a0aeb58eac74d7c0d40073a8d4fa7d953"
+      ],
+      "foodscene/dizi_sangi/sound/LambShoulder.mp3": [
+        19584,
+        "9b373a8c54183f04a897142a777045e8ea45a47348df20309187345bf0d5d555"
+      ],
+      "foodscene/dizi_sangi/sound/MashPlate.mp3": [
+        21600,
+        "1d6e3fe2f7bbcc3e060dc1e77cf43f7428a0e4cc58708de9fe70e7babd9e932d"
+      ],
+      "foodscene/dizi_sangi/sound/Masher.mp3": [
+        14832,
+        "5709cdce53779223f0ea7d7efb108c7d657100a17e4166c912ea473e2aa5f165"
+      ],
+      "foodscene/dizi_sangi/sound/Onion.mp3": [
+        31392,
+        "af40a18a46e34f7f959b93faff726a40abb12b2b6b3231e0500eceb6fe5489c1"
+      ],
+      "foodscene/dizi_sangi/sound/OnionPlate.mp3": [
+        21456,
+        "c905c4caeed32908adc65bfa04635b131967afd09217db90c0adbfb3822b60ed"
+      ],
+      "foodscene/dizi_sangi/sound/PickleDish.mp3": [
+        20304,
+        "145ae1dd045bcf5118c3e2f1de25629acf754b861947a8e8fc2210d8ef7a6cc7"
+      ],
+      "foodscene/dizi_sangi/sound/Potato.mp3": [
+        14400,
+        "eae9ee98318e07db6c062ab0e979c29e5bb34f026bb0cc10feb977fcffda5809"
+      ],
+      "foodscene/dizi_sangi/sound/ServingTray.mp3": [
+        13248,
+        "e36980aafef5519344ed4db66b98ee106752f57d2ed12ee0055aaf04e772ada1"
+      ],
+      "foodscene/dizi_sangi/sound/SirTorshi.mp3": [
+        15408,
+        "36352cbb0369c74aea9d93ce6e1859973e8b63726dcdfa224c2a1b3c3471a143"
+      ],
+      "foodscene/dizi_sangi/sound/TableKnife.mp3": [
+        14256,
+        "4082de4a969dd55da72301b21e52cf9335c4774ff94426db9d4a6c69a12864a9"
+      ],
+      "foodscene/dizi_sangi/sound/TomatoPaste.mp3": [
+        16992,
+        "2ae865c836d45ee7a124463cf156855a027af59b0c2e36c76a69ac130dfd7040"
+      ],
+      "foodscene/dizi_sangi/sound/Turmeric.mp3": [
+        19872,
+        "9d3a1efdbcbbed26ea95e38f172803e1715279c1b81f5fe6ca8beb3d3587352c"
+      ],
+      "foodscene/dizi_sangi/sound/WasteBowl.mp3": [
+        14544,
+        "064ab63498c5be274c82408f87dc37fa3c0418a72bf4885409b866ff997469e5"
+      ],
+      "foodscene/dizi_sangi/sound/Yogurt.mp3": [
+        28944,
+        "a1cf3945a1f76d4013e36375635291a0df06a8d6c3466b47724dd6c06767194a"
+      ],
+      "foodscene/dizi_sangi/sound/bake.mp3": [
+        38016,
+        "1f44f497ad8c4e03bf160c639bd8ac09bd1f33115aaae1e76a6eed28ef78d0a7"
+      ],
+      "foodscene/dizi_sangi/sound/bring_cart.mp3": [
+        16992,
+        "21ec36fb2f8ace19f954029e8670291569b3f0414730cef67ccc93cd62998158"
+      ],
+      "foodscene/dizi_sangi/sound/cut.wav": [
+        21804,
+        "0146e98dacb679e7e1fba6e8db5e44564271d4b97b39e7d1d797b8cbbd33097b"
+      ],
+      "foodscene/dizi_sangi/sound/debone.mp3": [
+        32256,
+        "a0515da3d0ffceec2cd887d7fa13e56b1beb2f6bd0c000b1a564f91349b910e5"
+      ],
+      "foodscene/dizi_sangi/sound/deliver.mp3": [
+        13248,
+        "45b6366d42504b7f28d2841211820a1237566a94bd01d4dbf35497816cfed060"
+      ],
+      "foodscene/dizi_sangi/sound/deliver_table.mp3": [
+        27360,
+        "a5c6481c5b2d5e548796ccd21fe3804a7e28bf00f0e07f14e45bdd10f2f3156f"
+      ],
+      "foodscene/dizi_sangi/sound/drinks.mp3": [
+        14256,
+        "5380b8ec42512351959f6f1c22ba2eac07833b4577b22f0b760fad1113408ed4"
+      ],
+      "foodscene/dizi_sangi/sound/fill.mp3": [
+        22032,
+        "e9072af371d7b0331e53e74f12c9fe718470003b2426745163cae2c997e2f62a"
+      ],
+      "foodscene/dizi_sangi/sound/finished.mp3": [
+        28800,
+        "96bdb93d0788d17ee65bc188283e464c0646e66c9a94826324224c6404208b03"
+      ],
+      "foodscene/dizi_sangi/sound/garnish.mp3": [
+        39456,
+        "b6da4455f279a46612705e17d1d2c6e3cb880dc76ff8320313a110310c04e34a"
+      ],
+      "foodscene/dizi_sangi/sound/ladle.wav": [
+        80044,
+        "297ce129c1a91600dd174de0da8d9d24d65cb814259899636a64112ad5745517"
+      ],
+      "foodscene/dizi_sangi/sound/load.mp3": [
+        33552,
+        "304e390419bb5d1e7e8ee40190fd3a3120080ca856e07c5656bdd83f449b525e"
+      ],
+      "foodscene/dizi_sangi/sound/load_cart.mp3": [
+        18864,
+        "15109d9b48abb1c84c486ee4d1aa4a907d25553cf7cd49a1633a1f39913e7f6f"
+      ],
+      "foodscene/dizi_sangi/sound/mash.mp3": [
+        26784,
+        "ede2fb1c191acf0a94996abec5af9045ff42743bf4d19591345862993a4494bd"
+      ],
+      "foodscene/dizi_sangi/sound/onions.mp3": [
+        23472,
+        "60045531976d85e186ff1498c0186bcbe90bbe5133ec42774d3209a64aed2b21"
+      ],
+      "foodscene/dizi_sangi/sound/order.mp3": [
+        29664,
+        "88ccaabc233ee89d6121178d32a10e16cec8c97185d9dea8c3836d5034aea7a6"
+      ],
+      "foodscene/dizi_sangi/sound/paste.mp3": [
+        21456,
+        "b23b8f2d39e2efaeb077655949f213cbc969385d98fc359ec4c6674b67c38c9b"
+      ],
+      "foodscene/dizi_sangi/sound/pickles.mp3": [
+        21312,
+        "6f708bd669767d104b772627deb88d598a2b37051b93ae06d9365e2595365537"
+      ],
+      "foodscene/dizi_sangi/sound/portion.mp3": [
+        21168,
+        "1fe25f4e92646de7e087e080bba8a9cfd6d7d9458e4ee917794b5c93a331efe5"
+      ],
+      "foodscene/dizi_sangi/sound/push_cart.mp3": [
+        17280,
+        "ddb2c0cc2d89f50d5ec888071c23c69bcb057c227bb8cfd2fefe83039ab4949c"
+      ],
+      "foodscene/dizi_sangi/sound/settings.mp3": [
+        33552,
+        "96bd997cdebeb35f134519bc97cf61a13da6c58be6b7ccd7669b019f6a3f6829"
+      ],
+      "foodscene/dizi_sangi/sound/simmer.wav": [
+        211244,
+        "43dd1289dea5630034d610efcb876dda81fb48d373d683ca510db778928c988a"
+      ],
+      "foodscene/dizi_sangi/sound/slice.mp3": [
+        28656,
+        "62debedbf1e39f62660b2885954d11519524ad2cbda50198c46f2e84817deb5d"
+      ],
+      "foodscene/dizi_sangi/sound/soup.mp3": [
+        29520,
+        "b48e9443a058f81066d4b415e6b51c3abcc50043333ea3731122633cfcd658fc"
+      ],
+      "foodscene/dizi_sangi/sound/spice.mp3": [
+        21168,
+        "7f8902fe3bb7cc2e644ea87b6a52c1f75e498388b9ed4c9e3c88ef7cf78b257c"
+      ],
+      "foodscene/dizi_sangi/sound/stack_bread.mp3": [
+        21312,
+        "b320a11a04a2200cecfa2cf7d60eeaae6546bcf46a77faa9431065fb632cf260"
+      ],
+      "foodscene/dizi_sangi/sound/unwrap.mp3": [
+        21744,
+        "f4b50e20d1e43bcc048d963ca6eeadcc866c7a50f190744389bcb2d414b769aa"
+      ],
+      "foodscene/dizi_sangi/sound/wash.mp3": [
+        28800,
+        "4640895334398c219ebc6707c6b79a1b22c73330d6ceab76efc31678f8be0d77"
+      ],
+      "foodscene/dizi_sangi/sound/welcome.mp3": [
+        38736,
+        "a2be5749ac960c62239d7358363b33e9fdccbcc029420f6066adcfe583437b23"
+      ],
+      "foodscene/dizi_sangi/sound/wrap.mp3": [
+        29376,
+        "ba40742f233d86e52ab7401237c51e4615e14f68a09cc38dba7906012efe189f"
+      ],
+      "foodscene/dizi_sangi/sound/yogurts.mp3": [
+        16272,
+        "6ad539565773b20b0a25d7c7e77e1a13a98791952f4e84d35b77942d66ffbfb4"
+      ],
+      "foodscene/joojeh_kabab/JoojehKabab.gd": [
+        20292,
+        "09a3d7f34bf5e6cd911808c9f7ece32f4f0310aa8a8180e442c8bf084d5adf2a",
+        "d9fa731e2d93b8f0de7e54edaf17b5c084b389d1689abc6c2ea7669171d38237"
+      ],
+      "foodscene/joojeh_kabab/KababProps.gd": [
+        6272,
+        "8a227cac0e1630c98d0072c835f4a729ff3ae1c0371051c2252939ebdff25198",
+        "2361055c9b3ab140540a846d275018c66a5ac95f7c8763fe85dfc1b4e124b3de"
+      ],
+      "foodscene/kalle_pache/Kalle.gd": [
+        24821,
+        "28b2d75d95951b86f19a1126ccbc09641a32a7a7b69850c3707e4e25ef6f5c5b",
+        "cc00731ed799379d359df26a516550f2e196050ba78f083f20f930d104dd6c79"
       ],
       "foodscene/makaroni/Makaroni.gd": [
         12885,
