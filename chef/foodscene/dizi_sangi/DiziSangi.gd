@@ -2,15 +2,17 @@ extends "user://foodscene/abgoosht/Abgoosht.gd"
 
 const BREAD_STATION_SCRIPT := "user://foodscene/bake_bread/BreadStation.gd"
 const POT_COUNT := 4
-const POT_HEIGHT_SCALE := 1.8
-const POT_DIAMETER_SCALE := 1.12
+const POT_HEIGHT_SCALE := 1.05
+const POT_DIAMETER_SCALE := 1.0
+const WATER_LEVEL := .108
+const POTATO_CENTER := Vector3(.024,.077,0)
+const MEAT_BASE := Vector3(-.028,.039,0)
 const POT_RIM_HEIGHT := .13*POT_HEIGHT_SCALE
 const PEEL_CAMERA_OFFSET := Vector3(.72,1.,-1.25)
 const PEEL_CAMERA_FOV := 76.
 const DIZI_LABELS := {
 	"DiziPot":"چهار دیزی سنگی دردار",
 	"FoilRoll":"رول فویل آلومینیومی",
-	"WasteBowl":"ظرف دورریز",
 	"Masher":"چهار گوشت‌کوب"
 }
 const OVEN_SLOTS := [
@@ -56,21 +58,42 @@ var tracked_peel_grip := Vector3.ZERO
 func start(food: Dictionary, chef: Camera3D, stockroom: Inventory) -> void:
 	var kitchen: Node3D = get_parent().get_node("PrepareKitchen")
 	var room: Dictionary = kitchen.food_storage
-	room.dizi_pots = kitchen.place("Cabinet",Vector3(13.39,0,-7.42),0)
+	# Older kitchens also have this cabinet beside the sink.
+	if not room.has("dizi_pots"):
+		for fixture in kitchen.get_children():
+			if fixture is Node3D and fixture.position.is_equal_approx(Vector3(23.42,0,3.005)):
+				room.dizi_pots = fixture
+				break
 	room.dizi_pots.name = "DiziStorageCabinet"
 	stock_dizi_gear(room,stockroom)
 	super.start(food,chef,stockroom)
 
-func stock_dizi_gear(room: Dictionary, stockroom: Inventory) -> void:
+# Resolve the doors before RecipeFlow groups pickups by opener.
+func stock_kitchen(room: Dictionary, stockroom: Inventory) -> void:
+	super.stock_kitchen(room,stockroom)
+	# The inherited single masher layout runs into the stack of plates.
+	var index := 0
 	var cabinet: Node3D = room.dizi_pots
 	var shelf := cabinet.find_child("BasecabinetShelfSocket1",true,false) as Node3D
+	for unit in stockroom.items.values():
+		if unit.kind == "Masher":
+			unit.node.reparent(shelf,false)
+			unit.node.position = Vector3(-.33+.12*index,0,.12)
+			unit.holder = shelf
+			unit.opener = cabinet.find_child("BasecabinetLeftHinge",true,false)
+			unit.second_door = cabinet.find_child("BasecabinetRightHinge",true,false)
+			index += 1
+
+func stock_dizi_gear(room: Dictionary, stockroom: Inventory) -> void:
+	var cabinet: Node3D = room.dizi_pots
+	var shelf := cabinet.find_child("BasecabinetShelfSocket2",true,false) as Node3D
 	var left_door := cabinet.find_child("BasecabinetLeftHinge",true,false) as Node3D
 	var right_door := cabinet.find_child("BasecabinetRightHinge",true,false) as Node3D
 	for i in POT_COUNT:
 		var pot := Node3D.new()
 		pot.name = "DiziPot%d" % i
 		shelf.add_child(pot)
-		pot.position = Vector3(-.315+.21*i,.025,.16)
+		pot.position = Vector3(-.315+.21*i,-.004,.12)
 		sculpt_dizi_pot(pot)
 		var unit := stockroom.register("DiziPot",pot,shelf,"کابینت اختصاصی دیزی سنگی",left_door)
 		unit.second_door = right_door
@@ -90,27 +113,15 @@ func stock_dizi_gear(room: Dictionary, stockroom: Inventory) -> void:
 	roll_unit.second_door = right_door
 	stockroom.label(roll,"فویل",.19)
 
-	shelf = cabinet.find_child("BasecabinetShelfSocket2",true,false) as Node3D
-	left_door = cabinet.find_child("BasecabinetLeftHinge",true,false) as Node3D
-	right_door = cabinet.find_child("BasecabinetRightHinge",true,false) as Node3D
-	var waste := Node3D.new()
-	waste.name = "WasteBowl"
-	shelf.add_child(waste)
-	waste.position = Vector3(.18,.015,.12)
-	Props.vessel(waste,[Vector2(.055,.004),Vector2(.071,.014),Vector2(.078,.039),Vector2(.071,.045),Vector2(.063,.018),Vector2(.052,.008)],Props.finish(Color("#eee4d1"),.08))
-	var waste_unit := stockroom.register("WasteBowl",waste,shelf,"کابینت ظروف",left_door)
-	waste_unit.second_door = right_door
-	stockroom.label(waste,"دورریز",.07)
-
 func sculpt_dizi_pot(pot: Node3D) -> void:
-	var clay := Props.finish(Color("#a75f3c"),.03,Vector2(3,2))
-	clay.roughness = .43
-	var dark_clay := Props.finish(Color("#57382d"),.02)
+	var clay := Props.finish(Color("#095541"),.03,Vector2(3,2))
+	clay.roughness = .29
+	var dark_clay := Props.finish(Color("#073629"),.02)
 	var profile := [Vector2(.055,.004),Vector2(.071,.014),Vector2(.083,.043),Vector2(.083,.112),Vector2(.073,.13),Vector2(.062,.13),Vector2(.061,.04),Vector2(.05,.025)]
 	for i in profile.size():
 		profile[i] = Vector2(profile[i].x*POT_DIAMETER_SCALE,profile[i].y*POT_HEIGHT_SCALE)
 	Props.vessel(pot,profile,clay)
-	Props.ring(pot,.061*POT_DIAMETER_SCALE,.061*POT_DIAMETER_SCALE,.042*POT_HEIGHT_SCALE,.004*POT_HEIGHT_SCALE,dark_clay)
+	Props.ring(pot,.061*POT_DIAMETER_SCALE,.061*POT_DIAMETER_SCALE,.023*POT_HEIGHT_SCALE,.004*POT_HEIGHT_SCALE,dark_clay)
 	for side in [-1,1]:
 		var handle := TorusMesh.new()
 		handle.inner_radius = .012
@@ -176,14 +187,40 @@ func staging_slot(slot: int) -> Vector3:
 				dizi_pot_staging_positions.append(position)
 			return position
 		"FoilRoll": return Vector3(19.52,.905,-.12)
-		"WasteBowl": return Vector3(19.34,.905,.68)
-		"Masher": return Vector3(19.3+.12*index,.905,.82)
+		"Masher": return Vector3(19.3+.12*index,.905,.49)
+		"OnionPlate": return Vector3(19.45,.905,-2.20)
 	return super.staging_slot(slot)
 
+func collect() -> void:
+	var spacing := {"DiziPot":.214,"Masher":.12,"BrothBowl":.17,"MashPlate":.177,"PickleDish":.114}
+	if not spacing.has(current.kind):
+		await super.collect()
+		return
+	if not game_audio.replaying: narrate(voice_for(current.kind))
+	var front: Vector3 = current.holder.global_basis.z.normalized()
+	var focus: Vector3 = current.holder.global_position + Vector3.UP*.09
+	await visit(focus+front*1.22+Vector3.UP*.12,focus,53.)
+	var doors := [current.opener]
+	if current.has("second_door"): doors.append(current.second_door)
+	game_audio.effect("open")
+	for door in doors:
+		await slide(door,"rotation:y",1.48 if str(door.name).contains("Right") else -1.48,.3)
+	for i in batch.size():
+		var unit: Dictionary = batch[i]
+		var obj: Node3D = unit.node
+		await slide(obj,"global_position",obj.global_position+Vector3.UP*.035,.12)
+		await slide(obj,"global_position",obj.global_position+front*.34,.28)
+		inventory.move(unit,camera,"دست آشپز")
+		var x := (1.5-i)*float(spacing[current.kind])
+		await slide(obj,"position",Vector3(x,-.20,-.72),.3)
+	game_audio.effect("close")
+	for door in doors: await slide(door,"rotation:y",0.,.3)
+	if narrator.playing: await narrator.finished
+
 func present_pickup(unit: Dictionary) -> void:
-	if unit.kind in ["DiziPot","FoilRoll","WasteBowl","Masher"]:
-		var focus: Vector3 = unit.node.global_position+Vector3.UP*.12
-		await visit(focus+unit.holder.global_basis.z.normalized()*.55+Vector3.UP*.18,focus,52.)
+	if unit.kind == "FoilRoll":
+		var focus: Vector3 = unit.node.global_position+Vector3.UP*.09
+		await visit(focus+unit.holder.global_basis.z.normalized()*.62+Vector3.UP*.04,focus,48.)
 	else:
 		await super.present_pickup(unit)
 
@@ -230,16 +267,17 @@ func fill_dizi_pots() -> void:
 		var pot: Node3D = units[i]
 		var lid: Node3D = pot.get_node("DiziLid")
 		pot_lids.append(lid)
-		await move_food(lid,self,Vector3(19.45,.913,-1.36+.13*i))
+		await move_food(lid,self,Vector3(19.18+.23*i,.905,-1.74))
 		var rest := pot.global_position
 		await slide(pot,"global_position",sink+Vector3((i%2-.5)*.13,-.13,.04*floori(i/2)),.24)
-		var water := surface_disc(pot,Vector3.UP*.035,.063,.004,Color("#88b8c5"))
+		var water := surface_disc(pot,Vector3.UP*.029,.060,.004,Color("#88b8c5"))
 		var material := water.mesh.material as StandardMaterial3D
 		material.transparency = BaseMaterial3D.TRANSPARENCY_ALPHA
 		material.albedo_color.a = .62
 		pot_waters.append(water)
 		await close_up(pot.global_position+Vector3.UP*.08)
 		await stream_between(pot.global_position+Vector3.UP*.25,pot.global_position+Vector3.UP*.01,Color("#b4dfeb"),.45,.008)
+		await slide(water,"position:y",.078,.2)
 		await slide(pot,"global_position",rest,.24)
 
 func wash_potatoes() -> void:
@@ -252,26 +290,56 @@ func wash_potatoes() -> void:
 		await close_up(sink)
 		await stream_between(sink+Vector3.UP*.22,sink+Vector3.UP*.025,Color("#b4dfeb"),.6,.008)
 		var pot: Node3D = pots()[i]
-		await move_food(potato,pot,Vector3(.025,.085,0),potato.scale*.65)
-		potato.rotation.z = PI/2
+		# Center the actual produce mesh. Its basket pivot sits below the bulb.
+		var body := potato.get_child(0) as MeshInstance3D
+		var bounds := body.transform * body.get_aabb()
+		var axis := bounds.size.max_axis_index()
+		var upright := Basis(Quaternion([Vector3.RIGHT,Vector3.UP,Vector3.BACK][axis],Vector3.UP))
+		var size := (Transform3D(upright,Vector3.ZERO) * bounds).size
+		body.transform = Transform3D(upright,-(upright * bounds.get_center())) * body.transform
+		potato.rotation = Vector3.ZERO
+		potato.scale = Vector3(.052,.09,.052)/size
+		await move_food(potato,self,pot.global_position+Vector3.UP*.21)
+		await move_food(potato,pot,POTATO_CENTER,potato.scale)
+		await slide(pot_waters[i],"position:y",.09,.15)
 		potatoes.append(potato)
 		pot_contents[i].append(potato)
-		await return_item("Potato")
 
 func divide_meat() -> void:
-	var units := pots()
-	await slice_shoulder(units[0])
-	pot_meat.append(cut_meat)
-	pot_contents[0].append(cut_meat)
-	for i in range(1,POT_COUNT):
-		var portion := cut_meat.duplicate() as Node3D
-		units[i].add_child(portion)
-		portion.position = Vector3(0,.063,0)
+	var board := prop("CuttingBoard")
+	var focus := board.global_position+Vector3.UP*.024
+	var shoulder := prop("LambShoulder")
+	var knife := prop("TableKnife")
+	await move_item("LambShoulder",focus,"تخته")
+	await move_item("TableKnife",focus+Vector3.UP*.16,"تخته")
+	await slide(knife,"global_rotation",Vector3(0,0,-PI/2),.24)
+	await close_up(focus)
+	# Three cuts divide one shoulder into four portions.
+	for cut in 3:
+		var contact := focus+Vector3.RIGHT*(cut-1)*.067-knife.global_basis*Vector3(knife.get_meta("cutting_edge"))
+		await slide(knife,"global_position",contact+Vector3.UP*.14,.22)
+		await slide(knife,"global_position",contact,.25)
+		sound("cut")
+		await slide(knife,"global_position",contact+Vector3.UP*.14,.18)
+	shoulder.hide()
+	for i in POT_COUNT:
+		var portion := Props.group(board,Vector3((i-1.5)*.067,.024,0))
+		oval(portion,Vector3(0,.026,0),Vector3(.028,.026,.043),glaze("b43b35"))
+		oval(portion,Vector3(.009,.044,.008),Vector3(.015,.011,.029),glaze("de7866"))
+		var bone := Props.group(portion,Vector3(-.008,.044,0))
+		oval(bone,Vector3.ZERO,Vector3(.007,.007,.048),glaze("f6dfba"))
+		bones.append(bone)
 		pot_meat.append(portion)
-		pot_contents[i].append(portion)
-		for child in portion.get_children():
-			if child is Node3D and not child is MeshInstance3D:
-				bones.append(child)
+	var separate := create_tween().set_parallel()
+	for i in POT_COUNT:
+		separate.tween_property(pot_meat[i],"position:x",(i-1.5)*.085,.45)
+	await separate.finished
+	await slide(knife,"global_rotation",Vector3.ZERO,.2)
+	await return_item("TableKnife")
+	for i in POT_COUNT:
+		var pot: Node3D = pots()[i]
+		await move_food(pot_meat[i],pot,MEAT_BASE,Vector3(.78,1,.9))
+		pot_contents[i].append(pot_meat[i])
 
 func load_dizi_ingredients() -> void:
 	for kind in ["Chickpeas","WhiteBeans"]:
@@ -298,38 +366,41 @@ func load_dizi_ingredients() -> void:
 				grain.global_position = mouth+Vector3(randf_range(-.012,.012),0,randf_range(-.012,.012))
 				grain.reparent(pot,true)
 				grain.show()
-				var position := Vector3.RIGHT.rotated(Vector3.UP,grain_index*2.4)*.057*sqrt((grain_index+.5)/30.)
-				position.y = .142+.008*(0 if kind=="Chickpeas" else 1)
+				var angle := TAU*(grain_index%15)/15. + (.2 if kind=="WhiteBeans" else 0.)
+				var radius := .019 if kind=="WhiteBeans" else .031
+				var position := Vector3(-.021+radius*cos(angle),.101+.012*floori(grain_index/15.),radius*sin(angle))
+				grain.scale *= .66
 				rain.tween_property(grain,"position",position,.3).set_delay(grain_index*.006)
 				pot_contents[pot_index].append(grain)
 			await rain.finished
+			await slide(pot_waters[pot_index],"position:y",WATER_LEVEL if kind=="WhiteBeans" else .099,.15)
 			await slide(jar,"rotation:z",0.,.28)
 		await return_item(kind)
 		await move_food(jar_lid,jar,Vector3.UP*.197)
 
 func add_onions(garnish: bool) -> void:
-	var units: Array = groups.get("Onion",[])
-	var onion_index := 2 if garnish else 0
-	var count := 1 if garnish else 2
-	for index in range(onion_index,onion_index+count):
-		var onion: Node3D = units[index].node
-		await close_up(onion.global_position+Vector3.UP*.07)
-		onion.hide()
-		for quarter in 4:
-			var target := (quarter+index)%POT_COUNT
-			var destination: Node3D = groups.OnionPlate[0].node if garnish else pots()[target]
-			var piece := oval(destination,Vector3.RIGHT.rotated(Vector3.UP,quarter*PI/2.)*.025+Vector3.UP*.025,Vector3(.022,.019,.017),glaze("e8d2a4",.56))
-			piece.rotation.y = quarter*PI/2.
-			onion_pieces.append(piece)
-			if not garnish: pot_contents[target].append(piece)
-		await return_item("Onion")
+	if garnish:
+		await quarter(2)
+	else:
+		await quarter(0)
+		await quarter(1)
+
+func add_onion(wedge: Node3D, index: int, i: int) -> void:
+	var pot: Node3D = pots()[i]
+	var target := Vector3(.014,.092,.032 if index else -.032)
+	await visit(pot.global_position+Vector3(-.18,.49,.21),pot.global_position+Vector3.UP*.09,42.)
+	wedge.scale *= .58
+	await move_food(wedge,pot,target+Vector3.UP*.12,Vector3.ZERO,false)
+	await slide(wedge,"position",target,.35)
+	onion_pieces.append(wedge)
+	pot_contents[i].append(wedge)
 
 func season_pots() -> void:
 	for kind in ["Turmeric","BlackPepper","Salt"]:
 		var shaker := prop(kind)
 		for i in POT_COUNT:
 			var pot: Node3D = pots()[i]
-			var landing := pot.global_position+Vector3.UP*.15
+			var landing := pot.global_position+Vector3.UP*WATER_LEVEL
 			await slide(shaker,"global_position",pot.global_position+Vector3(.13,POT_RIM_HEIGHT+.16,0),.16)
 			await slide(shaker,"rotation:z",2.,.2)
 			var mouth_target := pot.global_position+Vector3.UP*(POT_RIM_HEIGHT+.036)
@@ -343,7 +414,7 @@ func season_pots() -> void:
 			var tint := Color("#d59a32") if kind=="Turmeric" else (Color("#392f28") if kind=="BlackPepper" else Color("#e8dfc8"))
 			for grain in 6:
 				var at := Vector3.RIGHT.rotated(Vector3.UP,grain*2.4)*randf_range(.012,.05)
-				oval(pot,at+Vector3.UP*.16,Vector3(.003,.002,.003),Props.finish(tint))
+				pot_contents[i].append(oval(pot,at+Vector3.UP*WATER_LEVEL,Vector3(.003,.002,.003),Props.finish(tint)))
 			await slide(shaker,"rotation:z",0.,.16)
 		await return_item(kind)
 
@@ -473,29 +544,16 @@ func arrange_shared(unit: Dictionary, tray_index: int, position: Vector3) -> voi
 	await transfer(unit,tray.to_global(position),"سینی",tray)
 
 func set_dizi_table() -> void:
-	var prep := get_parent().get_node("PrepareKitchen")
-	var station: Node = prep.get("bakery")
-	var unloading_peel := station.get("unloading_peel") as Node3D
-	var destinations: Array[Node3D] = []
-	var positions: Array[Vector3] = []
 	for i in POT_COUNT:
-		var tray: Node3D = groups.ServingTray[i].node
-		destinations.append(tray)
-		positions.append(Vector3(-.16,.012,.055))
-	await move_pots_with_peel(unloading_peel,"Turning blade",destinations,positions,false)
+		await arrange_shared(groups.DiziPot[i],i,Vector3(-.14,.012,.05))
+		await arrange_shared(groups.Masher[i],i,Vector3(0,.012,0))
 	for i in POT_COUNT:
-		await arrange_shared(groups.BrothBowl[i],i,Vector3(.15,.012,-.075))
-		await arrange_shared(groups.MashPlate[i],i,Vector3(.15,.012,.075))
-		await arrange_shared(groups.Masher[i],i,Vector3(-.005,.012,0))
+		await arrange_shared(groups.BrothBowl[i],0,Vector3(.135,.012+.036*i,0))
+		await arrange_shared(groups.MashPlate[i],1,Vector3(.135,.012+.019*i,-.058))
 
 func garnish_table() -> void:
 	await add_onions(true)
-	var waste: Node3D = groups.WasteBowl[0].node
-	for i in foil_wraps.size():
-		var wrapper: Node3D = foil_wraps[i]
-		wrapper.scale = Vector3.ONE*.3
-		wrapper.show()
-		await move_food(wrapper,waste,Vector3(-.035+.023*(i%3),.045+.006*floori(i/3),.01))
+	await arrange_shared(groups.OnionPlate[0],3,Vector3(.136,.012,0))
 
 func serve_pickles() -> void:
 	await close_up(jar_cap.global_position)
@@ -505,51 +563,115 @@ func serve_pickles() -> void:
 	for i in POT_COUNT:
 		var dish: Node3D = groups.PickleDish[i].node
 		await move_food(garlic.pop_back(),dish,Vector3.UP*.037)
-		await arrange_shared(groups.PickleDish[i],i,Vector3(-.01,.012,-.11))
+		await arrange_shared(groups.PickleDish[i],i,Vector3(-.14,.012,-.096))
 
 func serve_bread() -> void:
 	for unit in groups.Bread:
 		for label in unit.node.find_children("*","Label3D",true,false):
 			label.hide()
-		unit.node.scale = Vector3(.69,1,.69)
+		unit.node.scale = Vector3(.47,1,.53)
+		await arrange_shared(unit,2,Vector3(.103,.012+.027*groups.Bread.find(unit),0))
+	await arrange_shared(groups.Ladle[0],2,Vector3(.196,.018,.102))
+	# The handle rises 117 mm over its 214 mm run in the imported model.
+	var spoon := prop("Ladle")
+	spoon.scale = Vector3.ONE*.82
+	await slide(spoon,"rotation:x",-atan2(.117,.214),.3)
 
 func serve_yogurts() -> void:
 	for i in POT_COUNT:
 		await arrange_shared(groups.Yogurt[i],i,Vector3(-.01,.012,.105))
 
 func place_drink(glass: Node3D, index: int) -> void:
-	var table: Node3D = service.tables[4]
-	await move_food(glass,table,Vector3(-.59,.77,-.15+.1*index))
+	# Leave each finished glass at the dispenser until all four are full.
+	await slide(glass,"position",Vector3(-.32+.086*index,0,.03),.36)
+
+func fill_doogh() -> void:
+	await super.fill_doogh()
+	var carrier := Props.group(self,station.global_position+Vector3(-.19,0,.03))
+	for glass in glasses: glass.reparent(carrier)
+	var landing := Vector3(19.53,.905,1.31)
+	await slide(carrier,"global_position",carrier.global_position+Vector3.UP*.2,.36)
+	var offset := Vector3(-.6,.72,.7)
+	await visit(carrier.global_position+offset,carrier.global_position,55.)
+	var carry := create_tween().set_parallel().set_trans(Tween.TRANS_SINE)
+	carry.tween_property(carrier,"global_position",landing+Vector3.UP*.2,2.1)
+	carry.tween_property(camera,"global_position",landing+Vector3.UP*.2+offset,2.1)
+	await carry.finished
+	await slide(carrier,"global_position",landing,.36)
+	for i in POT_COUNT:
+		await move_food(glasses[i],groups.ServingTray[i].node,Vector3(0,.012,-.105))
+	carrier.queue_free()
+
+const HERB_SHELF := 1.451
+
+func prepare_rack(cart: Node3D) -> void:
+	# Extend the uprights once, then keep the four original tray heights.
+	var levels := rack.duplicate()
+	rack = [HERB_SHELF,levels[0],levels[1],levels[3]]
+	super.prepare_rack(cart)
+	rack = levels
+	var shelf := cart.find_child("Walnut shelf_001",true,false) as MeshInstance3D
+	var extra := shelf.duplicate() as Node3D
+	shelf.get_parent().add_child(extra)
+	extra.global_position.y -= HERB_SHELF-rack[2]
+	inserted.append(extra)
+
+func trays(loading: bool) -> void:
+	await super.trays(loading)
+	if loading:
+		var cart: Node3D = service.cart
+		await transfer(picked.Sabzi,cart.to_global(Vector3.UP*HERB_SHELF),"طبقهٔ بالای چرخ",cart)
 
 func deliver_dizi_table() -> void:
 	await super.cook("deliver_table")
 	var table: Node3D = service.tables[4]
-	await transfer(groups.OnionPlate[0],table.to_global(Vector3(0,.77,0)),"وسط میز مهمان",table)
-	await transfer(groups.WasteBowl[0],table.to_global(Vector3(-.17,.77,0)),"وسط میز مهمان",table)
-	await transfer(groups.Ladle[0],table.to_global(Vector3(.17,.77,0)),"وسط میز مهمان",table)
-	for i in groups.Bread.size():
+	await transfer(groups.OnionPlate[0],table.to_global(Vector3(-.2,.77,0)),"وسط میز مهمان",table)
+	await transfer(groups.Ladle[0],table.to_global(Vector3(-.58,.77,.1)),"کنار سینی‌ها",table)
+	for i in POT_COUNT:
 		await move_food(groups.Bread[i].node,table,Vector3(.59,.77+.027*i,0))
+	# Unstack from the top after the trays have reached the table.
+	for i in range(3,-1,-1):
+		await arrange_shared(groups.BrothBowl[i],i,Vector3(.136,.012,-.078))
+		await arrange_shared(groups.MashPlate[i],i,Vector3(.136,.012,.078))
+	await table_view()
+
+func return_item(kind: String) -> void:
+	if kind != "Ladle":
+		await super.return_item(kind)
 
 func serve_broth() -> void:
+	var cart: Node3D = service.cart
 	for i in POT_COUNT:
-		var pot: Node3D = pots()[i]
 		var lid: Node3D = pot_lids[i]
-		await move_food(lid,self,lid.global_position+Vector3.UP*.08)
-		await ladle_broth(groups.BrothBowl[i].node,pot,pot_waters[i])
-	await arrange_shared(groups.Ladle[0],0,Vector3(-.15,.012,.09))
+		var rest := Vector3((i%2-.5)*.19,HERB_SHELF,(floori(i/2.)-.5)*.19)
+		await move_food(lid,cart,rest,Vector3.ONE)
+	var spoon := prop("Ladle")
+	await slide(spoon,"rotation:x",0.,.2)
+	spoon.scale = Vector3.ONE
+	for i in POT_COUNT:
+		await ladle_broth(groups.BrothBowl[i].node,pots()[i],pot_waters[i])
+	await move_item("Ladle",cart.to_global(Vector3(0,rack[0],.115)),"چرخ",cart)
+
+func table_view() -> void:
+	var table: Node3D = service.tables[4]
+	await visit(table.to_global(Vector3(0,2.24,.75)),table.to_global(Vector3.UP*.84),52.)
+
+func interaction_point() -> Vector3:
+	if steps[step].Action in ["soup","debone","mash","portion"]:
+		return service.tables[4].to_global(Vector3.UP*.74)
+	return super.interaction_point()
 
 func discard_bones() -> void:
-	var waste: Node3D = groups.WasteBowl[0].node
+	await table_view()
 	for i in bones.size():
 		var bone: Node3D = bones[i]
-		await close_up(bone.global_position)
-		await move_food(bone,waste,Vector3(-.035+.017*(i%5),.06+.008*floori(i/5),.015))
+		await slide(bone,"global_position",bone.global_position+Vector3.UP*.13,.26)
+		bone.hide()
 	for i in POT_COUNT:
 		var potato: Node3D = potatoes[i]
 		var pot: Node3D = pots()[i]
-		await visit(potato.global_position+Vector3(-.27,.36,.32),potato.global_position,48.)
 		potato.hide()
-		var peeled := oval(pot,Vector3(0,.058,0),Vector3(.042,.032,.036),glaze("f0d28a",.48))
+		var peeled := oval(pot,POTATO_CENTER,Vector3(.024,.042,.024),glaze("f0d28a",.48))
 		peeled.name = "PeeledPotato%d" % i
 		peeled_potatoes.append(peeled)
 		pot_contents[i].append(peeled)
@@ -559,9 +681,11 @@ func discard_bones() -> void:
 			strip.name = "PotatoPeel%d_%d" % [i,strip_index]
 			strip.rotation.y = angle
 			potato_peels.append(strip)
-			await move_food(strip,waste,Vector3(-.035+.018*(strip_index%5),.075+.008*floori(strip_index/5),.025))
+			await slide(strip,"position:y",.158,.18)
+			strip.hide()
 
 func mash_servings() -> void:
+	await table_view()
 	pot_mashes.clear()
 	for i in POT_COUNT:
 		var pot: Node3D = pots()[i]
@@ -572,17 +696,24 @@ func mash_servings() -> void:
 		pot.add_child(mash)
 		mash.position = Vector3.UP*.045
 		mash.scale = Vector3.ONE*.01
-		var brown := glaze("ae592c",.62,0,Vector2(3,3))
-		oval(mash,Vector3.UP*.012,Vector3(.047,.018,.047),brown)
-		for piece in 24:
-			var radius := .038*sqrt((piece+.5)/24.)
-			var at := Vector3.RIGHT.rotated(Vector3.UP,piece*2.4)*radius
-			at.y = .02-.008*radius/.038
-			oval(mash,at,Vector3(.008,.004,.007),brown if piece%4 else glaze("cc773f"))
+		var brown := glaze("994522",.68,0,Vector2(3,3))
+		var amber := glaze("c77135",.56)
+		var fibers := glaze("74351f",.62)
+		oval(mash,Vector3.UP*.014,Vector3(.045,.018,.039),brown)
+		for piece in 64:
+			var angle := piece*2.4+i
+			var fraction := sqrt((piece+.5)/64.)
+			var radius := (.041+.005*sin(3*angle)+.003*cos(5*angle))*fraction
+			var at := Vector3(cos(angle)*radius,.035-.019*fraction*fraction,sin(angle)*radius*.89)
+			var chunk := oval(mash,at,Vector3(.011,.006+.003*sin(angle),.008),amber if piece%7==0 else brown)
+			chunk.rotation.y = angle
+			if piece%3==0:
+				var fiber := oval(mash,at+Vector3.UP*.006,Vector3(.009,.0015,.0018),fibers)
+				fiber.rotation.y = angle*.7
 		for strike in 5:
-			var offset := Vector3.RIGHT.rotated(Vector3.UP,strike*TAU/5.)*.022
+			var offset := Vector3.RIGHT.rotated(Vector3.UP,strike*TAU/5.)*.009
 			await slide(masher,"global_position",pot.global_position+offset+Vector3.UP*.2,.13)
-			await slide(masher,"global_position",pot.global_position+offset+Vector3.UP*.105,.10)
+			await slide(masher,"global_position",pot.global_position+offset+Vector3.UP*(.098-.011*strike),.10)
 			sound("cut")
 		for ingredient in pot_contents[i]:
 			if is_instance_valid(ingredient): ingredient.hide()
@@ -594,8 +725,6 @@ func mash_servings() -> void:
 func plate_servings() -> void:
 	for i in POT_COUNT:
 		var plate: Node3D = groups.MashPlate[i].node
-		var serving := pot_mashes[i].duplicate() as Node3D
-		pot_mashes[i].get_parent().add_child(serving)
+		var serving := pot_mashes[i]
 		serving.name = "MeatPortion%d" % i
-		serving.scale = Vector3.ONE*.72
-		await move_food(serving,plate,Vector3.UP*.018)
+		await move_food(serving,plate,Vector3.UP*.012,Vector3(1.23,1.12,1.22))

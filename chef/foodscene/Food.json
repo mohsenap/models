@@ -4,7 +4,7 @@
     "Name": "پخت نان",
     "ScriptPath": "foodscene/bake_bread/BakeBread.gd",
     "category": "نان",
-    "version": 19,
+    "version": 20,
     "needToUpdate": false,
     "assets": {
       "materials": [
@@ -73,8 +73,8 @@
       "pay": "free",
       "packs": [
         {
-          "hash": "74495067a41470461a9748972b518529cb285dbce8abb3924b4e65a2e75acdbf",
-          "bytes": 1230689,
+          "hash": "f6bdc91a44ab0e0c19e178cde72516d041d4ac31a71c972966bb9c007545d577",
+          "bytes": 1236938,
           "indices": [
             0,
             1,
@@ -93,8 +93,8 @@
           ]
         },
         {
-          "hash": "81ab1cd72baab44e237025c3fe4f94e68e20110ebdba57a467451baaf6e4de62",
-          "bytes": 737244,
+          "hash": "88496ae3a337c148ccdbba3e5600ee7dbb1cae73aff19e50a59d02546da1ad53",
+          "bytes": 737293,
           "indices": [
             14,
             15,
@@ -269,7 +269,7 @@
   },
   {
     "Name": "نان باگت",
-    "version": 3,
+    "version": 4,
     "Id": "baguette",
     "category": "نان",
     "RequiredPay": "professional",
@@ -361,8 +361,8 @@
       "pay": "professional",
       "packs": [
         {
-          "hash": "8bc1dd1ce06c5b45b6bc3af72f8bc6503f0533c7bc298a774d17c3788b57f1c2",
-          "bytes": 701437,
+          "hash": "0638b88c32b80d7e9620c686ef5e09796d9fb54e6685eea00e925c0f016be3ea",
+          "bytes": 701665,
           "indices": [
             0,
             1,
@@ -396,8 +396,8 @@
           ]
         },
         {
-          "hash": "81ab1cd72baab44e237025c3fe4f94e68e20110ebdba57a467451baaf6e4de62",
-          "bytes": 737244,
+          "hash": "88496ae3a337c148ccdbba3e5600ee7dbb1cae73aff19e50a59d02546da1ad53",
+          "bytes": 737293,
           "indices": [
             29,
             30,
@@ -630,7 +630,7 @@
   },
   {
     "Name": "نان همبرگر",
-    "version": 3,
+    "version": 4,
     "Id": "burger_buns",
     "category": "نان",
     "RequiredPay": "professional",
@@ -745,8 +745,8 @@
       "pay": "professional",
       "packs": [
         {
-          "hash": "81ab1cd72baab44e237025c3fe4f94e68e20110ebdba57a467451baaf6e4de62",
-          "bytes": 737244,
+          "hash": "88496ae3a337c148ccdbba3e5600ee7dbb1cae73aff19e50a59d02546da1ad53",
+          "bytes": 737293,
           "indices": [
             37,
             38,
@@ -771,8 +771,8 @@
           ]
         },
         {
-          "hash": "748223d90056923851cc95fcffa26660b3fb28b08335b3dca96158860de82d89",
-          "bytes": 715347,
+          "hash": "c2f28fa63ae8ad274592bc796932a614ba9d948d53bb44d5fbf6c6d80950c384",
+          "bytes": 715548,
           "indices": [
             1,
             3,
@@ -812,8 +812,8 @@
           ]
         },
         {
-          "hash": "73987ba15c230a5404d78b7592fac70a46bde78afbde1f81b558582cd6afc633",
-          "bytes": 215215,
+          "hash": "d41bc3896750479c06fbbebf2d7f0955b069793aebf86b36ed727b7f95733f39",
+          "bytes": 216655,
           "indices": [
             0,
             2
@@ -1064,7 +1064,7 @@
     "Name": "نیمرو",
     "ScriptPath": "foodscene/nimroo/FriedEgg.gd",
     "category": "صبحانه",
-    "version": 18,
+    "version": 19,
     "needToUpdate": false,
     "assets": {
       "materials": [
@@ -1156,8 +1156,8 @@
       "pay": "free",
       "packs": [
         {
-          "hash": "81ab1cd72baab44e237025c3fe4f94e68e20110ebdba57a467451baaf6e4de62",
-          "bytes": 737244,
+          "hash": "88496ae3a337c148ccdbba3e5600ee7dbb1cae73aff19e50a59d02546da1ad53",
+          "bytes": 737293,
           "indices": [
             8,
             9,
@@ -1182,16 +1182,16 @@
           ]
         },
         {
-          "hash": "73987ba15c230a5404d78b7592fac70a46bde78afbde1f81b558582cd6afc633",
-          "bytes": 215215,
+          "hash": "d41bc3896750479c06fbbebf2d7f0955b069793aebf86b36ed727b7f95733f39",
+          "bytes": 216655,
           "indices": [
             1,
             5
           ]
         },
         {
-          "hash": "10eaeaa7d005b7f8b22c1678cd46e4fe140d35485cc172e77b0c1c577e8a3569",
-          "bytes": 2547846,
+          "hash": "cfd38b928cb1cc15a92abd2a5b7bd3e2d6622380efea614da960f6f4a4e58fe8",
+          "bytes": 2560684,
           "indices": [
             0,
             2,
@@ -1453,7 +1453,7 @@
     "Name": "جوجه کباب با پلو",
     "ScriptPath": "foodscene/joojeh_kabab/JoojehKabab.gd",
     "category": "غذای اصلی",
-    "version": 24,
+    "version": 25,
     "needToUpdate": false,
     "assets": {
       "materials": [
@@ -1611,8 +1611,8 @@
       "pay": "free",
       "packs": [
         {
-          "hash": "81ab1cd72baab44e237025c3fe4f94e68e20110ebdba57a467451baaf6e4de62",
-          "bytes": 737244,
+          "hash": "88496ae3a337c148ccdbba3e5600ee7dbb1cae73aff19e50a59d02546da1ad53",
+          "bytes": 737293,
           "indices": [
             15,
             17,
@@ -1637,8 +1637,8 @@
           ]
         },
         {
-          "hash": "1ac8dfe48e3207aa66117cacfd185e6e3eff7a40c2446069d27441522e3182e5",
-          "bytes": 5025771,
+          "hash": "389c6c3d4266fdf734c4a840739e52107e4adfbff366f0b9d81b91150fe1aebc",
+          "bytes": 5032333,
           "indices": [
             0,
             1,
@@ -1698,8 +1698,8 @@
           ]
         },
         {
-          "hash": "70ee1fce5e673c5e5d19570bcc8456ec04dd7b85658171ca0dfbe90f53828516",
-          "bytes": 542334,
+          "hash": "01ba23daf0116fd045d77a896ebc5904735287ea1cd7dca40f056c2881c08d39",
+          "bytes": 551657,
           "indices": [
             5,
             6,
@@ -1709,8 +1709,8 @@
           ]
         },
         {
-          "hash": "4c7fb05c23adc683756a00f7818db8536e743d994e4a0534847a42ce31e1c958",
-          "bytes": 6306906,
+          "hash": "6df6df00305325e9fdc442031f86d5373e784bdefd4d343b92137a716635ea43",
+          "bytes": 6310736,
           "indices": [
             11
           ]
@@ -2057,7 +2057,7 @@
     "Name": "چلوکباب کوبیده",
     "ScriptPath": "foodscene/koobideh/Koobideh.gd",
     "category": "غذای اصلی",
-    "version": 10,
+    "version": 11,
     "RequiredPay": "professional",
     "needToUpdate": false,
     "assets": {
@@ -2249,8 +2249,8 @@
       "pay": "professional",
       "packs": [
         {
-          "hash": "81ab1cd72baab44e237025c3fe4f94e68e20110ebdba57a467451baaf6e4de62",
-          "bytes": 737244,
+          "hash": "88496ae3a337c148ccdbba3e5600ee7dbb1cae73aff19e50a59d02546da1ad53",
+          "bytes": 737293,
           "indices": [
             22,
             24,
@@ -2275,8 +2275,8 @@
           ]
         },
         {
-          "hash": "70ee1fce5e673c5e5d19570bcc8456ec04dd7b85658171ca0dfbe90f53828516",
-          "bytes": 542334,
+          "hash": "01ba23daf0116fd045d77a896ebc5904735287ea1cd7dca40f056c2881c08d39",
+          "bytes": 551657,
           "indices": [
             9,
             10,
@@ -2286,15 +2286,15 @@
           ]
         },
         {
-          "hash": "4c7fb05c23adc683756a00f7818db8536e743d994e4a0534847a42ce31e1c958",
-          "bytes": 6306906,
+          "hash": "6df6df00305325e9fdc442031f86d5373e784bdefd4d343b92137a716635ea43",
+          "bytes": 6310736,
           "indices": [
             19
           ]
         },
         {
-          "hash": "9a22ec056f851260fea3d7752b641b37677d2d136f7742a954608d560cea4e1b",
-          "bytes": 1567773,
+          "hash": "7a992ff97ebca07f50c1ffa441dadc1ede5a304ba0a94d7a64de548b78d3a973",
+          "bytes": 1581644,
           "indices": [
             0,
             1,
@@ -2371,8 +2371,8 @@
           ]
         },
         {
-          "hash": "4f020f8283eef0155f789b49356d51c961261ed28e51272bfea40ba161f38461",
-          "bytes": 89822,
+          "hash": "e65961bb922caecadb2e6526a95992457d6c08081470ef48d80d4041f1c65699",
+          "bytes": 94037,
           "indices": [
             16
           ]
@@ -2791,7 +2791,7 @@
     "Name": "کله پاچه",
     "ScriptPath": "foodscene/kalle_pache/Kalle.gd",
     "category": "غذای اصلی",
-    "version": 15,
+    "version": 16,
     "RequiredPay": "professional",
     "needToUpdate": false,
     "assets": {
@@ -2989,8 +2989,8 @@
       "pay": "professional",
       "packs": [
         {
-          "hash": "81ab1cd72baab44e237025c3fe4f94e68e20110ebdba57a467451baaf6e4de62",
-          "bytes": 737244,
+          "hash": "88496ae3a337c148ccdbba3e5600ee7dbb1cae73aff19e50a59d02546da1ad53",
+          "bytes": 737293,
           "indices": [
             34,
             36,
@@ -3015,8 +3015,8 @@
           ]
         },
         {
-          "hash": "70ee1fce5e673c5e5d19570bcc8456ec04dd7b85658171ca0dfbe90f53828516",
-          "bytes": 542334,
+          "hash": "01ba23daf0116fd045d77a896ebc5904735287ea1cd7dca40f056c2881c08d39",
+          "bytes": 551657,
           "indices": [
             10,
             19,
@@ -3026,8 +3026,8 @@
           ]
         },
         {
-          "hash": "1474f9137e1739baaa8c2755bf4c5a6f64dda3ab437a4fb17d9bd03910851643",
-          "bytes": 2523495,
+          "hash": "6092e3984edd3da746c4d2843c6360fc3a01b4c78e137fd26895b8a103c61e42",
+          "bytes": 2545151,
           "indices": [
             0,
             1,
@@ -3090,8 +3090,8 @@
           ]
         },
         {
-          "hash": "1be3a5aa6e8b2f8638ea24a0a7566d1c84c957186cc319c2ab695d8e675657d6",
-          "bytes": 7855484,
+          "hash": "5fdcd51ec55ba61b5c281ab8976b978a1cbb694bde30363ed449020dbbec377e",
+          "bytes": 8450161,
           "indices": [
             2,
             4,
@@ -3560,7 +3560,7 @@
     "Name": "ماکارانی",
     "ScriptPath": "foodscene/makaroni/Makaroni.gd",
     "category": "غذای اصلی",
-    "version": 20,
+    "version": 21,
     "needToUpdate": false,
     "assets": {
       "materials": [
@@ -3710,8 +3710,8 @@
       "pay": "free",
       "packs": [
         {
-          "hash": "81ab1cd72baab44e237025c3fe4f94e68e20110ebdba57a467451baaf6e4de62",
-          "bytes": 737244,
+          "hash": "88496ae3a337c148ccdbba3e5600ee7dbb1cae73aff19e50a59d02546da1ad53",
+          "bytes": 737293,
           "indices": [
             20,
             21,
@@ -3736,8 +3736,8 @@
           ]
         },
         {
-          "hash": "70ee1fce5e673c5e5d19570bcc8456ec04dd7b85658171ca0dfbe90f53828516",
-          "bytes": 542334,
+          "hash": "01ba23daf0116fd045d77a896ebc5904735287ea1cd7dca40f056c2881c08d39",
+          "bytes": 551657,
           "indices": [
             11,
             12,
@@ -3747,8 +3747,8 @@
           ]
         },
         {
-          "hash": "48cdf859955b180257494124628076bea85b736f5e8297af125a300c96dad2ad",
-          "bytes": 2804600,
+          "hash": "e77f27b1aabf30f118237e4f38fd47ac90eec067332aaeffcc759696d4043100",
+          "bytes": 2834958,
           "indices": [
             0,
             1,
@@ -4122,7 +4122,7 @@
   {
     "Name": "زرشک‌پلو با مرغ",
     "category": "غذای اصلی",
-    "version": 28,
+    "version": 29,
     "needToUpdate": false,
     "RequiredPay": "free",
     "Id": "zereshk_polo",
@@ -4291,8 +4291,8 @@
       "pay": "free",
       "packs": [
         {
-          "hash": "81ab1cd72baab44e237025c3fe4f94e68e20110ebdba57a467451baaf6e4de62",
-          "bytes": 737244,
+          "hash": "88496ae3a337c148ccdbba3e5600ee7dbb1cae73aff19e50a59d02546da1ad53",
+          "bytes": 737293,
           "indices": [
             16,
             18,
@@ -4317,8 +4317,8 @@
           ]
         },
         {
-          "hash": "70ee1fce5e673c5e5d19570bcc8456ec04dd7b85658171ca0dfbe90f53828516",
-          "bytes": 542334,
+          "hash": "01ba23daf0116fd045d77a896ebc5904735287ea1cd7dca40f056c2881c08d39",
+          "bytes": 551657,
           "indices": [
             7,
             8,
@@ -4328,15 +4328,15 @@
           ]
         },
         {
-          "hash": "4c7fb05c23adc683756a00f7818db8536e743d994e4a0534847a42ce31e1c958",
-          "bytes": 6306906,
+          "hash": "6df6df00305325e9fdc442031f86d5373e784bdefd4d343b92137a716635ea43",
+          "bytes": 6310736,
           "indices": [
             13
           ]
         },
         {
-          "hash": "7747b0344d3eae156fbadc084a44ed7eb810769c5ec77da1b789cd5193a29f7b",
-          "bytes": 2832663,
+          "hash": "f86a01a779ced7b0b4126d55b0194aecc9e91ddfe3c053569a481f943b8df5f0",
+          "bytes": 2840927,
           "indices": [
             0,
             1,
@@ -4762,7 +4762,7 @@
     "Name": "مرغ سوخاری",
     "ScriptPath": "foodscene/fried_chicken/FriedChicken.gd",
     "category": "سوخاری",
-    "version": 28,
+    "version": 29,
     "needToUpdate": false,
     "assets": {
       "materials": [
@@ -4915,8 +4915,8 @@
       "pay": "free",
       "packs": [
         {
-          "hash": "81ab1cd72baab44e237025c3fe4f94e68e20110ebdba57a467451baaf6e4de62",
-          "bytes": 737244,
+          "hash": "88496ae3a337c148ccdbba3e5600ee7dbb1cae73aff19e50a59d02546da1ad53",
+          "bytes": 737293,
           "indices": [
             15,
             53,
@@ -4941,16 +4941,16 @@
           ]
         },
         {
-          "hash": "73987ba15c230a5404d78b7592fac70a46bde78afbde1f81b558582cd6afc633",
-          "bytes": 215215,
+          "hash": "d41bc3896750479c06fbbebf2d7f0955b069793aebf86b36ed727b7f95733f39",
+          "bytes": 216655,
           "indices": [
             1,
             11
           ]
         },
         {
-          "hash": "c4f601c898989f967d947c0729f9b4f5032a58dd1305f2afbbd58ddb818eaa27",
-          "bytes": 3035404,
+          "hash": "53a3fb6a9b6d52c788c6a0b93eb10b6e863b383e15cf9ac324004818c0d6dbb3",
+          "bytes": 3043002,
           "indices": [
             0,
             2,
@@ -5003,8 +5003,8 @@
           ]
         },
         {
-          "hash": "70ee1fce5e673c5e5d19570bcc8456ec04dd7b85658171ca0dfbe90f53828516",
-          "bytes": 542334,
+          "hash": "01ba23daf0116fd045d77a896ebc5904735287ea1cd7dca40f056c2881c08d39",
+          "bytes": 551657,
           "indices": [
             8,
             9,
@@ -5333,7 +5333,7 @@
     "Name": "هات داگ",
     "ScriptPath": "foodscene/hot_dog/HotDog.gd",
     "category": "ساندویج",
-    "version": 29,
+    "version": 30,
     "needToUpdate": false,
     "assets": {
       "materials": [
@@ -5447,8 +5447,8 @@
       "pay": "free",
       "packs": [
         {
-          "hash": "81ab1cd72baab44e237025c3fe4f94e68e20110ebdba57a467451baaf6e4de62",
-          "bytes": 737244,
+          "hash": "88496ae3a337c148ccdbba3e5600ee7dbb1cae73aff19e50a59d02546da1ad53",
+          "bytes": 737293,
           "indices": [
             9,
             41,
@@ -5473,8 +5473,8 @@
           ]
         },
         {
-          "hash": "a90be73b957bf976367996f05b0693449253bc487e0b2dcaed1acd7038af5e39",
-          "bytes": 2233619,
+          "hash": "5323ae81dc9c45d8795260743b71da9d13bc43b7e84f8871f6e354e77fc65c98",
+          "bytes": 2236980,
           "indices": [
             0,
             1,
@@ -5517,8 +5517,8 @@
           ]
         },
         {
-          "hash": "70ee1fce5e673c5e5d19570bcc8456ec04dd7b85658171ca0dfbe90f53828516",
-          "bytes": 542334,
+          "hash": "01ba23daf0116fd045d77a896ebc5904735287ea1cd7dca40f056c2881c08d39",
+          "bytes": 551657,
           "indices": [
             3,
             4,
@@ -5799,7 +5799,7 @@
     "Name": "مارگاریتا",
     "ScriptPath": "foodscene/margherita/Margherita.gd",
     "category": "پیتزا",
-    "version": 23,
+    "version": 24,
     "needToUpdate": false,
     "assets": {
       "materials": [
@@ -5932,8 +5932,8 @@
       "pay": "free",
       "packs": [
         {
-          "hash": "81ab1cd72baab44e237025c3fe4f94e68e20110ebdba57a467451baaf6e4de62",
-          "bytes": 737244,
+          "hash": "88496ae3a337c148ccdbba3e5600ee7dbb1cae73aff19e50a59d02546da1ad53",
+          "bytes": 737293,
           "indices": [
             15,
             16,
@@ -5958,8 +5958,8 @@
           ]
         },
         {
-          "hash": "2c73d93c8320e143ca041d5c7d6ea6794a5f1f5597ed334a2fb8b27665e26e80",
-          "bytes": 4870538,
+          "hash": "b5a46f2254be0cdf123fb7090360fbb7d26f9bf3e2e0b592f7467290549647dd",
+          "bytes": 4908006,
           "indices": [
             0,
             2,
@@ -5996,8 +5996,8 @@
           ]
         },
         {
-          "hash": "e35278a96254ea4ff5173b6ade586b0819de0fa461028e18baf4b64b1b7d74f3",
-          "bytes": 6715814,
+          "hash": "663e32ddf1d67d06b9ba1c2926804d8c8700c29d6b32840d7471e7459ac73ba5",
+          "bytes": 6831735,
           "indices": [
             1,
             3,
@@ -6353,7 +6353,7 @@
     "Name": "پیتزای سبزیجات",
     "ScriptPath": "foodscene/vegetable_pizza/VegetablePizza.gd",
     "category": "پیتزا",
-    "version": 23,
+    "version": 24,
     "needToUpdate": false,
     "assets": {
       "materials": [
@@ -6495,8 +6495,8 @@
       "pay": "free",
       "packs": [
         {
-          "hash": "81ab1cd72baab44e237025c3fe4f94e68e20110ebdba57a467451baaf6e4de62",
-          "bytes": 737244,
+          "hash": "88496ae3a337c148ccdbba3e5600ee7dbb1cae73aff19e50a59d02546da1ad53",
+          "bytes": 737293,
           "indices": [
             19,
             20,
@@ -6521,8 +6521,8 @@
           ]
         },
         {
-          "hash": "e35278a96254ea4ff5173b6ade586b0819de0fa461028e18baf4b64b1b7d74f3",
-          "bytes": 6715814,
+          "hash": "663e32ddf1d67d06b9ba1c2926804d8c8700c29d6b32840d7471e7459ac73ba5",
+          "bytes": 6831735,
           "indices": [
             1,
             4,
@@ -6552,8 +6552,8 @@
           ]
         },
         {
-          "hash": "66a3252259e612cadf7aaff529dfb4de9d141fbc6d85f4e1ba019f24fed4be12",
-          "bytes": 5521506,
+          "hash": "45ff2a11ba175d9dedff933e577c6febb40d2f935e928f5fd21ed3b4f4d73c8b",
+          "bytes": 5558447,
           "indices": [
             0,
             2,
@@ -6912,7 +6912,7 @@
     "Name": "پیتزای کالباس",
     "ScriptPath": "foodscene/mortadella_pizza/MortadellaPizza.gd",
     "category": "پیتزا",
-    "version": 24,
+    "version": 25,
     "needToUpdate": false,
     "assets": {
       "materials": [
@@ -7041,8 +7041,8 @@
       "pay": "free",
       "packs": [
         {
-          "hash": "81ab1cd72baab44e237025c3fe4f94e68e20110ebdba57a467451baaf6e4de62",
-          "bytes": 737244,
+          "hash": "88496ae3a337c148ccdbba3e5600ee7dbb1cae73aff19e50a59d02546da1ad53",
+          "bytes": 737293,
           "indices": [
             17,
             18,
@@ -7067,8 +7067,8 @@
           ]
         },
         {
-          "hash": "e35278a96254ea4ff5173b6ade586b0819de0fa461028e18baf4b64b1b7d74f3",
-          "bytes": 6715814,
+          "hash": "663e32ddf1d67d06b9ba1c2926804d8c8700c29d6b32840d7471e7459ac73ba5",
+          "bytes": 6831735,
           "indices": [
             1,
             3,
@@ -7098,8 +7098,8 @@
           ]
         },
         {
-          "hash": "36a84ff28c46b05c407fe203776f159bda31db8647d778901629d20db20f9553",
-          "bytes": 3648871,
+          "hash": "7799d8585a29bf15ed10711bb678954053e7a90b9e483363f1869529969aac4c",
+          "bytes": 3674996,
           "indices": [
             0,
             2,
@@ -7423,7 +7423,7 @@
     "Name": "پیتزای سوسیس",
     "ScriptPath": "foodscene/sausage_pizza/SausagePizza.gd",
     "category": "پیتزا",
-    "version": 26,
+    "version": 27,
     "needToUpdate": false,
     "assets": {
       "materials": [
@@ -7568,8 +7568,8 @@
       "pay": "free",
       "packs": [
         {
-          "hash": "81ab1cd72baab44e237025c3fe4f94e68e20110ebdba57a467451baaf6e4de62",
-          "bytes": 737244,
+          "hash": "88496ae3a337c148ccdbba3e5600ee7dbb1cae73aff19e50a59d02546da1ad53",
+          "bytes": 737293,
           "indices": [
             17,
             18,
@@ -7594,8 +7594,8 @@
           ]
         },
         {
-          "hash": "e35278a96254ea4ff5173b6ade586b0819de0fa461028e18baf4b64b1b7d74f3",
-          "bytes": 6715814,
+          "hash": "663e32ddf1d67d06b9ba1c2926804d8c8700c29d6b32840d7471e7459ac73ba5",
+          "bytes": 6831735,
           "indices": [
             1,
             3,
@@ -7625,8 +7625,8 @@
           ]
         },
         {
-          "hash": "a09b0fba9b2cdb5ade3e0ab3c1d56861d8b11204ac69b809f21ad8056ef1fca5",
-          "bytes": 3618135,
+          "hash": "f44e646514d75b4eb44561f1640713798a0eab12589cc2d2635bded34bad3bf4",
+          "bytes": 3635722,
           "indices": [
             0,
             2,
@@ -8030,7 +8030,7 @@
     "Name": "پیتزای رست‌بیف",
     "ScriptPath": "foodscene/roastbeef_pizza/RoastbeefPizza.gd",
     "category": "پیتزا",
-    "version": 26,
+    "version": 27,
     "needToUpdate": false,
     "assets": {
       "materials": [
@@ -8166,8 +8166,8 @@
       "pay": "free",
       "packs": [
         {
-          "hash": "81ab1cd72baab44e237025c3fe4f94e68e20110ebdba57a467451baaf6e4de62",
-          "bytes": 737244,
+          "hash": "88496ae3a337c148ccdbba3e5600ee7dbb1cae73aff19e50a59d02546da1ad53",
+          "bytes": 737293,
           "indices": [
             16,
             17,
@@ -8192,8 +8192,8 @@
           ]
         },
         {
-          "hash": "e35278a96254ea4ff5173b6ade586b0819de0fa461028e18baf4b64b1b7d74f3",
-          "bytes": 6715814,
+          "hash": "663e32ddf1d67d06b9ba1c2926804d8c8700c29d6b32840d7471e7459ac73ba5",
+          "bytes": 6831735,
           "indices": [
             1,
             3,
@@ -8223,8 +8223,8 @@
           ]
         },
         {
-          "hash": "1f2693e288ee6878e6a4e3c0080ad01f991863a95640dbb63d54501c5d91a5bb",
-          "bytes": 3026340,
+          "hash": "541013af9d65770867de2624b158964176fa17eb838624d41640bc7cc5a3944e",
+          "bytes": 3045722,
           "indices": [
             0,
             2,
@@ -8670,7 +8670,7 @@
     "Name": "کیک شکلاتی",
     "ScriptPath": "foodscene/chocolate_cake/ChocolateCake.gd",
     "category": "شیرینی",
-    "version": 29,
+    "version": 30,
     "needToUpdate": false,
     "assets": {
       "materials": [
@@ -8789,8 +8789,8 @@
       "pay": "free",
       "packs": [
         {
-          "hash": "81ab1cd72baab44e237025c3fe4f94e68e20110ebdba57a467451baaf6e4de62",
-          "bytes": 737244,
+          "hash": "88496ae3a337c148ccdbba3e5600ee7dbb1cae73aff19e50a59d02546da1ad53",
+          "bytes": 737293,
           "indices": [
             2,
             47,
@@ -8815,8 +8815,8 @@
           ]
         },
         {
-          "hash": "becf16e6b86fec11de8e079680ccb0f3ed022d23b3dcdf6b1426a458e64f1d90",
-          "bytes": 8998342,
+          "hash": "15887d97307fbeebd5fea59505c7dd4ba3677e1db685067978dd4520eae9d542",
+          "bytes": 9036249,
           "indices": [
             0,
             1,
@@ -9191,7 +9191,7 @@
   {
     "Name": "آبگوشت",
     "category": "غذای اصلی",
-    "version": 9,
+    "version": 10,
     "needToUpdate": false,
     "RequiredPay": "free",
     "Id": "abgoosht",
@@ -9418,8 +9418,8 @@
       "pay": "free",
       "packs": [
         {
-          "hash": "7bffcf4a21d68358f3a0076ac8ccdc9a3174b53726b61310d5cf4739a8be2c2f",
-          "bytes": 2447013,
+          "hash": "88730c6ca0023cf860296e41b966ffb3491b1110e83aab788be96240de54bf52",
+          "bytes": 2470981,
           "indices": [
             0,
             1,
@@ -9491,8 +9491,8 @@
           ]
         },
         {
-          "hash": "81ab1cd72baab44e237025c3fe4f94e68e20110ebdba57a467451baaf6e4de62",
-          "bytes": 737244,
+          "hash": "88496ae3a337c148ccdbba3e5600ee7dbb1cae73aff19e50a59d02546da1ad53",
+          "bytes": 737293,
           "indices": [
             92,
             94,
@@ -9517,8 +9517,8 @@
           ]
         },
         {
-          "hash": "70ee1fce5e673c5e5d19570bcc8456ec04dd7b85658171ca0dfbe90f53828516",
-          "bytes": 542334,
+          "hash": "01ba23daf0116fd045d77a896ebc5904735287ea1cd7dca40f056c2881c08d39",
+          "bytes": 551657,
           "indices": [
             13,
             22,
@@ -9528,8 +9528,8 @@
           ]
         },
         {
-          "hash": "1be3a5aa6e8b2f8638ea24a0a7566d1c84c957186cc319c2ab695d8e675657d6",
-          "bytes": 7855484,
+          "hash": "5fdcd51ec55ba61b5c281ab8976b978a1cbb694bde30363ed449020dbbec377e",
+          "bytes": 8450161,
           "indices": [
             2,
             6,
@@ -10035,7 +10035,7 @@
     "Name": "دیزی سنگی",
     "ScriptPath": "foodscene/dizi_sangi/DiziSangi.gd",
     "category": "غذای اصلی",
-    "version": 8,
+    "version": 16,
     "RequiredPay": "professional",
     "needToUpdate": false,
     "assets": {
@@ -10052,6 +10052,7 @@
         "Onion",
         "PickleDish",
         "Potato",
+        "Sabzi",
         "Salt",
         "ServingTray",
         "SirTorshi",
@@ -10073,8 +10074,7 @@
         "PickleDish",
         "PizzaPeel",
         "ServingTray",
-        "TableKnife",
-        "WasteBowl"
+        "TableKnife"
       ],
       "models": [
         "foodmodels/BreadPeel.glb",
@@ -10174,12 +10174,12 @@
         "foodscene/dizi_sangi/sound/OnionPlate.mp3",
         "foodscene/dizi_sangi/sound/PickleDish.mp3",
         "foodscene/dizi_sangi/sound/Potato.mp3",
+        "foodscene/dizi_sangi/sound/Sabzi.mp3",
         "foodscene/dizi_sangi/sound/ServingTray.mp3",
         "foodscene/dizi_sangi/sound/SirTorshi.mp3",
         "foodscene/dizi_sangi/sound/TableKnife.mp3",
         "foodscene/dizi_sangi/sound/TomatoPaste.mp3",
         "foodscene/dizi_sangi/sound/Turmeric.mp3",
-        "foodscene/dizi_sangi/sound/WasteBowl.mp3",
         "foodscene/dizi_sangi/sound/Yogurt.mp3",
         "foodscene/dizi_sangi/sound/bake.mp3",
         "foodscene/dizi_sangi/sound/bring_cart.mp3",
@@ -10254,13 +10254,13 @@
         "PickleDish",
         "PizzaPeel",
         "Potato",
+        "Sabzi",
         "Salt",
         "ServingTray",
         "SirTorshi",
         "TableKnife",
         "TomatoPaste",
         "Turmeric",
-        "WasteBowl",
         "WhiteBeans",
         "Yogurt"
       ],
@@ -10269,8 +10269,8 @@
       "pay": "professional",
       "packs": [
         {
-          "hash": "81ab1cd72baab44e237025c3fe4f94e68e20110ebdba57a467451baaf6e4de62",
-          "bytes": 737244,
+          "hash": "88496ae3a337c148ccdbba3e5600ee7dbb1cae73aff19e50a59d02546da1ad53",
+          "bytes": 737293,
           "indices": [
             40,
             96,
@@ -10295,8 +10295,8 @@
           ]
         },
         {
-          "hash": "4a709602e5e3b959d771270e7564d6edb10fd8048bb08dad51d8f2538e3e1e3f",
-          "bytes": 2259206,
+          "hash": "ce48704b5ae9dcf263268408cd63f61ac3c3d4ab945e09ecb7cad2b845f46826",
+          "bytes": 2268716,
           "indices": [
             0,
             1,
@@ -10370,8 +10370,8 @@
           ]
         },
         {
-          "hash": "70ee1fce5e673c5e5d19570bcc8456ec04dd7b85658171ca0dfbe90f53828516",
-          "bytes": 542334,
+          "hash": "01ba23daf0116fd045d77a896ebc5904735287ea1cd7dca40f056c2881c08d39",
+          "bytes": 551657,
           "indices": [
             15,
             24,
@@ -10381,8 +10381,8 @@
           ]
         },
         {
-          "hash": "1be3a5aa6e8b2f8638ea24a0a7566d1c84c957186cc319c2ab695d8e675657d6",
-          "bytes": 7855484,
+          "hash": "5fdcd51ec55ba61b5c281ab8976b978a1cbb694bde30363ed449020dbbec377e",
+          "bytes": 8450161,
           "indices": [
             3,
             7,
@@ -10580,14 +10580,14 @@
         "fb953781b9bdab8f44b5041a8ac376028a76dd2c92e17add05304faa58927b6e"
       ],
       "foodscene/dizi_sangi/DiziSangi.gd": [
-        26059,
-        "fe339755da6544123b21daf988796f50dc4affe17feb455bf5a2805dbd6cbd7f",
-        "be4eecae8456d317657a4f36c9b0ba943917c999e5660d703fbd52b571b95e6b"
+        31513,
+        "a7fcc2d1835b9e77f240ace8151900625451c36041e13d4a294caf97c995bc87",
+        "ac8fd6c75ee2b59f80bd6cdda17307b28a99bbf5864502728fda8ce0793a9c16"
       ],
       "foodscene/dizi_sangi/dizi_sangi-plan.txt": [
-        28475,
-        "24d9ec3f9265dfa17068f4b58b7b4a292e9c5bfab0765c180f9f68f3ed2d6b74",
-        "b9536dfe6b3679ad22639061c111d0f76481910789b45bd6cc45f4c58ce51263"
+        28658,
+        "39e67c6a5d0ab97a4fe0f0137066a7863b3e688fcdd670893058d25d88655b6e",
+        "cf430ddf7781e70a70c3c550a37e473f093950bb4f78b7cd13b1146b1f3f0ed3"
       ],
       "foodscene/dizi_sangi/sound/Bread.mp3": [
         14544,
@@ -10614,8 +10614,8 @@
         "ac2e83306e114e2de473ced60cc9eddf693dfe2c164f664e5d604ad4153f3161"
       ],
       "foodscene/dizi_sangi/sound/Ladle.mp3": [
-        22176,
-        "7186a8f556f91e0d756656190c44c12a0aeb58eac74d7c0d40073a8d4fa7d953"
+        38077,
+        "e5c9c975b87fd22f6859697f0d535b755bfde8334cf56b4a8d615fe8adb9fd3b"
       ],
       "foodscene/dizi_sangi/sound/LambShoulder.mp3": [
         19584,
@@ -10645,6 +10645,10 @@
         14400,
         "eae9ee98318e07db6c062ab0e979c29e5bb34f026bb0cc10feb977fcffda5809"
       ],
+      "foodscene/dizi_sangi/sound/Sabzi.mp3": [
+        17424,
+        "8e2556cfa87ef3e36241a23bd2ea5516697da8b158d41080e1c7086399dd3216"
+      ],
       "foodscene/dizi_sangi/sound/ServingTray.mp3": [
         13248,
         "e36980aafef5519344ed4db66b98ee106752f57d2ed12ee0055aaf04e772ada1"
@@ -10665,10 +10669,6 @@
         19872,
         "9d3a1efdbcbbed26ea95e38f172803e1715279c1b81f5fe6ca8beb3d3587352c"
       ],
-      "foodscene/dizi_sangi/sound/WasteBowl.mp3": [
-        14544,
-        "064ab63498c5be274c82408f87dc37fa3c0418a72bf4885409b866ff997469e5"
-      ],
       "foodscene/dizi_sangi/sound/Yogurt.mp3": [
         28944,
         "a1cf3945a1f76d4013e36375635291a0df06a8d6c3466b47724dd6c06767194a"
@@ -10686,8 +10686,8 @@
         "0146e98dacb679e7e1fba6e8db5e44564271d4b97b39e7d1d797b8cbbd33097b"
       ],
       "foodscene/dizi_sangi/sound/debone.mp3": [
-        32256,
-        "a0515da3d0ffceec2cd887d7fa13e56b1beb2f6bd0c000b1a564f91349b910e5"
+        23328,
+        "09dfeeb4640f0c0fd57cbf10aec9bd6763a1e81232b7234567c57a6f95b12e5a"
       ],
       "foodscene/dizi_sangi/sound/deliver.mp3": [
         13248,
@@ -10710,8 +10710,8 @@
         "96bdb93d0788d17ee65bc188283e464c0646e66c9a94826324224c6404208b03"
       ],
       "foodscene/dizi_sangi/sound/garnish.mp3": [
-        39456,
-        "b6da4455f279a46612705e17d1d2c6e3cb880dc76ff8320313a110310c04e34a"
+        23904,
+        "76ed106c4ecbffd2b3a7707742d959e55189be94c510c37b2d9a158b25291e51"
       ],
       "foodscene/dizi_sangi/sound/ladle.wav": [
         80044,
@@ -10774,8 +10774,8 @@
         "7f8902fe3bb7cc2e644ea87b6a52c1f75e498388b9ed4c9e3c88ef7cf78b257c"
       ],
       "foodscene/dizi_sangi/sound/stack_bread.mp3": [
-        26208,
-        "4c2882c66193a65062a2cd282453133e4992e8d9eab9a447184d869bb58dbbb2"
+        19584,
+        "7495b2df4e215d581b8956a8e143ac3b43374c17bbfc0d6bec25fdb38e6b88e1"
       ],
       "foodscene/dizi_sangi/sound/unwrap.mp3": [
         21744,
@@ -11092,7 +11092,7 @@
   {
     "Name": "همبرگر",
     "category": "ساندویج",
-    "version": 7,
+    "version": 8,
     "needToUpdate": false,
     "RequiredPay": "professional",
     "Id": "hamburger",
@@ -11239,8 +11239,8 @@
       "pay": "professional",
       "packs": [
         {
-          "hash": "81ab1cd72baab44e237025c3fe4f94e68e20110ebdba57a467451baaf6e4de62",
-          "bytes": 737244,
+          "hash": "88496ae3a337c148ccdbba3e5600ee7dbb1cae73aff19e50a59d02546da1ad53",
+          "bytes": 737293,
           "indices": [
             16,
             52,
@@ -11265,8 +11265,8 @@
           ]
         },
         {
-          "hash": "bcee30b2c26f8d3e1280f0c7a78aac23f704c446c93c973cbbfc5418b4e2801a",
-          "bytes": 1982442,
+          "hash": "28a04c4b92132689635f48eadaa36f7df576a0da4f23dfeaa629a648e41cb4ff",
+          "bytes": 1993826,
           "indices": [
             0,
             1,
@@ -11317,8 +11317,8 @@
           ]
         },
         {
-          "hash": "70ee1fce5e673c5e5d19570bcc8456ec04dd7b85658171ca0dfbe90f53828516",
-          "bytes": 542334,
+          "hash": "01ba23daf0116fd045d77a896ebc5904735287ea1cd7dca40f056c2881c08d39",
+          "bytes": 551657,
           "indices": [
             9,
             10,
@@ -11328,8 +11328,8 @@
           ]
         },
         {
-          "hash": "4f020f8283eef0155f789b49356d51c961261ed28e51272bfea40ba161f38461",
-          "bytes": 89822,
+          "hash": "e65961bb922caecadb2e6526a95992457d6c08081470ef48d80d4041f1c65699",
+          "bytes": 94037,
           "indices": [
             13
           ]
@@ -11638,7 +11638,7 @@
   {
     "Name": "دبل برگر",
     "category": "ساندویج",
-    "version": 4,
+    "version": 5,
     "needToUpdate": false,
     "RequiredPay": "professional",
     "Id": "double_burger",
@@ -11786,8 +11786,8 @@
       "pay": "professional",
       "packs": [
         {
-          "hash": "81ab1cd72baab44e237025c3fe4f94e68e20110ebdba57a467451baaf6e4de62",
-          "bytes": 737244,
+          "hash": "88496ae3a337c148ccdbba3e5600ee7dbb1cae73aff19e50a59d02546da1ad53",
+          "bytes": 737293,
           "indices": [
             16,
             53,
@@ -11812,8 +11812,8 @@
           ]
         },
         {
-          "hash": "488ac727d2b62e895baf9bc810ce8c528ef6ad48b8c217250802f97ad18c132d",
-          "bytes": 1969019,
+          "hash": "f21966b77ab1761a43f792a627383f05de7e34c5d9a008fba10d41ae26438009",
+          "bytes": 1980405,
           "indices": [
             0,
             1,
@@ -11865,8 +11865,8 @@
           ]
         },
         {
-          "hash": "70ee1fce5e673c5e5d19570bcc8456ec04dd7b85658171ca0dfbe90f53828516",
-          "bytes": 542334,
+          "hash": "01ba23daf0116fd045d77a896ebc5904735287ea1cd7dca40f056c2881c08d39",
+          "bytes": 551657,
           "indices": [
             9,
             10,
@@ -11876,8 +11876,8 @@
           ]
         },
         {
-          "hash": "4f020f8283eef0155f789b49356d51c961261ed28e51272bfea40ba161f38461",
-          "bytes": 89822,
+          "hash": "e65961bb922caecadb2e6526a95992457d6c08081470ef48d80d4041f1c65699",
+          "bytes": 94037,
           "indices": [
             13
           ]
@@ -12191,7 +12191,7 @@
   {
     "Name": "چیز برگر",
     "category": "ساندویج",
-    "version": 4,
+    "version": 5,
     "needToUpdate": false,
     "RequiredPay": "professional",
     "Id": "cheeseburger",
@@ -12344,8 +12344,8 @@
       "pay": "professional",
       "packs": [
         {
-          "hash": "81ab1cd72baab44e237025c3fe4f94e68e20110ebdba57a467451baaf6e4de62",
-          "bytes": 737244,
+          "hash": "88496ae3a337c148ccdbba3e5600ee7dbb1cae73aff19e50a59d02546da1ad53",
+          "bytes": 737293,
           "indices": [
             53,
             56,
@@ -12370,8 +12370,8 @@
           ]
         },
         {
-          "hash": "fce6b668bcd84d78155baf0ae60e970ecc2c882c68344c6f0eb0ad55f15ca645",
-          "bytes": 2040389,
+          "hash": "2baf0db14032a2bc51e4b8a5daec5b2a477ebae6b41d3279a270e9ae5b3d6350",
+          "bytes": 2051756,
           "indices": [
             0,
             1,
@@ -12426,8 +12426,8 @@
           ]
         },
         {
-          "hash": "70ee1fce5e673c5e5d19570bcc8456ec04dd7b85658171ca0dfbe90f53828516",
-          "bytes": 542334,
+          "hash": "01ba23daf0116fd045d77a896ebc5904735287ea1cd7dca40f056c2881c08d39",
+          "bytes": 551657,
           "indices": [
             9,
             10,
@@ -12437,8 +12437,8 @@
           ]
         },
         {
-          "hash": "4f020f8283eef0155f789b49356d51c961261ed28e51272bfea40ba161f38461",
-          "bytes": 89822,
+          "hash": "e65961bb922caecadb2e6526a95992457d6c08081470ef48d80d4041f1c65699",
+          "bytes": 94037,
           "indices": [
             13
           ]
@@ -12764,7 +12764,7 @@
   {
     "Name": "دبل چیز برگر",
     "category": "ساندویج",
-    "version": 3,
+    "version": 4,
     "Id": "double_cheeseburger",
     "ScriptPath": "foodscene/double_cheeseburger/Hamburger.gd",
     "RequiredPay": "professional",
@@ -12917,8 +12917,8 @@
       "pay": "professional",
       "packs": [
         {
-          "hash": "81ab1cd72baab44e237025c3fe4f94e68e20110ebdba57a467451baaf6e4de62",
-          "bytes": 737244,
+          "hash": "88496ae3a337c148ccdbba3e5600ee7dbb1cae73aff19e50a59d02546da1ad53",
+          "bytes": 737293,
           "indices": [
             16,
             56,
@@ -12943,8 +12943,8 @@
           ]
         },
         {
-          "hash": "9a9278f3a64e879b1873489810fb6f6a5a886786f0ea1451a0fb54aae1fc4b40",
-          "bytes": 2052671,
+          "hash": "1e34e00f4c0fa368a43d27a82bc9ab40072591a9c356cc5e65425c9a28398211",
+          "bytes": 2064072,
           "indices": [
             0,
             1,
@@ -12999,8 +12999,8 @@
           ]
         },
         {
-          "hash": "70ee1fce5e673c5e5d19570bcc8456ec04dd7b85658171ca0dfbe90f53828516",
-          "bytes": 542334,
+          "hash": "01ba23daf0116fd045d77a896ebc5904735287ea1cd7dca40f056c2881c08d39",
+          "bytes": 551657,
           "indices": [
             9,
             10,
@@ -13010,8 +13010,8 @@
           ]
         },
         {
-          "hash": "4f020f8283eef0155f789b49356d51c961261ed28e51272bfea40ba161f38461",
-          "bytes": 89822,
+          "hash": "e65961bb922caecadb2e6526a95992457d6c08081470ef48d80d4041f1c65699",
+          "bytes": 94037,
           "indices": [
             13
           ]
