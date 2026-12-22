@@ -2,6 +2,11 @@ extends "user://foodscene/abgoosht/Abgoosht.gd"
 
 const BREAD_STATION_SCRIPT := "user://foodscene/bake_bread/BreadStation.gd"
 const POT_COUNT := 4
+const POT_HEIGHT_SCALE := 1.8
+const POT_DIAMETER_SCALE := 1.12
+const POT_RIM_HEIGHT := .13*POT_HEIGHT_SCALE
+const PEEL_CAMERA_OFFSET := Vector3(.72,1.,-1.25)
+const PEEL_CAMERA_FOV := 76.
 const DIZI_LABELS := {
 	"DiziPot":"چهار دیزی سنگی دردار",
 	"FoilRoll":"رول فویل آلومینیومی",
@@ -25,8 +30,28 @@ var pot_contents: Array = [[],[],[],[]]
 var pot_mashes: Array[Node3D] = []
 var foil_wraps: Array[Node3D] = []
 var pot_work_positions: Array[Vector3] = []
+var dizi_pot_staging_positions: Array[Vector3] = []
+var grain_pour_pot_positions: Array[Vector3] = []
 var peel_transfers := 0
 var baked_on_bread_stone := false
+var grain_pour_mouths: Array[Vector3] = []
+
+func _process(delta: float) -> void:
+	super._process(delta)
+	if peel_camera_following and is_instance_valid(tracked_peel):
+		var focus := tracked_peel.to_global(tracked_peel_grip)
+		camera.global_position = focus+PEEL_CAMERA_OFFSET
+		camera.look_at(focus,Vector3.UP)
+		peel_camera_follow_updates += 1
+var spice_pour_mouths: Array[Vector3] = []
+var spice_pour_pot_positions: Array[Vector3] = []
+var tomato_paste_pour_mouths: Array[Vector3] = []
+var tomato_paste_pour_pot_positions: Array[Vector3] = []
+var peel_camera_handle_focuses: Array[Vector3] = []
+var peel_camera_follow_updates := 0
+var peel_camera_following := false
+var tracked_peel: Node3D
+var tracked_peel_grip := Vector3.ZERO
 
 func start(food: Dictionary, chef: Camera3D, stockroom: Inventory) -> void:
 	var kitchen: Node3D = get_parent().get_node("PrepareKitchen")
@@ -45,7 +70,7 @@ func stock_dizi_gear(room: Dictionary, stockroom: Inventory) -> void:
 		var pot := Node3D.new()
 		pot.name = "DiziPot%d" % i
 		shelf.add_child(pot)
-		pot.position = Vector3(-.12+.24*(i%2),.025,-.12+.24*floori(i/2))
+		pot.position = Vector3(-.315+.21*i,.025,.16)
 		sculpt_dizi_pot(pot)
 		var unit := stockroom.register("DiziPot",pot,shelf,"کابینت اختصاصی دیزی سنگی",left_door)
 		unit.second_door = right_door
@@ -81,32 +106,39 @@ func sculpt_dizi_pot(pot: Node3D) -> void:
 	var clay := Props.finish(Color("#a75f3c"),.03,Vector2(3,2))
 	clay.roughness = .43
 	var dark_clay := Props.finish(Color("#57382d"),.02)
-	Props.vessel(pot,[Vector2(.055,.004),Vector2(.071,.014),Vector2(.083,.043),Vector2(.083,.112),Vector2(.073,.13),Vector2(.062,.13),Vector2(.061,.04),Vector2(.05,.025)],clay)
-	Props.ring(pot,.061,.061,.042,.004,dark_clay)
+	var profile := [Vector2(.055,.004),Vector2(.071,.014),Vector2(.083,.043),Vector2(.083,.112),Vector2(.073,.13),Vector2(.062,.13),Vector2(.061,.04),Vector2(.05,.025)]
+	for i in profile.size():
+		profile[i] = Vector2(profile[i].x*POT_DIAMETER_SCALE,profile[i].y*POT_HEIGHT_SCALE)
+	Props.vessel(pot,profile,clay)
+	Props.ring(pot,.061*POT_DIAMETER_SCALE,.061*POT_DIAMETER_SCALE,.042*POT_HEIGHT_SCALE,.004*POT_HEIGHT_SCALE,dark_clay)
 	for side in [-1,1]:
 		var handle := TorusMesh.new()
 		handle.inner_radius = .012
 		handle.outer_radius = .017
-		var loop := Props.part(pot,handle,Vector3(side*.078,.075,0),clay)
+		var loop := Props.part(pot,handle,Vector3(side*.078*POT_DIAMETER_SCALE,.075*POT_HEIGHT_SCALE,0),clay)
+		loop.scale = Vector3.ONE*POT_DIAMETER_SCALE
 		loop.rotation.z = PI/2
 	var lid := Node3D.new()
 	lid.name = "DiziLid"
 	pot.add_child(lid)
-	lid.position.y = .132
-	Props.ring(lid,.073,.073,.005,.009,clay)
-	Props.ring(lid,.062,.062,.012,.009,dark_clay)
-	Props.ring(lid,.012,.012,.025,.019,clay)
+	lid.position.y = .132*POT_HEIGHT_SCALE
+	Props.ring(lid,.073*POT_DIAMETER_SCALE,.073*POT_DIAMETER_SCALE,.005,.009,clay)
+	Props.ring(lid,.062*POT_DIAMETER_SCALE,.062*POT_DIAMETER_SCALE,.012,.009,dark_clay)
+	Props.ring(lid,.012*POT_DIAMETER_SCALE,.012*POT_DIAMETER_SCALE,.025,.019,clay)
 	var foil := Node3D.new()
 	foil.name = "FoilWrap"
 	pot.add_child(foil)
 	var silver := Props.finish(Color("#c5c9cc"),.72,Vector2(2,9))
 	silver.roughness = .36
-	Props.vessel(foil,[Vector2(.074,.108),Vector2(.087,.108),Vector2(.087,.148),Vector2(.082,.154),Vector2(.07,.154)],silver)
+	var foil_profile := [Vector2(.074,.108),Vector2(.087,.108),Vector2(.087,.148),Vector2(.082,.154),Vector2(.07,.154)]
+	for i in foil_profile.size():
+		foil_profile[i] = Vector2(foil_profile[i].x*POT_DIAMETER_SCALE,foil_profile[i].y*POT_HEIGHT_SCALE)
+	Props.vessel(foil,foil_profile,silver)
 	var cover := CylinderMesh.new()
-	cover.top_radius = .085
-	cover.bottom_radius = .085
-	cover.height = .003
-	Props.part(foil,cover,Vector3.UP*.152,silver)
+	cover.top_radius = .085*POT_DIAMETER_SCALE
+	cover.bottom_radius = .085*POT_DIAMETER_SCALE
+	cover.height = .003*POT_HEIGHT_SCALE
+	Props.part(foil,cover,Vector3.UP*.152*POT_HEIGHT_SCALE,silver)
 	foil.hide()
 
 func stock_count(kind: String) -> int:
@@ -138,7 +170,11 @@ func staging_slot(slot: int) -> Vector3:
 	var unit: Dictionary = batch[slot-count]
 	var index := batch.slice(0,slot-count).filter(func(entry): return entry.kind==unit.kind).size()
 	match unit.kind:
-		"DiziPot": return Vector3(20.05+.24*(index%2),.905,-1.55+.25*floori(index/2))
+		"DiziPot":
+			var position := Vector3(19.18+.23*index,.905,-1.95)
+			if not dizi_pot_staging_positions.has(position):
+				dizi_pot_staging_positions.append(position)
+			return position
 		"FoilRoll": return Vector3(19.52,.905,-.12)
 		"WasteBowl": return Vector3(19.34,.905,.68)
 		"Masher": return Vector3(19.3+.12*index,.905,.82)
@@ -197,7 +233,7 @@ func fill_dizi_pots() -> void:
 		await move_food(lid,self,Vector3(19.45,.913,-1.36+.13*i))
 		var rest := pot.global_position
 		await slide(pot,"global_position",sink+Vector3((i%2-.5)*.13,-.13,.04*floori(i/2)),.24)
-		var water := surface_disc(pot,Vector3.UP*.035,.058,.004,Color("#88b8c5"))
+		var water := surface_disc(pot,Vector3.UP*.035,.063,.004,Color("#88b8c5"))
 		var material := water.mesh.material as StandardMaterial3D
 		material.transparency = BaseMaterial3D.TRANSPARENCY_ALPHA
 		material.albedo_color.a = .62
@@ -216,7 +252,8 @@ func wash_potatoes() -> void:
 		await close_up(sink)
 		await stream_between(sink+Vector3.UP*.22,sink+Vector3.UP*.025,Color("#b4dfeb"),.6,.008)
 		var pot: Node3D = pots()[i]
-		await move_food(potato,pot,Vector3(0,.055,0))
+		await move_food(potato,pot,Vector3(.025,.085,0),potato.scale*.65)
+		potato.rotation.z = PI/2
 		potatoes.append(potato)
 		pot_contents[i].append(potato)
 		await return_item("Potato")
@@ -244,18 +281,25 @@ func load_dizi_ingredients() -> void:
 		await close_up(jar.global_position+Vector3.UP*.12)
 		for pot_index in POT_COUNT:
 			var pot: Node3D = pots()[pot_index]
-			var pour_at := pot.global_position+Vector3.UP*.31
+			var pour_at := pot.global_position+Vector3(.17,.42,0)
 			await move_item(kind,pour_at,"بالای دیزی")
-			await visit(pour_at+Vector3(-.34,.28,.43),pot.global_position+Vector3.UP*.08,47.)
 			await slide(jar,"rotation:z",1.94,.35)
+			var mouth_offset := jar.global_basis*Vector3(0,.19,0)
+			var mouth_target := pot.global_position+Vector3.UP*.29
+			var pour_position := mouth_target-mouth_offset
+			await slide(jar,"global_position",pour_position,.2)
+			var mouth := jar.to_global(Vector3(0,.19,0))
+			grain_pour_mouths.append(mouth)
+			grain_pour_pot_positions.append(pot.global_position)
+			await visit(mouth+Vector3(-.34,.28,.43),pot.global_position+Vector3.UP*.12,47.)
 			var rain := create_tween().set_parallel()
 			for grain_index in 30:
 				var grain: Node3D = doses[kind].pop_back()
-				grain.reparent(pot)
-				grain.global_position = jar.global_position+Vector3(randf_range(-.03,.03),.19,randf_range(-.03,.03))
+				grain.global_position = mouth+Vector3(randf_range(-.012,.012),0,randf_range(-.012,.012))
+				grain.reparent(pot,true)
 				grain.show()
-				var position := Vector3.RIGHT.rotated(Vector3.UP,grain_index*2.4)*.047*sqrt((grain_index+.5)/30.)
-				position.y = .048+.006*(0 if kind=="Chickpeas" else 1)
+				var position := Vector3.RIGHT.rotated(Vector3.UP,grain_index*2.4)*.057*sqrt((grain_index+.5)/30.)
+				position.y = .142+.008*(0 if kind=="Chickpeas" else 1)
 				rain.tween_property(grain,"position",position,.3).set_delay(grain_index*.006)
 				pot_contents[pot_index].append(grain)
 			await rain.finished
@@ -285,21 +329,39 @@ func season_pots() -> void:
 		var shaker := prop(kind)
 		for i in POT_COUNT:
 			var pot: Node3D = pots()[i]
-			await slide(shaker,"global_position",pot.global_position+Vector3.UP*.22,.12)
+			var landing := pot.global_position+Vector3.UP*.15
+			await slide(shaker,"global_position",pot.global_position+Vector3(.13,POT_RIM_HEIGHT+.16,0),.16)
+			await slide(shaker,"rotation:z",2.,.2)
+			var mouth_target := pot.global_position+Vector3.UP*(POT_RIM_HEIGHT+.036)
+			var mouth_offset := shaker.global_basis*Vector3.UP*.139
+			await slide(shaker,"global_position",mouth_target-mouth_offset,.12)
+			var mouth := shaker.to_global(Vector3.UP*.139)
+			spice_pour_mouths.append(mouth)
+			spice_pour_pot_positions.append(pot.global_position)
+			await visit(mouth+Vector3(-.32,.24,.42),landing,48.)
+			await pour_ingredient(kind,mouth,landing,.38)
 			var tint := Color("#d59a32") if kind=="Turmeric" else (Color("#392f28") if kind=="BlackPepper" else Color("#e8dfc8"))
 			for grain in 6:
 				var at := Vector3.RIGHT.rotated(Vector3.UP,grain*2.4)*randf_range(.012,.05)
-				oval(pot,at+Vector3.UP*.07,Vector3(.003,.002,.003),Props.finish(tint))
+				oval(pot,at+Vector3.UP*.16,Vector3(.003,.002,.003),Props.finish(tint))
+			await slide(shaker,"rotation:z",0.,.16)
 		await return_item(kind)
 
 func add_tomato_paste() -> void:
 	var tin := prop("TomatoPaste")
 	for i in POT_COUNT:
+		var pot: Node3D = pots()[i]
 		var water: MeshInstance3D = pot_waters[i]
-		await move_item("TomatoPaste",water.global_position+Vector3.UP*.12,"بالای دیزی")
-		await close_up(water.global_position)
+		await move_item("TomatoPaste",pot.global_position+Vector3(.1,POT_RIM_HEIGHT+.16,0),"بالای دیزی")
 		await slide(tin,"rotation:z",2.15,.26)
-		await stream_between(tin.global_position+Vector3.UP*.08,water.global_position,Color("#ae2815"),.28,.009)
+		var mouth_target := pot.global_position+Vector3.UP*(POT_RIM_HEIGHT+.036)
+		var mouth_offset := tin.global_basis*Vector3.UP*.1
+		await slide(tin,"global_position",mouth_target-mouth_offset,.12)
+		var mouth := tin.to_global(Vector3.UP*.1)
+		tomato_paste_pour_mouths.append(mouth)
+		tomato_paste_pour_pot_positions.append(pot.global_position)
+		await visit(mouth+Vector3(-.32,.24,.42),pot.global_position+Vector3.UP*.13,48.)
+		await stream_between(mouth,water.global_position,Color("#ae2815"),.28,.009)
 		(water.mesh.material as StandardMaterial3D).albedo_color = Color("#c75117")
 		await slide(tin,"rotation:z",0.,.22)
 	await return_item("TomatoPaste")
@@ -310,7 +372,7 @@ func wrap_pots() -> void:
 	for i in POT_COUNT:
 		var pot: Node3D = units[i]
 		var lid: Node3D = pot_lids[i]
-		await move_food(lid,pot,Vector3.UP*.132)
+		await move_food(lid,pot,Vector3.UP*(.132*POT_HEIGHT_SCALE))
 		await move_item("FoilRoll",pot.global_position+Vector3.UP*.19,"کنار دیزی")
 		var wrapper: Node3D = pot.get_node("FoilWrap")
 		wrapper.show()
@@ -352,7 +414,7 @@ func bake_pots() -> void:
 func move_peel_blade(peel: Node3D, blade_center: Vector3, target: Vector3, duration: float) -> void:
 	await slide(peel,"global_position",target-peel.global_basis*blade_center,duration)
 
-func move_pots_with_peel(peel: Node3D, blade_name: String, destinations: Array[Node3D], positions: Array[Vector3]) -> void:
+func move_pots_with_peel(peel: Node3D, blade_name: String, destinations: Array[Node3D], positions: Array[Vector3], track_camera := true) -> void:
 	assert(destinations.size()==POT_COUNT and positions.size()==POT_COUNT)
 	var blade := peel.find_child(blade_name,true,false) as MeshInstance3D
 	var handle := peel.find_child("Beech handle*",true,false) as MeshInstance3D
@@ -360,13 +422,22 @@ func move_pots_with_peel(peel: Node3D, blade_name: String, destinations: Array[N
 	var rack_pose := peel.global_transform
 	var blade_center := peel.to_local(blade.to_global(blade.get_aabb().get_center()))
 	var handle_center := handle.to_global(handle.get_aabb().get_center())
-	await visit(handle_center+Vector3(.42,.58,-.65),handle_center,55.)
+	if track_camera:
+		tracked_peel = peel
+		tracked_peel_grip = peel.to_local(handle_center)*.16
+		var handle_focus := peel.to_global(tracked_peel_grip)
+		peel_camera_handle_focuses.append(handle_focus)
+		await visit(handle_focus+PEEL_CAMERA_OFFSET,handle_focus,PEEL_CAMERA_FOV)
+		peel_camera_following = true
+	else:
+		await visit(handle_center+Vector3(.42,.58,-.65),handle_center,55.)
 	await slide(peel,"global_position",Vector3(rack_pose.origin.x,.28,4.22),.55)
 	await slide(peel,"global_rotation",Vector3(PI/2,0,0),.42)
 	for i in POT_COUNT:
 		var pot: Node3D = pots()[i]
 		var source := pot.global_position
-		await visit(source+Vector3(-.42,.62,.52),source+Vector3.UP*.07,52.)
+		if not track_camera:
+			await visit(source+Vector3(-.42,.62,.52),source+Vector3.UP*.07,52.)
 		await move_peel_blade(peel,blade_center,Vector3(source.x,1.28,4.22),.36)
 		await move_peel_blade(peel,blade_center,Vector3(source.x,1.28,source.z),.32)
 		await move_peel_blade(peel,blade_center,source,.3)
@@ -381,9 +452,13 @@ func move_pots_with_peel(peel: Node3D, blade_name: String, destinations: Array[N
 		pot.reparent(destination,true)
 		pot.global_rotation = Vector3.ZERO
 		peel_transfers += 1
-		await visit(target+Vector3(-.34,.48,.38),target,50.)
+		if not track_camera:
+			await visit(target+Vector3(-.34,.48,.38),target,50.)
 	await move_peel_blade(peel,blade_center,Vector3(peel.global_position.x,1.28,4.22),.38)
 	await slide(peel,"global_transform",rack_pose,.62)
+	if track_camera:
+		peel_camera_following = false
+		tracked_peel = null
 
 func unwrap_pots() -> void:
 	for i in POT_COUNT:
@@ -406,8 +481,8 @@ func set_dizi_table() -> void:
 	for i in POT_COUNT:
 		var tray: Node3D = groups.ServingTray[i].node
 		destinations.append(tray)
-		positions.append(Vector3(-.16,.012,0))
-	await move_pots_with_peel(unloading_peel,"Turning blade",destinations,positions)
+		positions.append(Vector3(-.16,.012,.055))
+	await move_pots_with_peel(unloading_peel,"Turning blade",destinations,positions,false)
 	for i in POT_COUNT:
 		await arrange_shared(groups.BrothBowl[i],i,Vector3(.15,.012,-.075))
 		await arrange_shared(groups.MashPlate[i],i,Vector3(.15,.012,.075))
@@ -433,17 +508,14 @@ func serve_pickles() -> void:
 		await arrange_shared(groups.PickleDish[i],i,Vector3(-.01,.012,-.11))
 
 func serve_bread() -> void:
-	for i in groups.Bread.size():
-		var unit: Dictionary = groups.Bread[i]
+	for unit in groups.Bread:
 		for label in unit.node.find_children("*","Label3D",true,false):
 			label.hide()
 		unit.node.scale = Vector3(.69,1,.69)
-		await arrange_shared(unit,2,Vector3(-.09,.011+.027*i,.085))
 
 func serve_yogurts() -> void:
-	var table: Node3D = service.tables[4]
 	for i in POT_COUNT:
-		await transfer(groups.Yogurt[i],table.to_global(Vector3(.59,.77,-.15+.1*i)),"کنار میز مهمان",table)
+		await arrange_shared(groups.Yogurt[i],i,Vector3(-.01,.012,.105))
 
 func place_drink(glass: Node3D, index: int) -> void:
 	var table: Node3D = service.tables[4]
@@ -455,6 +527,8 @@ func deliver_dizi_table() -> void:
 	await transfer(groups.OnionPlate[0],table.to_global(Vector3(0,.77,0)),"وسط میز مهمان",table)
 	await transfer(groups.WasteBowl[0],table.to_global(Vector3(-.17,.77,0)),"وسط میز مهمان",table)
 	await transfer(groups.Ladle[0],table.to_global(Vector3(.17,.77,0)),"وسط میز مهمان",table)
+	for i in groups.Bread.size():
+		await move_food(groups.Bread[i].node,table,Vector3(.59,.77+.027*i,0))
 
 func serve_broth() -> void:
 	for i in POT_COUNT:

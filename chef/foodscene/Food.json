@@ -10035,7 +10035,7 @@
     "Name": "دیزی سنگی",
     "ScriptPath": "foodscene/dizi_sangi/DiziSangi.gd",
     "category": "غذای اصلی",
-    "version": 2,
+    "version": 8,
     "RequiredPay": "professional",
     "needToUpdate": false,
     "assets": {
@@ -10295,8 +10295,8 @@
           ]
         },
         {
-          "hash": "0db273f30eadac164a72ec782ad5c640dbda91aadc34a41a7b88aecc0e4e16b3",
-          "bytes": 2253688,
+          "hash": "4a709602e5e3b959d771270e7564d6edb10fd8048bb08dad51d8f2538e3e1e3f",
+          "bytes": 2259206,
           "indices": [
             0,
             1,
@@ -10580,14 +10580,14 @@
         "fb953781b9bdab8f44b5041a8ac376028a76dd2c92e17add05304faa58927b6e"
       ],
       "foodscene/dizi_sangi/DiziSangi.gd": [
-        22486,
-        "eb7f5320f6840b032f6f752b41cf91e0782e1c3e2bb2403e29a9af3f7aeb638b",
-        "bd108202d2da454f1267aa869b5f4ba667a4f16ed75495756c2a4a52a68385eb"
+        26059,
+        "fe339755da6544123b21daf988796f50dc4affe17feb455bf5a2805dbd6cbd7f",
+        "be4eecae8456d317657a4f36c9b0ba943917c999e5660d703fbd52b571b95e6b"
       ],
       "foodscene/dizi_sangi/dizi_sangi-plan.txt": [
-        28372,
-        "69d1221705fe6e37e2ab78db954d52565c480d24a87d7f36aa8e3a6d41a12c03",
-        "1016143e1b3d31e3a20973fa382de8b061428c9b0ee4c2471e4868e4c76d70de"
+        28475,
+        "24d9ec3f9265dfa17068f4b58b7b4a292e9c5bfab0765c180f9f68f3ed2d6b74",
+        "b9536dfe6b3679ad22639061c111d0f76481910789b45bd6cc45f4c58ce51263"
       ],
       "foodscene/dizi_sangi/sound/Bread.mp3": [
         14544,
@@ -10774,8 +10774,8 @@
         "7f8902fe3bb7cc2e644ea87b6a52c1f75e498388b9ed4c9e3c88ef7cf78b257c"
       ],
       "foodscene/dizi_sangi/sound/stack_bread.mp3": [
-        21312,
-        "b320a11a04a2200cecfa2cf7d60eeaae6546bcf46a77faa9431065fb632cf260"
+        26208,
+        "4c2882c66193a65062a2cd282453133e4992e8d9eab9a447184d869bb58dbbb2"
       ],
       "foodscene/dizi_sangi/sound/unwrap.mp3": [
         21744,
