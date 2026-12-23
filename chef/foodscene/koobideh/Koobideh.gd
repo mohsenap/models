@@ -53,7 +53,8 @@ func present_pickup(unit: Dictionary) -> void:
 	if unit.kind == "Narenj" and unit.node == oranges[1]: return
 	if unit.kind == "Onion" and bulbs.size() > 0: return
 	if unit.kind == "Onion": bulbs.append(unit)
-	narrate(voice_for(unit.kind))
+	if not game_audio.replaying:
+		await game_audio.speak(voice_for(unit.kind))
 	if narrator.playing: await narrator.finished
 
 func deliver() -> void:

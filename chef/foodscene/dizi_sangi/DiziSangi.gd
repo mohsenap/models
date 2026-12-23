@@ -631,8 +631,8 @@ func deliver_dizi_table() -> void:
 		await move_food(groups.Bread[i].node,table,Vector3(.59,.77+.027*i,0))
 	# Unstack from the top after the trays have reached the table.
 	for i in range(3,-1,-1):
-		await arrange_shared(groups.BrothBowl[i],i,Vector3(.136,.012,-.078))
-		await arrange_shared(groups.MashPlate[i],i,Vector3(.136,.012,.078))
+		await arrange_shared(groups.BrothBowl[i],i,Vector3(.136,.012,-.086))
+		await arrange_shared(groups.MashPlate[i],i,Vector3(.136,.012,.066))
 	await table_view()
 
 func return_item(kind: String) -> void:

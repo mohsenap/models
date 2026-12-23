@@ -2057,7 +2057,7 @@
     "Name": "چلوکباب کوبیده",
     "ScriptPath": "foodscene/koobideh/Koobideh.gd",
     "category": "غذای اصلی",
-    "version": 11,
+    "version": 14,
     "RequiredPay": "professional",
     "needToUpdate": false,
     "assets": {
@@ -2293,8 +2293,8 @@
           ]
         },
         {
-          "hash": "7a992ff97ebca07f50c1ffa441dadc1ede5a304ba0a94d7a64de548b78d3a973",
-          "bytes": 1581644,
+          "hash": "5829178ea9e207d4787f0d53e26408392f37bd85e52896f17a2568e756a93e55",
+          "bytes": 3792709,
           "indices": [
             0,
             1,
@@ -2484,9 +2484,9 @@
         "2361055c9b3ab140540a846d275018c66a5ac95f7c8763fe85dfc1b4e124b3de"
       ],
       "foodscene/koobideh/Koobideh.gd": [
-        28613,
-        "f0d9a5efe6f43264833dd1a36c912a0f26c9d6d8421993204250c8328e16dcd8",
-        "5d1aaad205c9877cafa689067b5b1e766da79798c01fdc0feef95bf38d8b1d6c"
+        28659,
+        "c9b99a25c88280c1ccff97d5aa7261cd6c7359081d62a02b82b513b60278c97d",
+        "787fd9a972e4d3795141cf0501a0369e5a03d374da7cbabc423da208bd4811de"
       ],
       "foodscene/koobideh/koobideh-plan.txt": [
         27738,
@@ -2494,216 +2494,216 @@
         "9a3abc1f352b5ccdbc1669f5093d1f5c662724ef08d91a1325266aec343996f0"
       ],
       "foodscene/koobideh/sound/BlackPepper.mp3": [
-        14688,
-        "76e71053aab550e6729e40a7b5ccf89c45f114922192c08fdd2afe016dd966b9"
+        32643,
+        "e4de6f19bad9c6127f0d6c716fa95f2b4d2c59dfb71aa9e8bf035acdabac303c"
       ],
       "foodscene/koobideh/sound/BoxGrater.mp3": [
-        32400,
-        "5caf0306c04099eb5beab6fedeab82831b40262a5ebef9660d17b487f8ebbf9d"
+        72350,
+        "30407052fc662547701752fa0b1a2659d4d9bd1fe5d0bf2b8770ef85bcf0d163"
       ],
       "foodscene/koobideh/sound/Colander.mp3": [
-        12528,
-        "3aed21071ce195228ae1ce70b5915817ffa9da6918b418a586caf6ea0af08257"
+        26792,
+        "0f950dc0b26a67580ea8d768e832b215eee83a752b0c5f9666063684dd8b8feb"
       ],
       "foodscene/koobideh/sound/CuttingBoard.mp3": [
-        13824,
-        "8e368d97b598a93bb32adedc3710811704be974a0e0873985e2f836be9d28755"
+        30972,
+        "c8c516f5d356b1537bb9e9ccf1ae7b47059d7ae1d985822bc1e356246c5fc94e"
       ],
       "foodscene/koobideh/sound/KebabButter.mp3": [
-        27648,
-        "f29d588b65bfc46367ee81ed0a0d2b7f1f8c9f8d6301191b59c39ef7303ae2ab"
+        79455,
+        "481ff676f6d5af769f6af63a8cdf228877f7fed3db1442ebebedb4d9a9a31efe"
       ],
       "foodscene/koobideh/sound/KebabTray.mp3": [
-        21744,
-        "752b80635a04e4e0522ab95348fc9928c11a041ba05a4d934038c4653390578e"
+        48944,
+        "ef478c2bd6abcf070eaa2d321427495cbf2a2e29079746dcb72bc6c82b9a333d"
       ],
       "foodscene/koobideh/sound/LambShoulder.mp3": [
-        31104,
-        "6b44511058bca8253f9772d7eb3e3d982ff9e8d132c5335b6e9b088a3e6671c6"
+        68170,
+        "dcfeeac6e8d804360f4c711881a6af5e4601f22b5218539f48b1adcfd3211501"
       ],
       "foodscene/koobideh/sound/MarinadeBowl.mp3": [
-        20016,
-        "50edf519bcbdd41bf03d113951bc163dc0192c86e60ff1e97f0576d180bf9127"
+        48108,
+        "8b971ca006a4ff72e71dc2bb72982537f89aa6bf678d2de4c7462276ed724406"
       ],
       "foodscene/koobideh/sound/MeatGrinder.mp3": [
-        27792,
-        "8e237ef7302440053d69d5dca1f94c8cdb21eaf7b677f0f13c8f8538feb1ef49"
+        54377,
+        "3cd4f38080be7aa6e8cee2b20c292f607f3a4274b40a862e3620699ca6a22ff2"
       ],
       "foodscene/koobideh/sound/Narenj.mp3": [
-        23040,
-        "4792a00bdaf04d475189b1b1c8497fcd7fcca3d16c69a7611a8e78c088130c15"
+        52287,
+        "44160aeee4acc84ae964850e1e5a09de104a52c98fd6cb33de8fe83d18aa6fae"
       ],
       "foodscene/koobideh/sound/Oil.mp3": [
-        12240,
-        "49751683085dd81435719dcdeb2b4291de3926e10b66dae33a25f68ba8657d15"
+        27210,
+        "d79d09b69417686487852691dec186bcb96cde9de5e397285079fff4aff7e59c"
       ],
       "foodscene/koobideh/sound/Onion.mp3": [
-        31968,
-        "c2d996be5f3b72aaa5d20c22724738e20ca483464d46f21d5de995f77f56ed3f"
+        68588,
+        "810803296f0a841a551c87b6ccccdfad66494c62a2df8f61f7161ac56fe212dd"
       ],
       "foodscene/koobideh/sound/OnionCloth.mp3": [
-        22464,
-        "403f0643cae29cabc220d36582acd26c57b4590ed461f124a4be4cb487b2fc30"
+        53959,
+        "09a722dee13f4099815e1099008ab12ec0b02e54a8aacac0477c9d2408a2ae1a"
       ],
       "foodscene/koobideh/sound/Paprika.mp3": [
-        23184,
-        "2bf4cf6e6b337bb5d7ebed2f2001b2e7b6322d1d4095c8df0214c73624766cae"
+        58557,
+        "853ed68107e94149af5670c0b20a9a27619033313de824baed3e3c4ea5afad77"
       ],
       "foodscene/koobideh/sound/Platter.mp3": [
-        11376,
-        "7d1ca8fd904878ab5bf1c99df3897f0da4af56f6bf1283ae4b5b04e4674136bf"
+        25538,
+        "c95f7db748a3727b4f326340b25567fd6ca693d52c3e7080d61cccaae12cf8f8"
       ],
       "foodscene/koobideh/sound/PotLid.mp3": [
-        13968,
-        "38250eb08b71f0c3e508ddfc3fc6e5f926d3ce89a6e8944038af81f50bbb4e2e"
+        30972,
+        "9504e8a1ef265cc9b061e2f6ee84bceafb85d83aef8abdc6edfc9da4410bde9e"
       ],
       "foodscene/koobideh/sound/Potato.mp3": [
-        13680,
-        "df1ef6640884a4a73b01565c37467a7aedc3e34edf5189269b5015b85dc7db69"
+        29300,
+        "24df73ada272590bbdd2b21cc6226cd56e2bd4b96cc2fed1089c9fbb11cd94ca"
       ],
       "foodscene/koobideh/sound/RiceBag.mp3": [
-        13968,
-        "09c2573846607247712436715c208d38d3a3ec4cde8578a6b687e51543e13f36"
+        32225,
+        "dc0368b20a57f16fd3d088a2b5a6a7cc42b3728d0972cbddd40e30ac18248171"
       ],
       "foodscene/koobideh/sound/RiceCup.mp3": [
-        12672,
-        "ee25f68b63dd8250e497d30d5a8bcccdca9359c3c4c4ecd1bc48776a285a622f"
+        27628,
+        "7131fb30ee78392932c9421f3b2fe19f88a6ed37a8205a6dd2979c8e4d5fd634"
       ],
       "foodscene/koobideh/sound/Salt.mp3": [
-        12240,
-        "c75e81043fc756b09ab8b8c992925a6d566e6df99f2678df2e9ab40e5e3eae00"
+        26792,
+        "644463f2cd7f54dbc3a32db7652081d6ab9df41cd4e2b5c1fe2651accbb1198c"
       ],
       "foodscene/koobideh/sound/SautePan.mp3": [
-        16704,
-        "584e6447e15b46655f66fa537b91fb1f372192380a99cda6a67eea4a13985d61"
+        37659,
+        "b27f45093ed1bf9bdd65a494a3d8777cc1003c6c2ef482a4fcedb8236abfc1e9"
       ],
       "foodscene/koobideh/sound/StockPot.mp3": [
-        12816,
-        "7f1fc8628ea51e7960ee18ebbd91e4189ae70cc0356e818c57b3cfe98267d14e"
+        28046,
+        "266439fbbf0a982cbb0c629ae04688504566eb004b391b1f3a0edf49e4b028a9"
       ],
       "foodscene/koobideh/sound/Sumac.mp3": [
-        23760,
-        "f506e703a38fd5faa6015d3d67f88a350f2475d7068ac502447bae6f0399958c"
+        66916,
+        "ce10224b96e5196ea0fbb30013381bebad24914e2c2b28950c5148a18ad10600"
       ],
       "foodscene/koobideh/sound/TableKnife.mp3": [
-        11952,
-        "b8e2845c58481c720ab4b964e371d1e2a87904d90ab9e8893576b5ca4c604966"
+        26374,
+        "e4ec890d76d5d4f26388560dfed9a288714e0223e30ebd53a55f3ab42c3691d7"
       ],
       "foodscene/koobideh/sound/Teaspoon.mp3": [
-        12240,
-        "785e33041f411fef15bc1098cc87647b9967b6d0799afcba0d221c981ff31cf1"
+        25956,
+        "8a02980798466ea9228b457b02ab4aa024c818f4b7fb193bbab61b827582ab26"
       ],
       "foodscene/koobideh/sound/Tomatoes.mp3": [
-        14688,
-        "cf45ac48f96e5c1b0555a4e7a6228c5506e2961a20c8010eb579fd5142bf702d"
+        30554,
+        "3a899d4b58f04c30443d4fe07e35e7bf78f13fe774244cd35e90b5cb8a9b5948"
       ],
       "foodscene/koobideh/sound/boil.mp3": [
-        39744,
-        "f4fa2e8e8a2353e0f22e78008bfc6255edaf72109ad6b4ba15496c3101e90b59"
+        96173,
+        "0ddb9d96ee27dbbf53a843709441bdf7da2e635509dc9baf494556ac77ace417"
       ],
       "foodscene/koobideh/sound/bring_cart.mp3": [
-        20448,
-        "31fe6588db3aef49ab90790945fa67396d0d9620190f085e70df28dda74d15aa"
+        48944,
+        "6af8f44343db185eef99f91062f209bb2e0ceec89d55c59320e9339fd208b192"
       ],
       "foodscene/koobideh/sound/butter.mp3": [
-        34128,
-        "8ace60be4ec1875bfa6e8fa004e5071bd03d1c35b719c4b4f87eb45ee0082dab"
+        78619,
+        "11f1a57db229c603b380767bab89816ef4f9fabe72612ce3111ce79eeeac4303"
       ],
       "foodscene/koobideh/sound/deliver.mp3": [
-        17136,
-        "586078bab76a4db6b005c659afedae40be044303f5b46867f8766d43fc3f7e9e"
+        51452,
+        "814c2eac4dd17f78886f346613815d3ea817d85e1e7fcf41b9081f170abc4169"
       ],
       "foodscene/koobideh/sound/deliver_table.mp3": [
-        36864,
-        "24a98092fb1d218f98724af6aa88733ef15ea8d3e4c0cc1e42509034b7d2b158"
+        91994,
+        "f436a3c3483364dfb29f315d59688a4eb3fb9f37fcc5ad4fbf7da21a28f34067"
       ],
       "foodscene/koobideh/sound/drain.mp3": [
-        34704,
-        "355b2ba6dbbf47e54c184febdff368a51787f2f8d7f569ddca0e72898bceb062"
+        80291,
+        "378a30174ee08a1bcb2971404a66ace6a11044d7ee598e6e30071f399843c484"
       ],
       "foodscene/koobideh/sound/drinks.mp3": [
-        28224,
-        "b5eb8ff84f40db282cd30c2927f718c88f02e7f0ac1fe0e81d654b11900f859e"
+        67334,
+        "2eecb4e7636a6d43675021d9969c8c026aa38e91e511e4587568bdeda417c641"
       ],
       "foodscene/koobideh/sound/finished.mp3": [
-        37440,
-        "8bb405e355587a8353d424a5d62306ecafd7a80f886ce388483fcf7dc8b988e7"
+        113727,
+        "2cf03f0685ca630519e0964d13946ff3698051c9c83e8109c1c914e8ad6987b6"
       ],
       "foodscene/koobideh/sound/grate.mp3": [
-        31968,
-        "e51a6a2b00f08615861296ca08322019cc3a4dec40b2ed06767b5fc8e0c89d23"
+        86560,
+        "0a5bbaa4b58bb886a39727c132b79d79fd49685fd5732ec2d87a2e70b38a63f4"
       ],
       "foodscene/koobideh/sound/grill.mp3": [
-        42336,
-        "22d83c5bf59704ab1cc4ef4662b6d2c0c6e7ff14c4b7cdb5ce050a9e828d0792"
+        99517,
+        "ebdfcc45265d63eea76f453ff2b5f12b50072128868135a976a9e03a9c00b443"
       ],
       "foodscene/koobideh/sound/grind.mp3": [
-        31968,
-        "3d8d84c7a4f500faf5be821acce6e0ca342a4a33d239874dab8b1bcb23123653"
+        86560,
+        "3b3d98654d5621925cd264bb8658787f346c63b9e47c600633fbf065b980d65d"
       ],
       "foodscene/koobideh/sound/halve.mp3": [
-        30528,
-        "215b5a02a6f1189e25583343cb19bb66303ca6bb969c71914823890e9fc5d67b"
+        74857,
+        "c23953da74682f693e737c84697309bf7966feb4942c47c7c4db28748381b6e4"
       ],
       "foodscene/koobideh/sound/knead.mp3": [
-        46368,
-        "0013a58a46644ca755f5ffc3d57ca81c3556d7f81f5ab40c5282688413030bad"
+        139223,
+        "09497beac8ec4bd93b9883e26fee1cf3167d01c15a2509c59067db97431a321d"
       ],
       "foodscene/koobideh/sound/load_cart.mp3": [
-        21600,
-        "e48d18737259173fd6bc126c2c3d20cd3783afa780139433ee669b74924d1a16"
+        79455,
+        "c6aa67ad949a92674b8d8ae2b1c6d21c2eb44d56c83a42ab6a903f68caf9e3f0"
       ],
       "foodscene/koobideh/sound/measure.mp3": [
-        37152,
-        "98d4ac52a438ec94d23a0d74d2e96c2982702585d22bcc584c6203741ee1c3a6"
+        83216,
+        "849005acf9b03ea9bf062931455ee8abc98a648420817d100d72846fd3f4d0c1"
       ],
       "foodscene/koobideh/sound/order.mp3": [
         53280,
         "dde05e92b60e367deae8316bcb02ba40b58215117c1bf3e531b331aabac48ef7"
       ],
       "foodscene/koobideh/sound/plate.mp3": [
-        34272,
-        "9aec5323b7e1c36e5898faeaa04659d6a3aacfc7befdf6713a1a443240ff991b"
+        91158,
+        "70406e3bd9ac41a783651282d517cefb55101adedac107bbc77edce9c3157d4f"
       ],
       "foodscene/koobideh/sound/push_cart.mp3": [
-        30528,
-        "b53d7b92f8a2b79c8858ad935493d9a66c1e6ae9b862d607b33bd3c514078dd4"
+        67334,
+        "96402defb9964fb406a09f6b6b535d27a162ef2609165ac4f914ea0bbe919534"
       ],
       "foodscene/koobideh/sound/regrind.mp3": [
-        31824,
-        "e267ec07789b64647b1590a236bbc1e47a8df0d1412f0bf608baabef8ed6be22"
+        71514,
+        "13e2c14728ca382193306cfea68105450ce75d852be8dcc40929e7387cf711d8"
       ],
       "foodscene/koobideh/sound/rest.mp3": [
-        38592,
-        "67b13c93c2a931845c7be558fc285b1ff16d7a61491520c2dad8d867a40a1a69"
+        88650,
+        "cae90cd3dc5a4236d441537e7ce6741f882ddee40dec7073e0248fe0b610e248"
       ],
       "foodscene/koobideh/sound/retrieve.mp3": [
-        41760,
-        "869589baa6281682befc14dd962a1e7b4f415beb8a202a3a10713bb4d91b9812"
+        91994,
+        "c88f4da3b4b2a36639be098e25f7f472527e81eb63f7ab2857e2e2766b9497cc"
       ],
       "foodscene/koobideh/sound/squeeze.mp3": [
-        40752,
-        "943db787a8f78bb1ddc14724068d1573c50a664133179ab82ccd0efffe99aa5f"
+        100353,
+        "34d636143745450ba7ef54ab4dc8e0530e27c8d1e36ecf0d9dedac907dc8187e"
       ],
       "foodscene/koobideh/sound/steam.mp3": [
-        33984,
-        "454b766051038efffd197da22c42af0fa4842705f2ed19f50468219240b29e08"
+        87814,
+        "d38fc524b52e6abee2f0e631c7aab024d561f1190ff4f450ffe794663f1940e0"
       ],
       "foodscene/koobideh/sound/tahdig.mp3": [
-        40464,
-        "3ef890fea104ed56145f8962c59f4c53c28898ef0f98a6f5e2acc402ca9ac9b8"
+        101607,
+        "bd5287b4fa0d8b0b5bc0c97f1801eed69b5b973d431a97b76c727de33353ecc8"
       ],
       "foodscene/koobideh/sound/thread.mp3": [
-        46224,
-        "db8147e4fa3330fa73be7265e4ed1646af528761197c9561bdafac8403514553"
+        110384,
+        "1544860b1c1f503bbaac51bef4e45a378bac9f184f3bc4f779954bbd3573bbc6"
       ],
       "foodscene/koobideh/sound/wash.mp3": [
-        29088,
-        "0ec91617248e3da2a710b43d0520dab733ec4dc1f585049b7b2b72cdf52fd391"
+        84052,
+        "3a1f4934ad36c1ba3f8657e68bced109343971ceaad1420cb694253c40b09a27"
       ],
       "foodscene/koobideh/sound/welcome.mp3": [
-        42912,
-        "59c5f412c5f8b5c053f08b4ba70f67b386f488bf61191dc5bbdef4e356e073e0"
+        97845,
+        "f5b2b6d5cb8ce37eee5635c379f389bd8b7e63258350b2544ba5fbcad5783da3"
       ],
       "foodscene/makaroni/Makaroni.gd": [
         12885,
