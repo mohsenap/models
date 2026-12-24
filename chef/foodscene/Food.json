@@ -9191,9 +9191,9 @@
   {
     "Name": "آبگوشت",
     "category": "غذای اصلی",
-    "version": 10,
+    "version": 11,
     "needToUpdate": false,
-    "RequiredPay": "free",
+    "RequiredPay": "professional",
     "Id": "abgoosht",
     "ScriptPath": "foodscene/abgoosht/Abgoosht.gd",
     "assets": {
