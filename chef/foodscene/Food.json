@@ -9177,16 +9177,916 @@
   {
     "Name": "قورمه سبزی",
     "category": "غذای اصلی",
-    "version": 1,
+    "version": 7,
     "needToUpdate": false,
-    "RequiredPay": "free"
+    "RequiredPay": "professional",
+    "Id": "ghormeh_sabzi",
+    "ScriptPath": "foodscene/ghormeh_sabzi/GhormehSabzi.gd",
+    "assets": {
+      "materials": [
+        "BlackPepper",
+        "BrothBowl",
+        "Doogh",
+        "DriedLimes",
+        "KidneyBeans",
+        "LambShoulder",
+        "Oil",
+        "Onion",
+        "Potato",
+        "RiceBag",
+        "Salt",
+        "StewHerbs",
+        "Turmeric"
+      ],
+      "tools": [
+        "BeanBowl",
+        "BrothBowl",
+        "Colander",
+        "CuttingBoard",
+        "FryingPan",
+        "Ladle",
+        "Pitcher",
+        "Platter",
+        "PotLid",
+        "PressureCooker",
+        "RiceCup",
+        "SautePan",
+        "StockPot",
+        "TableKnife",
+        "Teaspoon"
+      ],
+      "models": [
+        "foodmodels/Materials/BlackPepper.glb",
+        "foodmodels/Materials/LambShoulder.glb",
+        "foodmodels/Materials/Oil.glb",
+        "foodmodels/Materials/Onion.glb",
+        "foodmodels/Materials/Potato.glb",
+        "foodmodels/Materials/Salt.glb",
+        "foodmodels/Materials/Turmeric.glb",
+        "foodmodels/Persian/DriedLimes.glb",
+        "foodmodels/Persian/KidneyBeans.glb",
+        "foodmodels/Persian/MincedHerbs.glb",
+        "foodmodels/Persian/StewHerbs.glb",
+        "foodmodels/Persian/StewLamb.glb",
+        "foodmodels/Prepared/BoiledSpaghetti.glb",
+        "foodmodels/Prepared/Makaroni.glb",
+        "foodmodels/Prepared/MeatSauce.glb",
+        "foodmodels/Tools/BrothBowl.glb",
+        "foodmodels/Tools/Colander.glb",
+        "foodmodels/Tools/CuttingBoard.glb",
+        "foodmodels/Tools/FryingPan.glb",
+        "foodmodels/Tools/Ladle.glb",
+        "foodmodels/Tools/PotLid.glb",
+        "foodmodels/Tools/PressureCooker.glb",
+        "foodmodels/Tools/PressureLid.glb",
+        "foodmodels/Tools/SautePan.glb",
+        "foodmodels/Tools/StockPot.glb",
+        "foodmodels/Tools/TableKnife.glb"
+      ],
+      "files": [
+        "foodmodels/Materials/BlackPepper.glb",
+        "foodmodels/Materials/LambShoulder.glb",
+        "foodmodels/Materials/Oil.glb",
+        "foodmodels/Materials/Onion.glb",
+        "foodmodels/Materials/Potato.glb",
+        "foodmodels/Materials/Salt.glb",
+        "foodmodels/Materials/Turmeric.glb",
+        "foodmodels/Persian/DriedLimes.glb",
+        "foodmodels/Persian/KidneyBeans.glb",
+        "foodmodels/Persian/MincedHerbs.glb",
+        "foodmodels/Persian/StewHerbs.glb",
+        "foodmodels/Persian/StewLamb.glb",
+        "foodmodels/Prepared/BoiledSpaghetti.glb",
+        "foodmodels/Prepared/Makaroni.glb",
+        "foodmodels/Prepared/MeatSauce.glb",
+        "foodmodels/Tools/BrothBowl.glb",
+        "foodmodels/Tools/Colander.glb",
+        "foodmodels/Tools/CuttingBoard.glb",
+        "foodmodels/Tools/FryingPan.glb",
+        "foodmodels/Tools/Ladle.glb",
+        "foodmodels/Tools/PotLid.glb",
+        "foodmodels/Tools/PressureCooker.glb",
+        "foodmodels/Tools/PressureLid.glb",
+        "foodmodels/Tools/SautePan.glb",
+        "foodmodels/Tools/StockPot.glb",
+        "foodmodels/Tools/TableKnife.glb",
+        "foodscene/chocolate_cake/PastryProps.gd",
+        "foodscene/ghormeh_sabzi/GhormehSabzi.gd",
+        "foodscene/ghormeh_sabzi/ghormeh_sabzi-plan.txt",
+        "foodscene/joojeh_kabab/JoojehKabab.gd",
+        "foodscene/joojeh_kabab/KababProps.gd",
+        "foodscene/makaroni/Makaroni.gd",
+        "foodscene/shared/CounterFoodProps.gd",
+        "foodscene/shared/RecipeFlow.gd",
+        "foodscene/sharedsounds/BlackPepper_Cumin_Paprika_Salt_Turmeric.mp3",
+        "foodscene/sharedsounds/Colander_CuttingBoard_Plate_ServingTray.mp3",
+        "foodscene/sharedsounds/FryingPan_PotLid_StockPot.mp3",
+        "foodscene/sharedsounds/Oil_Spaghetti_TomatoPaste.mp3",
+        "foodscene/sharedsounds/Onion_Potato.mp3",
+        "foodscene/sharedsounds/Plate_ServingTray.mp3",
+        "foodscene/sharedsounds/bring_cart.mp3",
+        "foodscene/sharedsounds/close.mp3",
+        "foodscene/sharedsounds/deliver.mp3",
+        "foodscene/sharedsounds/drawer_close.mp3",
+        "foodscene/sharedsounds/drawer_open.mp3",
+        "foodscene/sharedsounds/fryingpan.mp3",
+        "foodscene/sharedsounds/open.mp3",
+        "foodscene/sharedsounds/pan_down.mp3",
+        "foodscene/sharedsounds/pour.mp3",
+        "foodscene/sharedsounds/push_cart.mp3"
+      ],
+      "kinds": [
+        "BeanBowl",
+        "BlackPepper",
+        "BrothBowl",
+        "Colander",
+        "CuttingBoard",
+        "Doogh",
+        "DriedLimes",
+        "FryingPan",
+        "KidneyBeans",
+        "Ladle",
+        "LambShoulder",
+        "Oil",
+        "Onion",
+        "Pitcher",
+        "Platter",
+        "PotLid",
+        "Potato",
+        "PressureCooker",
+        "RiceBag",
+        "RiceCup",
+        "Salt",
+        "SautePan",
+        "StewHerbs",
+        "StockPot",
+        "TableKnife",
+        "Teaspoon",
+        "Turmeric"
+      ],
+      "script": "foodscene/ghormeh_sabzi/GhormehSabzi.gd",
+      "manifest": "foodscene/ghormeh_sabzi/ghormeh_sabzi-plan.txt",
+      "pay": "professional",
+      "packs": [
+        {
+          "hash": "81ab1cd72baab44e237025c3fe4f94e68e20110ebdba57a467451baaf6e4de62",
+          "bytes": 737244,
+          "indices": [
+            26,
+            30,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49
+          ]
+        },
+        {
+          "hash": "39dec6084ac165142aed8ae85b20df4c5a3e910b9d0983cacb1d085fe8bc7016",
+          "bytes": 623226,
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            15,
+            16,
+            18,
+            19,
+            20,
+            21,
+            22,
+            24,
+            25,
+            28,
+            29
+          ]
+        },
+        {
+          "hash": "76c65d494fe3cc70042edc65820642a8751f4e667796879ce32a6b8bcac0ae06",
+          "bytes": 1778161,
+          "indices": [
+            7,
+            8,
+            9,
+            10,
+            11,
+            27
+          ]
+        },
+        {
+          "hash": "70ee1fce5e673c5e5d19570bcc8456ec04dd7b85658171ca0dfbe90f53828516",
+          "bytes": 542334,
+          "indices": [
+            12,
+            13,
+            14,
+            17,
+            31
+          ]
+        },
+        {
+          "hash": "4c7fb05c23adc683756a00f7818db8536e743d994e4a0534847a42ce31e1c958",
+          "bytes": 6306906,
+          "indices": [
+            23
+          ]
+        }
+      ]
+    },
+    "checksums": {
+      "foodmodels/Materials/BlackPepper.glb": [
+        39024,
+        "1b0e0c58fc83ae8fa33b44241ea84a401a96ee35d814a70ff8b353ba75628627"
+      ],
+      "foodmodels/Materials/LambShoulder.glb": [
+        264160,
+        "5033c86dd40b65326277e6a7504a1c0359b55ff0087bc7d3896544a924ee9c9d"
+      ],
+      "foodmodels/Materials/Oil.glb": [
+        54384,
+        "88447e2a65bacf740937de47ec1de0af0e386111a817ad765e695fb14b037179"
+      ],
+      "foodmodels/Materials/Onion.glb": [
+        14004,
+        "7f7600cfd6588aaf237b3578768b3e1b9f87de6603494a426204cdeca064ad45"
+      ],
+      "foodmodels/Materials/Potato.glb": [
+        59036,
+        "be0f66d0ccdb255b6e386a98bbb4c50403ab01917adb535c96c3017223791fb5"
+      ],
+      "foodmodels/Materials/Salt.glb": [
+        33336,
+        "68b883ee1b43975cd33d52859f4eaa873ea7d16c438c73c6bfc516641156e329"
+      ],
+      "foodmodels/Materials/Turmeric.glb": [
+        38976,
+        "93c235688015b55a366a4d1bd88cde529f5e46e9eda8e42e810254c2831bac1e"
+      ],
+      "foodmodels/Persian/DriedLimes.glb": [
+        119716,
+        "16110a9a5df56cc683921d524738d4be90b93540a6688f97e761142007237dcc"
+      ],
+      "foodmodels/Persian/KidneyBeans.glb": [
+        8440,
+        "a34346ad0e5b238afaf7fcd9eb4de637fdd394bc7394508093cfeb80fc23fcda"
+      ],
+      "foodmodels/Persian/MincedHerbs.glb": [
+        425548,
+        "4406b16d48d49767f455d5a070a287a553b346bad6e086549622f6c19e2448d5"
+      ],
+      "foodmodels/Persian/StewHerbs.glb": [
+        2178380,
+        "708a25d5f2d9311ad3b4daa33a85f03c71fb07bf3799301eb8dcf90475f1a1a5"
+      ],
+      "foodmodels/Persian/StewLamb.glb": [
+        36456,
+        "59c08430db3f6aecf65b25f8c4d160ff189de6636e1430f9211284f45b785db4"
+      ],
+      "foodmodels/Prepared/BoiledSpaghetti.glb": [
+        501132,
+        "5aab04ee8f7ea23825534c1bdc61c238d6f4361fb4c750d35c96d581538c5d9f"
+      ],
+      "foodmodels/Prepared/Makaroni.glb": [
+        658328,
+        "f6229d3b90a95eb805be11214d520715b26fb187265b192c3383bc67e865af5e"
+      ],
+      "foodmodels/Prepared/MeatSauce.glb": [
+        1050316,
+        "e5f41ad2b43b7e14324ef7dc27ab228eff14ca47522339aade808fa088e15679"
+      ],
+      "foodmodels/Tools/BrothBowl.glb": [
+        537612,
+        "5751a8437ae7f421a0b28280e49645ef22b6654b53cadaa987af296f869619ac"
+      ],
+      "foodmodels/Tools/Colander.glb": [
+        208924,
+        "60d2c0ab8d27dbff025918a27f139a281efd46b7713bf304d213d90267635fbd"
+      ],
+      "foodmodels/Tools/CuttingBoard.glb": [
+        1796,
+        "f93aae043bc768a978c626ecab586e54551fddcadde64f9eb09b0c67690ac48a"
+      ],
+      "foodmodels/Tools/FryingPan.glb": [
+        75772,
+        "913c84ea05fb8080173060ff3e2713e626055cfba56694a1eb828325eeaf05dd"
+      ],
+      "foodmodels/Tools/Ladle.glb": [
+        31624,
+        "61b572d60335a85fc575fac2115c86e054527c5318228d64d2ec9643e09729ec"
+      ],
+      "foodmodels/Tools/PotLid.glb": [
+        60052,
+        "6f2574c9be8cfdf01643562acb79af796eb604ea86522d1f706c0765d42bee7a"
+      ],
+      "foodmodels/Tools/PressureCooker.glb": [
+        321348,
+        "84ab9220e19b4aaa55d23f1f9baaef0834ac3365642d6ced568a94400495d7d8"
+      ],
+      "foodmodels/Tools/PressureLid.glb": [
+        102276,
+        "fc42b9ecae50d20da57825290d2512909c869eeb47784095cdb911269d46d772"
+      ],
+      "foodmodels/Tools/SautePan.glb": [
+        6424928,
+        "9fcc0ba3ff7c5c355e1fbe7eca0583e6f14744aa065b4948c3b9e86731ff27b1"
+      ],
+      "foodmodels/Tools/StockPot.glb": [
+        69132,
+        "6c0b407a6f2c33d92c78938bfbbe2a8ab7f0100631ca2abc689153c3171204c7"
+      ],
+      "foodmodels/Tools/TableKnife.glb": [
+        3864,
+        "85e355d57a858203042eebc2a7fa5a4d3775f5f2fd2b6e131784810417116844"
+      ],
+      "foodscene/chocolate_cake/PastryProps.gd": [
+        3135,
+        "870262d84f2ff8be0e0f3e2df940cec22907256f8fa03a2a983c1b1c430de7ef",
+        "fb953781b9bdab8f44b5041a8ac376028a76dd2c92e17add05304faa58927b6e"
+      ],
+      "foodscene/ghormeh_sabzi/GhormehSabzi.gd": [
+        25972,
+        "344da6c1be2174f8c4fd74b8239cb1708c82177fcfacd5d8ee312e27c43a8aa7",
+        "591cb2585df6d8b1f4442df3b35c484c86ac70cfcd8a6652bc148de84da67da8"
+      ],
+      "foodscene/ghormeh_sabzi/ghormeh_sabzi-plan.txt": [
+        19879,
+        "3f1b716a87d2ce6f61a7eb4ec5a1f10851e13c59c7674931a20737791eb47042",
+        "87071708577ee2215b0912a5b6821d9e209bf462e03848291bcee012d616ede2"
+      ],
+      "foodscene/joojeh_kabab/JoojehKabab.gd": [
+        20292,
+        "09a3d7f34bf5e6cd911808c9f7ece32f4f0310aa8a8180e442c8bf084d5adf2a",
+        "d9fa731e2d93b8f0de7e54edaf17b5c084b389d1689abc6c2ea7669171d38237"
+      ],
+      "foodscene/joojeh_kabab/KababProps.gd": [
+        6272,
+        "8a227cac0e1630c98d0072c835f4a729ff3ae1c0371051c2252939ebdff25198",
+        "2361055c9b3ab140540a846d275018c66a5ac95f7c8763fe85dfc1b4e124b3de"
+      ],
+      "foodscene/makaroni/Makaroni.gd": [
+        12885,
+        "1f5184c72d67f26c0d648c7d038a07e42ebbc223d94913695dbf7d9fb53ad16e",
+        "0a1a1af8fe8870b6a986a6c21d9f43899a13c28d0826c5caf338654e8deafacd"
+      ],
+      "foodscene/shared/CounterFoodProps.gd": [
+        6201,
+        "99979014e7c710b655fab84d913c91371d8e09f798d542f84a28527f827e6266",
+        "aaac5352020d39a274f847f70e7e63b2da486406cab646df533657128f28000c"
+      ],
+      "foodscene/shared/RecipeFlow.gd": [
+        31894,
+        "0bc9c0f9a885f801f83b1af95dfc6f1577ae41e9f19310ac4ead8c401558411f",
+        "b10bd1a2798313e5893e564850d47c2efe0634e3c27f6b6e672d4913c9ad132e"
+      ],
+      "foodscene/sharedsounds/BlackPepper_Cumin_Paprika_Salt_Turmeric.mp3": [
+        32688,
+        "7e8508619159476fa64d423f1a5ae2fd4893dc5f131c8e5bd7bdbe5f3fbdc0ea"
+      ],
+      "foodscene/sharedsounds/Colander_CuttingBoard_Plate_ServingTray.mp3": [
+        32832,
+        "cdcc01d89169396c2cff9fc3b41ca86ec3b1c6e88885f411e39d4d2ea83606ac"
+      ],
+      "foodscene/sharedsounds/FryingPan_PotLid_StockPot.mp3": [
+        34848,
+        "7b08bfec6d098e5fbef246da25ae3c62c9090d3adcefb6c9a0aa6ffad2f08b15"
+      ],
+      "foodscene/sharedsounds/Oil_Spaghetti_TomatoPaste.mp3": [
+        45072,
+        "7d622b12ca916650a59bd5bdfc5ef9bc0e161e115b0358e1bef5435acebcfbdc"
+      ],
+      "foodscene/sharedsounds/Onion_Potato.mp3": [
+        39456,
+        "ee509e8ba09cb718fee0ef19d9c858b3637c7593393f71474eb435f6c6482daa"
+      ],
+      "foodscene/sharedsounds/Plate_ServingTray.mp3": [
+        21312,
+        "27247d347b0d42e13c6095870d84f05db96a9f8a82bcbff62c5b1c8e4d2bc6e3"
+      ],
+      "foodscene/sharedsounds/bring_cart.mp3": [
+        94259,
+        "34e29a1a06a65ca8aba7011d2f4ada19d3cd3ff43b1b9e7a7323a2ffe57af27a"
+      ],
+      "foodscene/sharedsounds/close.mp3": [
+        41003,
+        "af9722595005b5aa5fef15008ce4d3ecb9cd1f7808d2b9a5c27d92810b68a8ff"
+      ],
+      "foodscene/sharedsounds/deliver.mp3": [
+        61901,
+        "ff21630ff3bde10d424867faf3e56ce3e28af5bef70d4a69c8c9b785f9544639"
+      ],
+      "foodscene/sharedsounds/drawer_close.mp3": [
+        23030,
+        "93ebf5711e59f33e3c326055964a858eb4098c9b04039241ad9a0daebb054f6e"
+      ],
+      "foodscene/sharedsounds/drawer_open.mp3": [
+        52705,
+        "ca7fd3f6cfbb5ccbfbb09778c5d95090316fb263f5fd872af2a857d92b5585c5"
+      ],
+      "foodscene/sharedsounds/fryingpan.mp3": [
+        69424,
+        "44b1e987e7d2cc4262788be625f5a8c03eff2bd6a44357a70f051397a1ae8b68"
+      ],
+      "foodscene/sharedsounds/open.mp3": [
+        38077,
+        "e5c9c975b87fd22f6859697f0d535b755bfde8334cf56b4a8d615fe8adb9fd3b"
+      ],
+      "foodscene/sharedsounds/pan_down.mp3": [
+        57721,
+        "e5dc42939463e266cfbc43c71e8186351e53304b5cbc962230c9adcd2ce436c7"
+      ],
+      "foodscene/sharedsounds/pour.mp3": [
+        57721,
+        "4a97e91f4fc6ac8105a00c213f24be993efb72834325283fc3b6ed4c11dad9ca"
+      ],
+      "foodscene/sharedsounds/push_cart.mp3": [
+        81720,
+        "2c8c308c971821a70d72d6b48c217a13cf731d6bc72ad6ce082d1b8e25cc3d37"
+      ]
+    }
   },
   {
     "Name": "خورشت قیمه",
     "category": "غذای اصلی",
-    "version": 1,
+    "version": 7,
     "needToUpdate": false,
-    "RequiredPay": "free"
+    "RequiredPay": "professional",
+    "Id": "gheymeh",
+    "ScriptPath": "foodscene/gheymeh/Gheymeh.gd",
+    "assets": {
+      "materials": [
+        "BlackPepper",
+        "BrothBowl",
+        "Doogh",
+        "DriedLimes",
+        "LambShoulder",
+        "Oil",
+        "Onion",
+        "Potato",
+        "RiceBag",
+        "Saffron",
+        "Salt",
+        "TomatoPaste",
+        "Turmeric",
+        "دارچین",
+        "لپه"
+      ],
+      "tools": [
+        "BeanBowl",
+        "BrothBowl",
+        "Colander",
+        "CuttingBoard",
+        "FryingPan",
+        "Ladle",
+        "PeaPot",
+        "Pitcher",
+        "Platter",
+        "PotLid",
+        "PressureCooker",
+        "RiceCup",
+        "SautePan",
+        "StockPot",
+        "TableKnife",
+        "Teaspoon"
+      ],
+      "models": [
+        "foodmodels/Materials/BlackPepper.glb",
+        "foodmodels/Materials/LambShoulder.glb",
+        "foodmodels/Materials/Oil.glb",
+        "foodmodels/Materials/Onion.glb",
+        "foodmodels/Materials/Potato.glb",
+        "foodmodels/Materials/Salt.glb",
+        "foodmodels/Materials/TomatoPaste.glb",
+        "foodmodels/Materials/Turmeric.glb",
+        "foodmodels/Persian/DriedLimes.glb",
+        "foodmodels/Persian/KidneyBeans.glb",
+        "foodmodels/Persian/MincedHerbs.glb",
+        "foodmodels/Persian/StewHerbs.glb",
+        "foodmodels/Persian/StewLamb.glb",
+        "foodmodels/Prepared/BoiledSpaghetti.glb",
+        "foodmodels/Prepared/Makaroni.glb",
+        "foodmodels/Prepared/MeatSauce.glb",
+        "foodmodels/Tools/BrothBowl.glb",
+        "foodmodels/Tools/Colander.glb",
+        "foodmodels/Tools/CuttingBoard.glb",
+        "foodmodels/Tools/FryingPan.glb",
+        "foodmodels/Tools/Ladle.glb",
+        "foodmodels/Tools/PotLid.glb",
+        "foodmodels/Tools/PressureCooker.glb",
+        "foodmodels/Tools/PressureLid.glb",
+        "foodmodels/Tools/SautePan.glb",
+        "foodmodels/Tools/StockPot.glb",
+        "foodmodels/Tools/TableKnife.glb"
+      ],
+      "files": [
+        "foodmodels/Materials/BlackPepper.glb",
+        "foodmodels/Materials/LambShoulder.glb",
+        "foodmodels/Materials/Oil.glb",
+        "foodmodels/Materials/Onion.glb",
+        "foodmodels/Materials/Potato.glb",
+        "foodmodels/Materials/Salt.glb",
+        "foodmodels/Materials/TomatoPaste.glb",
+        "foodmodels/Materials/Turmeric.glb",
+        "foodmodels/Persian/DriedLimes.glb",
+        "foodmodels/Persian/KidneyBeans.glb",
+        "foodmodels/Persian/MincedHerbs.glb",
+        "foodmodels/Persian/StewHerbs.glb",
+        "foodmodels/Persian/StewLamb.glb",
+        "foodmodels/Prepared/BoiledSpaghetti.glb",
+        "foodmodels/Prepared/Makaroni.glb",
+        "foodmodels/Prepared/MeatSauce.glb",
+        "foodmodels/Tools/BrothBowl.glb",
+        "foodmodels/Tools/Colander.glb",
+        "foodmodels/Tools/CuttingBoard.glb",
+        "foodmodels/Tools/FryingPan.glb",
+        "foodmodels/Tools/Ladle.glb",
+        "foodmodels/Tools/PotLid.glb",
+        "foodmodels/Tools/PressureCooker.glb",
+        "foodmodels/Tools/PressureLid.glb",
+        "foodmodels/Tools/SautePan.glb",
+        "foodmodels/Tools/StockPot.glb",
+        "foodmodels/Tools/TableKnife.glb",
+        "foodscene/chocolate_cake/PastryProps.gd",
+        "foodscene/gheymeh/Gheymeh.gd",
+        "foodscene/gheymeh/gheymeh-plan.txt",
+        "foodscene/ghormeh_sabzi/GhormehSabzi.gd",
+        "foodscene/joojeh_kabab/JoojehKabab.gd",
+        "foodscene/joojeh_kabab/KababProps.gd",
+        "foodscene/makaroni/Makaroni.gd",
+        "foodscene/shared/CounterFoodProps.gd",
+        "foodscene/shared/RecipeFlow.gd",
+        "foodscene/sharedsounds/BlackPepper_Cumin_Paprika_Salt_Turmeric.mp3",
+        "foodscene/sharedsounds/Colander_CuttingBoard_Plate_ServingTray.mp3",
+        "foodscene/sharedsounds/FryingPan_PotLid_StockPot.mp3",
+        "foodscene/sharedsounds/Oil_Spaghetti_TomatoPaste.mp3",
+        "foodscene/sharedsounds/Onion_Potato.mp3",
+        "foodscene/sharedsounds/Plate_ServingTray.mp3",
+        "foodscene/sharedsounds/bring_cart.mp3",
+        "foodscene/sharedsounds/close.mp3",
+        "foodscene/sharedsounds/deliver.mp3",
+        "foodscene/sharedsounds/drawer_close.mp3",
+        "foodscene/sharedsounds/drawer_open.mp3",
+        "foodscene/sharedsounds/fryingpan.mp3",
+        "foodscene/sharedsounds/open.mp3",
+        "foodscene/sharedsounds/pan_down.mp3",
+        "foodscene/sharedsounds/pour.mp3",
+        "foodscene/sharedsounds/push_cart.mp3"
+      ],
+      "kinds": [
+        "BeanBowl",
+        "BlackPepper",
+        "BrothBowl",
+        "Colander",
+        "CuttingBoard",
+        "Doogh",
+        "DriedLimes",
+        "FryingPan",
+        "Ladle",
+        "LambShoulder",
+        "Oil",
+        "Onion",
+        "PeaPot",
+        "Pitcher",
+        "Platter",
+        "PotLid",
+        "Potato",
+        "PressureCooker",
+        "RiceBag",
+        "RiceCup",
+        "Saffron",
+        "Salt",
+        "SautePan",
+        "StockPot",
+        "TableKnife",
+        "Teaspoon",
+        "TomatoPaste",
+        "Turmeric",
+        "دارچین",
+        "لپه"
+      ],
+      "script": "foodscene/gheymeh/Gheymeh.gd",
+      "manifest": "foodscene/gheymeh/gheymeh-plan.txt",
+      "pay": "professional",
+      "packs": [
+        {
+          "hash": "81ab1cd72baab44e237025c3fe4f94e68e20110ebdba57a467451baaf6e4de62",
+          "bytes": 737244,
+          "indices": [
+            27,
+            32,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51
+          ]
+        },
+        {
+          "hash": "6a5b74bd486dc98c40b4ea3c0b3e127bb938154304d12e50a6bd65ac5277b871",
+          "bytes": 631640,
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            16,
+            17,
+            19,
+            20,
+            21,
+            22,
+            23,
+            25,
+            26,
+            28,
+            29,
+            31
+          ]
+        },
+        {
+          "hash": "76c65d494fe3cc70042edc65820642a8751f4e667796879ce32a6b8bcac0ae06",
+          "bytes": 1778161,
+          "indices": [
+            8,
+            9,
+            10,
+            11,
+            12,
+            30
+          ]
+        },
+        {
+          "hash": "70ee1fce5e673c5e5d19570bcc8456ec04dd7b85658171ca0dfbe90f53828516",
+          "bytes": 542334,
+          "indices": [
+            13,
+            14,
+            15,
+            18,
+            33
+          ]
+        },
+        {
+          "hash": "4c7fb05c23adc683756a00f7818db8536e743d994e4a0534847a42ce31e1c958",
+          "bytes": 6306906,
+          "indices": [
+            24
+          ]
+        }
+      ]
+    },
+    "checksums": {
+      "foodmodels/Materials/BlackPepper.glb": [
+        39024,
+        "1b0e0c58fc83ae8fa33b44241ea84a401a96ee35d814a70ff8b353ba75628627"
+      ],
+      "foodmodels/Materials/LambShoulder.glb": [
+        264160,
+        "5033c86dd40b65326277e6a7504a1c0359b55ff0087bc7d3896544a924ee9c9d"
+      ],
+      "foodmodels/Materials/Oil.glb": [
+        54384,
+        "88447e2a65bacf740937de47ec1de0af0e386111a817ad765e695fb14b037179"
+      ],
+      "foodmodels/Materials/Onion.glb": [
+        14004,
+        "7f7600cfd6588aaf237b3578768b3e1b9f87de6603494a426204cdeca064ad45"
+      ],
+      "foodmodels/Materials/Potato.glb": [
+        59036,
+        "be0f66d0ccdb255b6e386a98bbb4c50403ab01917adb535c96c3017223791fb5"
+      ],
+      "foodmodels/Materials/Salt.glb": [
+        33336,
+        "68b883ee1b43975cd33d52859f4eaa873ea7d16c438c73c6bfc516641156e329"
+      ],
+      "foodmodels/Materials/TomatoPaste.glb": [
+        32248,
+        "93e13778528cbad5bdcf471fc929cfd23b481c8a172f9bd5b3360fb627a1928d"
+      ],
+      "foodmodels/Materials/Turmeric.glb": [
+        38976,
+        "93c235688015b55a366a4d1bd88cde529f5e46e9eda8e42e810254c2831bac1e"
+      ],
+      "foodmodels/Persian/DriedLimes.glb": [
+        119716,
+        "16110a9a5df56cc683921d524738d4be90b93540a6688f97e761142007237dcc"
+      ],
+      "foodmodels/Persian/KidneyBeans.glb": [
+        8440,
+        "a34346ad0e5b238afaf7fcd9eb4de637fdd394bc7394508093cfeb80fc23fcda"
+      ],
+      "foodmodels/Persian/MincedHerbs.glb": [
+        425548,
+        "4406b16d48d49767f455d5a070a287a553b346bad6e086549622f6c19e2448d5"
+      ],
+      "foodmodels/Persian/StewHerbs.glb": [
+        2178380,
+        "708a25d5f2d9311ad3b4daa33a85f03c71fb07bf3799301eb8dcf90475f1a1a5"
+      ],
+      "foodmodels/Persian/StewLamb.glb": [
+        36456,
+        "59c08430db3f6aecf65b25f8c4d160ff189de6636e1430f9211284f45b785db4"
+      ],
+      "foodmodels/Prepared/BoiledSpaghetti.glb": [
+        501132,
+        "5aab04ee8f7ea23825534c1bdc61c238d6f4361fb4c750d35c96d581538c5d9f"
+      ],
+      "foodmodels/Prepared/Makaroni.glb": [
+        658328,
+        "f6229d3b90a95eb805be11214d520715b26fb187265b192c3383bc67e865af5e"
+      ],
+      "foodmodels/Prepared/MeatSauce.glb": [
+        1050316,
+        "e5f41ad2b43b7e14324ef7dc27ab228eff14ca47522339aade808fa088e15679"
+      ],
+      "foodmodels/Tools/BrothBowl.glb": [
+        537612,
+        "5751a8437ae7f421a0b28280e49645ef22b6654b53cadaa987af296f869619ac"
+      ],
+      "foodmodels/Tools/Colander.glb": [
+        208924,
+        "60d2c0ab8d27dbff025918a27f139a281efd46b7713bf304d213d90267635fbd"
+      ],
+      "foodmodels/Tools/CuttingBoard.glb": [
+        1796,
+        "f93aae043bc768a978c626ecab586e54551fddcadde64f9eb09b0c67690ac48a"
+      ],
+      "foodmodels/Tools/FryingPan.glb": [
+        75772,
+        "913c84ea05fb8080173060ff3e2713e626055cfba56694a1eb828325eeaf05dd"
+      ],
+      "foodmodels/Tools/Ladle.glb": [
+        31624,
+        "61b572d60335a85fc575fac2115c86e054527c5318228d64d2ec9643e09729ec"
+      ],
+      "foodmodels/Tools/PotLid.glb": [
+        60052,
+        "6f2574c9be8cfdf01643562acb79af796eb604ea86522d1f706c0765d42bee7a"
+      ],
+      "foodmodels/Tools/PressureCooker.glb": [
+        321348,
+        "84ab9220e19b4aaa55d23f1f9baaef0834ac3365642d6ced568a94400495d7d8"
+      ],
+      "foodmodels/Tools/PressureLid.glb": [
+        102276,
+        "fc42b9ecae50d20da57825290d2512909c869eeb47784095cdb911269d46d772"
+      ],
+      "foodmodels/Tools/SautePan.glb": [
+        6424928,
+        "9fcc0ba3ff7c5c355e1fbe7eca0583e6f14744aa065b4948c3b9e86731ff27b1"
+      ],
+      "foodmodels/Tools/StockPot.glb": [
+        69132,
+        "6c0b407a6f2c33d92c78938bfbbe2a8ab7f0100631ca2abc689153c3171204c7"
+      ],
+      "foodmodels/Tools/TableKnife.glb": [
+        3864,
+        "85e355d57a858203042eebc2a7fa5a4d3775f5f2fd2b6e131784810417116844"
+      ],
+      "foodscene/chocolate_cake/PastryProps.gd": [
+        3135,
+        "870262d84f2ff8be0e0f3e2df940cec22907256f8fa03a2a983c1b1c430de7ef",
+        "fb953781b9bdab8f44b5041a8ac376028a76dd2c92e17add05304faa58927b6e"
+      ],
+      "foodscene/gheymeh/Gheymeh.gd": [
+        9501,
+        "bac9c658a5436c3e4282832a66b9067c3bf19b8ae1d96a05b3656f0a661a1e65",
+        "00e542f5da8deb9fb6bcc4d85ec4182c8768b337405df9230be993c47f413743"
+      ],
+      "foodscene/gheymeh/gheymeh-plan.txt": [
+        23391,
+        "0146f27af8fb64806867d28d2de7c4a975bfb6dcbbefade9c1b15728aae3128e",
+        "cbf4d568a6eca691f5776ca406e863c90cf66e9c2d33e96afc627144161c7fcc"
+      ],
+      "foodscene/ghormeh_sabzi/GhormehSabzi.gd": [
+        25972,
+        "344da6c1be2174f8c4fd74b8239cb1708c82177fcfacd5d8ee312e27c43a8aa7",
+        "591cb2585df6d8b1f4442df3b35c484c86ac70cfcd8a6652bc148de84da67da8"
+      ],
+      "foodscene/joojeh_kabab/JoojehKabab.gd": [
+        20292,
+        "09a3d7f34bf5e6cd911808c9f7ece32f4f0310aa8a8180e442c8bf084d5adf2a",
+        "d9fa731e2d93b8f0de7e54edaf17b5c084b389d1689abc6c2ea7669171d38237"
+      ],
+      "foodscene/joojeh_kabab/KababProps.gd": [
+        6272,
+        "8a227cac0e1630c98d0072c835f4a729ff3ae1c0371051c2252939ebdff25198",
+        "2361055c9b3ab140540a846d275018c66a5ac95f7c8763fe85dfc1b4e124b3de"
+      ],
+      "foodscene/makaroni/Makaroni.gd": [
+        12885,
+        "1f5184c72d67f26c0d648c7d038a07e42ebbc223d94913695dbf7d9fb53ad16e",
+        "0a1a1af8fe8870b6a986a6c21d9f43899a13c28d0826c5caf338654e8deafacd"
+      ],
+      "foodscene/shared/CounterFoodProps.gd": [
+        6201,
+        "99979014e7c710b655fab84d913c91371d8e09f798d542f84a28527f827e6266",
+        "aaac5352020d39a274f847f70e7e63b2da486406cab646df533657128f28000c"
+      ],
+      "foodscene/shared/RecipeFlow.gd": [
+        31894,
+        "0bc9c0f9a885f801f83b1af95dfc6f1577ae41e9f19310ac4ead8c401558411f",
+        "b10bd1a2798313e5893e564850d47c2efe0634e3c27f6b6e672d4913c9ad132e"
+      ],
+      "foodscene/sharedsounds/BlackPepper_Cumin_Paprika_Salt_Turmeric.mp3": [
+        32688,
+        "7e8508619159476fa64d423f1a5ae2fd4893dc5f131c8e5bd7bdbe5f3fbdc0ea"
+      ],
+      "foodscene/sharedsounds/Colander_CuttingBoard_Plate_ServingTray.mp3": [
+        32832,
+        "cdcc01d89169396c2cff9fc3b41ca86ec3b1c6e88885f411e39d4d2ea83606ac"
+      ],
+      "foodscene/sharedsounds/FryingPan_PotLid_StockPot.mp3": [
+        34848,
+        "7b08bfec6d098e5fbef246da25ae3c62c9090d3adcefb6c9a0aa6ffad2f08b15"
+      ],
+      "foodscene/sharedsounds/Oil_Spaghetti_TomatoPaste.mp3": [
+        45072,
+        "7d622b12ca916650a59bd5bdfc5ef9bc0e161e115b0358e1bef5435acebcfbdc"
+      ],
+      "foodscene/sharedsounds/Onion_Potato.mp3": [
+        39456,
+        "ee509e8ba09cb718fee0ef19d9c858b3637c7593393f71474eb435f6c6482daa"
+      ],
+      "foodscene/sharedsounds/Plate_ServingTray.mp3": [
+        21312,
+        "27247d347b0d42e13c6095870d84f05db96a9f8a82bcbff62c5b1c8e4d2bc6e3"
+      ],
+      "foodscene/sharedsounds/bring_cart.mp3": [
+        94259,
+        "34e29a1a06a65ca8aba7011d2f4ada19d3cd3ff43b1b9e7a7323a2ffe57af27a"
+      ],
+      "foodscene/sharedsounds/close.mp3": [
+        41003,
+        "af9722595005b5aa5fef15008ce4d3ecb9cd1f7808d2b9a5c27d92810b68a8ff"
+      ],
+      "foodscene/sharedsounds/deliver.mp3": [
+        61901,
+        "ff21630ff3bde10d424867faf3e56ce3e28af5bef70d4a69c8c9b785f9544639"
+      ],
+      "foodscene/sharedsounds/drawer_close.mp3": [
+        23030,
+        "93ebf5711e59f33e3c326055964a858eb4098c9b04039241ad9a0daebb054f6e"
+      ],
+      "foodscene/sharedsounds/drawer_open.mp3": [
+        52705,
+        "ca7fd3f6cfbb5ccbfbb09778c5d95090316fb263f5fd872af2a857d92b5585c5"
+      ],
+      "foodscene/sharedsounds/fryingpan.mp3": [
+        69424,
+        "44b1e987e7d2cc4262788be625f5a8c03eff2bd6a44357a70f051397a1ae8b68"
+      ],
+      "foodscene/sharedsounds/open.mp3": [
+        38077,
+        "e5c9c975b87fd22f6859697f0d535b755bfde8334cf56b4a8d615fe8adb9fd3b"
+      ],
+      "foodscene/sharedsounds/pan_down.mp3": [
+        57721,
+        "e5dc42939463e266cfbc43c71e8186351e53304b5cbc962230c9adcd2ce436c7"
+      ],
+      "foodscene/sharedsounds/pour.mp3": [
+        57721,
+        "4a97e91f4fc6ac8105a00c213f24be993efb72834325283fc3b6ed4c11dad9ca"
+      ],
+      "foodscene/sharedsounds/push_cart.mp3": [
+        81720,
+        "2c8c308c971821a70d72d6b48c217a13cf731d6bc72ad6ce082d1b8e25cc3d37"
+      ]
+    }
   },
   {
     "Name": "آبگوشت",
